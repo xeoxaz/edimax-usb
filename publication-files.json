@@ -38,8 +38,8 @@
     },
     {
       "path": "docs/history.md",
-      "bytes": 2498,
-      "sha256": "424b8b77f40074f79de1ba04c52eded858cdd6b7b57c00cf0acbda997561ce75"
+      "bytes": 2719,
+      "sha256": "2e712bad0c425508562e53eda4bc977ccc46098b37dbb9307960358dc945243e"
     },
     {
       "path": "docs/publication.md",
@@ -4993,15 +4993,17 @@
     },
     {
       "path": "observer/test_learning.py",
-      "bytes": 7700,
-      "sha256": "8596f1d16d394fcd47eb265cfce4dc51ca8686fd69c3fe76122a16c07ee06e38",
-      "original_sha256": "8596f1d16d394fcd47eb265cfce4dc51ca8686fd69c3fe76122a16c07ee06e38"
+      "bytes": 9510,
+      "sha256": "a7e3da2409b88ba360b5daa13abb51cd4967a017af1c1216fd93d94e4aebc341",
+      "original_sha256": "8596f1d16d394fcd47eb265cfce4dc51ca8686fd69c3fe76122a16c07ee06e38",
+      "transformation": "Reviewed public source/documentation, metadata, or privacy redaction; original bytes retained privately"
     },
     {
       "path": "observer/test_observer.py",
-      "bytes": 4350,
-      "sha256": "429427edb284fe34f1ab7580ece75337c1745f6e5505d4c8c3dd7c458314edd3",
-      "original_sha256": "429427edb284fe34f1ab7580ece75337c1745f6e5505d4c8c3dd7c458314edd3"
+      "bytes": 5255,
+      "sha256": "735270968976114416c5873e27f97d7b6e06a2995f65bca8ed02fa4504db38c6",
+      "original_sha256": "429427edb284fe34f1ab7580ece75337c1745f6e5505d4c8c3dd7c458314edd3",
+      "transformation": "Reviewed public source/documentation, metadata, or privacy redaction; original bytes retained privately"
     },
     {
       "path": "observer/test_organism.py",

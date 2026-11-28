@@ -7,6 +7,22 @@ from learning import Learner
 from model import Observer
 
 class LearningTests(unittest.TestCase):
+    def wait_for(self, condition, timeout=5):
+        deadline = time.monotonic() + timeout
+        while time.monotonic() < deadline:
+            try:
+                if condition():
+                    return
+            except sqlite3.OperationalError as error:
+                if getattr(error, 'sqlite_errorcode', None) not in (sqlite3.SQLITE_BUSY, sqlite3.SQLITE_LOCKED):
+                    raise
+            time.sleep(.01)
+        self.fail('Timed out waiting for committed observer state')
+
+    def stored_samples(self, observer):
+        with closing(sqlite3.connect(observer.path, timeout=.05)) as db:
+            return db.execute('SELECT count(*) FROM sensory_observations').fetchone()[0]
+
     def stamp(self, seconds):
         return (datetime(2026,1,1,tzinfo=timezone.utc)+timedelta(seconds=seconds)).isoformat()
 
@@ -115,17 +131,39 @@ class LearningTests(unittest.TestCase):
                 if calls[0]==2: raise OSError('synthetic failure')
                 return {'device_count':1}
             o=Observer(Path(t)/'x.db',sources={'device':(sensor,.05)},notifications=False)
-            o.start(); time.sleep(.4); snap=o.snapshot(); o.close()
-            self.assertGreater(calls[0],2)
-            self.assertIsNone(snap['health']['device']['error'])
-            self.assertTrue(any('synthetic failure' in event[-1] for event in snap['events']))
+            try:
+                o.start()
+                def recovered():
+                    # Event publication can precede COMMIT. Require the failure
+                    # and recovery to exist in a separate committed DB view.
+                    with closing(sqlite3.connect(o.path, timeout=.05)) as db:
+                        details = [row[0] for row in db.execute('SELECT detail FROM sensory_events')]
+                    snap = o.snapshot()
+                    return (calls[0] > 2
+                            and any('synthetic failure' in detail for detail in details)
+                            and 'Collector recovered' in details
+                            and snap['health'].get('device', {}).get('error') is None)
+                self.wait_for(recovered)
+                snap=o.snapshot()
+                self.assertGreater(calls[0],2)
+                self.assertIsNone(snap['health']['device']['error'])
+                self.assertTrue(any('synthetic failure' in event[-1] for event in snap['events']))
+            finally:
+                o.close()
     def test_synthetic_wake_and_recovery(self):
         with tempfile.TemporaryDirectory() as t:
             calls=[]
             def sensor(): calls.append(time.monotonic()); return {'device_count':1}
             o=Observer(Path(t)/'x.db',sources={'device':(sensor,30)},notifications=False)
-            o.start(); time.sleep(.4); start=time.monotonic();o._notify('device','test',None)
-            time.sleep(2.3); snap=o.snapshot();o.close()
-            self.assertGreaterEqual(len(calls),2); self.assertLess(calls[1]-start,2.2)
-            self.assertIn('device',snap['notification_metrics'])
+            try:
+                o.start()
+                self.wait_for(lambda:self.stored_samples(o) >= 1)
+                start=time.monotonic();o._notify('device','test',None)
+                self.wait_for(lambda:self.stored_samples(o) >= 2
+                              and 'device' in o.snapshot()['notification_metrics'])
+                snap=o.snapshot()
+                self.assertGreaterEqual(len(calls),2); self.assertLess(calls[1]-start,2.2)
+                self.assertIn('device',snap['notification_metrics'])
+            finally:
+                o.close()
 if __name__=='__main__': unittest.main()

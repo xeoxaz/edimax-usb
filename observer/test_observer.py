@@ -19,11 +19,31 @@ class Tests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             p=Path(t)/'data.db'; values=iter([0,1,0,1,0,1,0,1,0,1])
             def sample(): return {'device_count':next(values,1)}
-            o=Observer(p,sources={'device':(sample,.04)},max_rows=4,notifications=False); o.start(); time.sleep(.3); o.close()
+            o=Observer(p,sources={'device':(sample,.04)},max_rows=4,notifications=False)
+            try:
+                o.start()
+                deadline=time.monotonic()+5
+                while time.monotonic()<deadline:
+                    # Read committed rows, not the writer's pending snapshot.
+                    with closing(sqlite3.connect(p)) as db:
+                        count,last_id=db.execute('select count(*),max(id) from sensory_observations').fetchone()
+                        transitions=db.execute("select count(*) from sensory_events where name='device_count'").fetchone()[0]
+                    if last_id is not None and last_id>=6 and count==4 and transitions>0:
+                        break
+                    time.sleep(.01)
+                else:
+                    self.fail('Persisted transitions and retention did not complete')
+            finally:
+                o.close()
             with closing(sqlite3.connect(p)) as db:
-                self.assertLessEqual(db.execute('select count(*) from sensory_observations').fetchone()[0],4)
+                self.assertEqual(db.execute('select count(*) from sensory_observations').fetchone()[0],4)
                 self.assertGreater(db.execute('select count(*) from sensory_events').fetchone()[0],0)
-            other=Observer(p,sources={'device':(sample,1)}); self.assertTrue(other.events); self.assertTrue(other.recent()); other.close()
+            other=Observer(p,sources={'device':(sample,1)},notifications=False)
+            try:
+                self.assertTrue(other.events)
+                self.assertTrue(other.recent())
+            finally:
+                other.close()
     def test_synthetic_ui_and_stale(self):
         async def run():
             with tempfile.TemporaryDirectory() as t:

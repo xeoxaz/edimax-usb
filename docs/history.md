@@ -42,3 +42,7 @@ Publication CI also exposed a scheduling race in a storage-lock test setup. The
 test now waits for the intended competing transaction instead of assuming the
 first visible sample has already committed. Explicit package-scanner pins are
 checked against the bootstrap lock to keep both dependency records consistent.
+
+The final publication tests also wait for committed collection/recovery records
+and close observer workers in finally blocks. These changes replace fixed
+startup delays and preserve the original behavior assertions.
