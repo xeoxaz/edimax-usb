@@ -1,2 +1,12 @@
-# The lock includes the complete tested dependency set.
--r requirements.lock
+# Exact dependency pins for package scanners; keep synchronized with requirements.lock.
+# Exact versions from the verified Windows observer environment.
+# Update deliberately, then rerun observer and setup regression tests.
+linkify-it-py==2.2.0
+markdown-it-py==4.2.0
+mdit-py-plugins==0.6.1
+mdurl==0.1.2
+platformdirs==4.14.3
+Pygments==2.21.0
+rich==15.0.0
+textual==1.0.0
+typing_extensions==4.16.0

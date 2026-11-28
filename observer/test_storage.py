@@ -97,8 +97,19 @@ class StorageTests(unittest.TestCase):
             observer.start()
             try:
                 self.wait_for(lambda:observer.snapshot()['count'] > 0)
-                with closing(sqlite3.connect(observer.path)) as blocker:
-                    blocker.execute('BEGIN IMMEDIATE')
+                with closing(sqlite3.connect(observer.path, timeout=.05)) as blocker:
+                    # The snapshot count can advance before COMMIT. Acquire the
+                    # real write reservation with a bounded wait, rather than
+                    # assuming that the worker's transaction already finished.
+                    def reserve_write_lock():
+                        try:
+                            blocker.execute('BEGIN IMMEDIATE')
+                        except sqlite3.OperationalError as error:
+                            if getattr(error, 'sqlite_errorcode', None) not in (sqlite3.SQLITE_BUSY, sqlite3.SQLITE_LOCKED):
+                                raise
+                            return False
+                        return True
+                    self.wait_for(reserve_write_lock)
                     try:
                         self.wait_for(lambda:observer.snapshot()['storage_error'] is not None)
                         self.wait_for(lambda:all(not thread.is_alive() for thread in observer.threads))

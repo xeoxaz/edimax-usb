@@ -9,6 +9,11 @@ import bootstrap
 
 
 class BootstrapTests(unittest.TestCase):
+    def test_public_dependency_metadata_matches_bootstrap_lock(self):
+        root = Path(bootstrap.__file__).resolve().parent
+        self.assertEqual(bootstrap.locked_versions(root / 'requirements.txt'),
+                         bootstrap.locked_versions(root / 'requirements.lock'))
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)

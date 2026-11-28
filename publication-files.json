@@ -38,8 +38,8 @@
     },
     {
       "path": "docs/history.md",
-      "bytes": 2177,
-      "sha256": "de68fe45eca86158ae24af452af501beded31153a0aca3d08c71f120a279f734"
+      "bytes": 2498,
+      "sha256": "424b8b77f40074f79de1ba04c52eded858cdd6b7b57c00cf0acbda997561ce75"
     },
     {
       "path": "docs/publication.md",
@@ -4943,9 +4943,10 @@
     },
     {
       "path": "observer/requirements.txt",
-      "bytes": 79,
-      "sha256": "2504268cb9bb92e44d1abe9f14296959688894cee6f2611984f260137ba39d23",
-      "original_sha256": "2504268cb9bb92e44d1abe9f14296959688894cee6f2611984f260137ba39d23"
+      "bytes": 407,
+      "sha256": "6b68a8e7b2df9c393a6d889f552d33839d47e84c94dd09d1086a3ad914f6cf4b",
+      "original_sha256": "2504268cb9bb92e44d1abe9f14296959688894cee6f2611984f260137ba39d23",
+      "transformation": "Reviewed public source/documentation, metadata, or privacy redaction; original bytes retained privately"
     },
     {
       "path": "observer/scheduling.py",
@@ -4967,9 +4968,10 @@
     },
     {
       "path": "observer/test_bootstrap.py",
-      "bytes": 4339,
-      "sha256": "01b52eb13509e834872f20f85c1c6f03d027df0054291056415cb842ce858d84",
-      "original_sha256": "01b52eb13509e834872f20f85c1c6f03d027df0054291056415cb842ce858d84"
+      "bytes": 4626,
+      "sha256": "e0c11b1ab5efbaea15cd41c1faec554ebb7cc4312c8110d0643a0b39d606daf7",
+      "original_sha256": "01b52eb13509e834872f20f85c1c6f03d027df0054291056415cb842ce858d84",
+      "transformation": "Reviewed public source/documentation, metadata, or privacy redaction; original bytes retained privately"
     },
     {
       "path": "observer/test_control.py",
@@ -5021,9 +5023,10 @@
     },
     {
       "path": "observer/test_storage.py",
-      "bytes": 10789,
-      "sha256": "4a88e006ceb6e1e92b1db660ee6223a55a22b27b687ecde1034f8922effc34a4",
-      "original_sha256": "4a88e006ceb6e1e92b1db660ee6223a55a22b27b687ecde1034f8922effc34a4"
+      "bytes": 11482,
+      "sha256": "ac25fb15a120e5c01a770307795bb01618c2ffe8aaa240b5472ed22341e97918",
+      "original_sha256": "4a88e006ceb6e1e92b1db660ee6223a55a22b27b687ecde1034f8922effc34a4",
+      "transformation": "Reviewed public source/documentation, metadata, or privacy redaction; original bytes retained privately"
     },
     {
       "path": "observer/test_telemetry.py",

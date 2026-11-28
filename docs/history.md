@@ -37,3 +37,8 @@ performed for publication.
 The native firmware regression still checks its historical expected SHA-256
 without requiring redistribution of full patched binary fixtures. Public
 snapshot checks validate the export, not unavailable original evidence.
+
+Publication CI also exposed a scheduling race in a storage-lock test setup. The
+test now waits for the intended competing transaction instead of assuming the
+first visible sample has already committed. Explicit package-scanner pins are
+checked against the bootstrap lock to keep both dependency records consistent.
