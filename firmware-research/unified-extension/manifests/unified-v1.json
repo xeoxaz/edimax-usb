@@ -1,0 +1,41 @@
+{
+  "profile": "unified-v1",
+  "original_sha256": "c083f2db36ef33d0ffffc979aba1d40f55fa9dc38dce50f26e0108a21c080286",
+  "image_sha256": "2ad92e3bf80cf586a63b3017853745254da443f8e56cdd7a29d69df401d452c3",
+  "image_bytes": 16278,
+  "patches": [
+    {
+      "code_address": "0x54dc",
+      "file_offset": "0x14fc",
+      "original": "5551",
+      "replacement": "7ede"
+    },
+    {
+      "code_address": "0x5137",
+      "file_offset": "0x1157",
+      "original": "c6",
+      "replacement": "96"
+    }
+  ],
+  "header_ramcodesize": {
+    "file_offset": "0xc",
+    "original": "de3e",
+    "replacement": "763f"
+  },
+  "append": {
+    "code_address": "0x7ede",
+    "file_offset": "0x3efe",
+    "code_bytes": 150,
+    "padding_bytes": 0,
+    "sha256": "db29ce76311615b44b51b6e77715ca78bd96dbff86811b1980c3553d6034c0ce"
+  },
+  "checksum": {
+    "file_offset": "0x3f94",
+    "little_endian": "7a59",
+    "xor16": 0
+  },
+  "hardware_approved": false,
+  "program_storage": "host RAM only; one synchronous instruction in device H2C scratch",
+  "application_sram_verified_bytes": 0,
+  "source_sha256": "890bee2211c388ef7968cbc2bc47c189dee09e3f5e15db703799cc40b9f12fcf"
+}

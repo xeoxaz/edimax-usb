@@ -1,0 +1,692 @@
+{
+  "file": "/mnt/c/Lab/edimax-usb/firmware-research/crystallink/hardware/alternating-02/trial-2-patched-usbmon.txt",
+  "sha256": "121c57bb25e3739f2d9f9f338b0793785ce06dd2353e68710593c2860d6941a1",
+  "bus": 1,
+  "device_address": 2,
+  "identity_source": "Caller selection; usbmon alone does not carry VID/PID on every record",
+  "records": 118783,
+  "ignored_other_device_records": 0,
+  "malformed_records": [],
+  "capture_duration_seconds": 139.281431,
+  "timestamp_wraps": 0,
+  "endpoints": {
+    "Bi:1:002:1": {
+      "submissions": 4750,
+      "completions": 4757,
+      "submission_errors": 0,
+      "successful_completion_bytes": 4139242,
+      "completion_statuses": {
+        "0": 4757
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 1048
+        },
+        "measurement": {
+          "0": 3705
+        },
+        "after_measurement": {
+          "0": 4
+        }
+      }
+    },
+    "Ci:1:002:0": {
+      "submissions": 50175,
+      "completions": 50247,
+      "submission_errors": 0,
+      "successful_completion_bytes": 55171,
+      "completion_statuses": {
+        "0": 50247
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 4960
+        },
+        "measurement": {
+          "0": 45189
+        },
+        "after_measurement": {
+          "0": 98
+        }
+      }
+    },
+    "Co:1:002:0": {
+      "submissions": 3530,
+      "completions": 3760,
+      "submission_errors": 0,
+      "successful_completion_bytes": 11366,
+      "completion_statuses": {
+        "0": 3760
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 763
+        },
+        "measurement": {
+          "0": 2923
+        },
+        "after_measurement": {
+          "0": 74
+        }
+      }
+    },
+    "Bo:1:002:2": {
+      "submissions": 135,
+      "completions": 135,
+      "submission_errors": 0,
+      "successful_completion_bytes": 30253,
+      "completion_statuses": {
+        "0": 135
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 31
+        },
+        "measurement": {
+          "0": 103
+        },
+        "after_measurement": {
+          "0": 1
+        }
+      }
+    },
+    "Bo:1:002:3": {
+      "submissions": 647,
+      "completions": 647,
+      "submission_errors": 0,
+      "successful_completion_bytes": 101318,
+      "completion_statuses": {
+        "0": 647
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 12
+        },
+        "measurement": {
+          "0": 635
+        }
+      }
+    }
+  },
+  "control_submissions": {
+    "realtek_register_read": 50175,
+    "realtek_register_write": 3530
+  },
+  "negative_completions_or_submission_errors": [],
+  "negative_status_counts": {},
+  "measurement_negative_status_count": 0,
+  "unmatched_completions_or_errors": 352,
+  "submission_tags_reused_before_completion": 35,
+  "pending_at_capture_end": 8,
+  "rx_first_descriptor": {
+    "counts": {
+      "successful_bulk81_completions": 4757,
+      "first_descriptor_decoded": 4757,
+      "layout_consistent_first_descriptors": 4757,
+      "crc_flag_set": 2798,
+      "icv_flag_set": 0,
+      "crc_and_icv_set": 0,
+      "neither_flag_set": 1959,
+      "trailing_urb_bytes_present": 3
+    },
+    "by_phase": {
+      "before_measurement": {
+        "layout_consistent_first_descriptors": 1048,
+        "crc_flag_set": 908,
+        "icv_flag_set": 0,
+        "crc_and_icv_set": 0,
+        "neither_flag_set": 140,
+        "trailing_urb_bytes_present": 0
+      },
+      "measurement": {
+        "layout_consistent_first_descriptors": 3705,
+        "crc_flag_set": 1890,
+        "icv_flag_set": 0,
+        "crc_and_icv_set": 0,
+        "neither_flag_set": 1815,
+        "trailing_urb_bytes_present": 3
+      },
+      "after_measurement": {
+        "layout_consistent_first_descriptors": 4,
+        "crc_flag_set": 0,
+        "icv_flag_set": 0,
+        "crc_and_icv_set": 0,
+        "neither_flag_set": 4,
+        "trailing_urb_bytes_present": 0
+      }
+    },
+    "source": "Exact WSL kernel rtl8192cu/trx.h:71-100; usb.h RTL_RX_DESC_SIZE=24; usb.c noagg path",
+    "scope": "Successful bulk81 URB first descriptor only, length-consistency checked; no frame payload retained",
+    "limits": [
+      "CRC flag means hardware reported a receive FCS error; it is not a USB CRC failure",
+      "ICV is the descriptor integrity-check flag; it does not identify authentication root cause",
+      "No AP, destination, gateway or ping identity is inferred from truncated payload",
+      "Counts omit missing capture records, earlier hardware drops and any later aggregate frames",
+      "Counts are not total radio frame loss or a direct measure of ping loss"
+    ]
+  },
+  "window": {
+    "start_seconds": 581.8292639255524,
+    "end_seconds": 707.0588803291321,
+    "anchor_seconds": 581.831909532,
+    "trial_completed": true,
+    "epoch_minus_monotonic_seconds": 1793676800.2856166,
+    "anchor_offset_spread_seconds": 1.1920928955078125e-06,
+    "method": "Telemetry epoch/monotonic pairs; measurement boundaries mapped by median offset"
+  },
+  "limitations": [
+    "usbmon observes HCD requests/completions, not an external electrical bus analyzer",
+    "Unmatched records may result from capture boundaries; they are not automatically USB errors",
+    "Payloads may be truncated to 32 bytes; lengths are URB metadata, not captured-payload lengths",
+    "Successful USB completion does not prove over-the-air Wi-Fi delivery",
+    "Post-measurement cancellation statuses are separated, not silently discarded",
+    "No observed interrupt URB does not prove the descriptor endpoint is unusable"
+  ],
+  "capture_statistics": {
+    "available": true,
+    "before": {
+      "nreaders": 0,
+      "events": 145414,
+      "text_lost": 9390
+    },
+    "after": {
+      "nreaders": 0,
+      "events": 265108,
+      "text_lost": 10301
+    },
+    "delta": {
+      "events": 119694,
+      "text_lost": 911
+    },
+    "counter_reset_detected": false,
+    "text_loss_verified_zero": false,
+    "scope": "Bus-global text statistics; absence of loss is not hardware bus attestation"
+  },
+  "kernel": {
+    "available": true,
+    "aligned": true,
+    "method": "complete_prefix",
+    "new_lines": 32,
+    "diagnostic_lines": [
+      {
+        "line": "[  594.995038] wlu1: deauthenticated from 02:00:00:00:00:01 (Reason: 34=DISASSOC_LOW_ACK)",
+        "monotonic_seconds": 594.995038,
+        "phase": "measurement"
+      },
+      {
+        "line": "[  633.838183] wlu1: deauthenticated from 02:00:00:00:00:01 (Reason: 34=DISASSOC_LOW_ACK)",
+        "monotonic_seconds": 633.838183,
+        "phase": "measurement"
+      },
+      {
+        "line": "[  691.199058] wlu1: deauthenticated from 02:00:00:00:00:01 (Reason: 34=DISASSOC_LOW_ACK)",
+        "monotonic_seconds": 691.199058,
+        "phase": "measurement"
+      },
+      {
+        "line": "[  707.108376] wlu1: deauthenticating from 02:00:00:00:00:01 by local choice (Reason: 3=DEAUTH_LEAVING)",
+        "monotonic_seconds": 707.108376,
+        "phase": "after_measurement"
+      }
+    ],
+    "scope": "Kernel messages are diagnostics; deauthentication is not automatically a USB error"
+  },
+  "radio_correlations": {
+    "available": true,
+    "recorded_replies": 263,
+    "distinct_reply_sequences": 263,
+    "missing_sequence_count": 337,
+    "missing_sequence_ranges": [
+      {
+        "first_seq": 1,
+        "last_seq": 1,
+        "missing_count": 1,
+        "preceding_reply": null,
+        "following_reply": {
+          "epoch": 1793677382.368197,
+          "seq": 2,
+          "rtt_ms": 42.4
+        },
+        "reply_bracket_seconds": null
+      },
+      {
+        "first_seq": 19,
+        "last_seq": 44,
+        "missing_count": 26,
+        "preceding_reply": {
+          "epoch": 1793677385.540082,
+          "seq": 18,
+          "rtt_ms": 5.23
+        },
+        "following_reply": {
+          "epoch": 1793677391.286504,
+          "seq": 45,
+          "rtt_ms": 221.0
+        },
+        "reply_bracket_seconds": 5.746422052383423
+      },
+      {
+        "first_seq": 50,
+        "last_seq": 96,
+        "missing_count": 47,
+        "preceding_reply": {
+          "epoch": 1793677391.875622,
+          "seq": 49,
+          "rtt_ms": 3.49
+        },
+        "following_reply": {
+          "epoch": 1793677402.804825,
+          "seq": 97,
+          "rtt_ms": 15.0
+        },
+        "reply_bracket_seconds": 10.929203033447266
+      },
+      {
+        "first_seq": 233,
+        "last_seq": 293,
+        "missing_count": 61,
+        "preceding_reply": {
+          "epoch": 1793677429.889525,
+          "seq": 232,
+          "rtt_ms": 2.33
+        },
+        "following_reply": {
+          "epoch": 1793677443.654904,
+          "seq": 294,
+          "rtt_ms": 13.0
+        },
+        "reply_bracket_seconds": 13.765378952026367
+      },
+      {
+        "first_seq": 335,
+        "last_seq": 478,
+        "missing_count": 144,
+        "preceding_reply": {
+          "epoch": 1793677451.749969,
+          "seq": 334,
+          "rtt_ms": 79.4
+        },
+        "following_reply": {
+          "epoch": 1793677481.601604,
+          "seq": 479,
+          "rtt_ms": 212.0
+        },
+        "reply_bracket_seconds": 29.851634979248047
+      },
+      {
+        "first_seq": 501,
+        "last_seq": 558,
+        "missing_count": 58,
+        "preceding_reply": {
+          "epoch": 1793677485.613476,
+          "seq": 500,
+          "rtt_ms": 4.78
+        },
+        "following_reply": {
+          "epoch": 1793677498.666324,
+          "seq": 559,
+          "rtt_ms": 12.4
+        },
+        "reply_bracket_seconds": 13.052847862243652
+      }
+    ],
+    "noncompleted_sample_spans": [
+      {
+        "first_noncompleted_sample": {
+          "epoch": 1793677396.137364,
+          "state": "SCANNING"
+        },
+        "last_noncompleted_sample": {
+          "epoch": 1793677396.137364,
+          "state": "SCANNING"
+        },
+        "previous_completed_sample": {
+          "epoch": 1793677394.1233554,
+          "state": "COMPLETED"
+        },
+        "next_completed_sample": {
+          "epoch": 1793677398.1529791,
+          "state": "COMPLETED"
+        }
+      },
+      {
+        "first_noncompleted_sample": {
+          "epoch": 1793677434.13667,
+          "state": "DISCONNECTED"
+        },
+        "last_noncompleted_sample": {
+          "epoch": 1793677434.13667,
+          "state": "DISCONNECTED"
+        },
+        "previous_completed_sample": {
+          "epoch": 1793677432.1244705,
+          "state": "COMPLETED"
+        },
+        "next_completed_sample": {
+          "epoch": 1793677436.154345,
+          "state": "COMPLETED"
+        }
+      },
+      {
+        "first_noncompleted_sample": {
+          "epoch": 1793677492.1350324,
+          "state": "SCANNING"
+        },
+        "last_noncompleted_sample": {
+          "epoch": 1793677492.1350324,
+          "state": "SCANNING"
+        },
+        "previous_completed_sample": {
+          "epoch": 1793677490.121156,
+          "state": "COMPLETED"
+        },
+        "next_completed_sample": {
+          "epoch": 1793677494.1485548,
+          "state": "COMPLETED"
+        }
+      }
+    ],
+    "sample_state_counts": {
+      "COMPLETED": 60,
+      "SCANNING": 2,
+      "DISCONNECTED": 1
+    },
+    "station_counter_observations": {
+      "tx retries": {
+        "samples": 60,
+        "first": {
+          "epoch": 1793677382.117526,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677506.131901,
+          "value": 0
+        },
+        "sum_observed_nondecreasing_increments": 0,
+        "decreases_or_resets": []
+      },
+      "tx failed": {
+        "samples": 60,
+        "first": {
+          "epoch": 1793677382.117526,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677506.131901,
+          "value": 0
+        },
+        "sum_observed_nondecreasing_increments": 0,
+        "decreases_or_resets": []
+      },
+      "rx drop misc": {
+        "samples": 60,
+        "first": {
+          "epoch": 1793677382.117526,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677506.131901,
+          "value": 37
+        },
+        "sum_observed_nondecreasing_increments": 282,
+        "decreases_or_resets": [
+          {
+            "before": {
+              "epoch": 1793677394.1233554,
+              "value": 41
+            },
+            "after": {
+              "epoch": 1793677398.1529791,
+              "value": 0
+            }
+          },
+          {
+            "before": {
+              "epoch": 1793677432.1244705,
+              "value": 129
+            },
+            "after": {
+              "epoch": 1793677436.154345,
+              "value": 0
+            }
+          },
+          {
+            "before": {
+              "epoch": 1793677490.121156,
+              "value": 75
+            },
+            "after": {
+              "epoch": 1793677494.1485548,
+              "value": 0
+            }
+          }
+        ]
+      },
+      "beacon loss": {
+        "samples": 60,
+        "first": {
+          "epoch": 1793677382.117526,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677506.131901,
+          "value": 0
+        },
+        "sum_observed_nondecreasing_increments": 0,
+        "decreases_or_resets": []
+      },
+      "tx packets": {
+        "samples": 60,
+        "first": {
+          "epoch": 1793677382.117526,
+          "value": 19
+        },
+        "last": {
+          "epoch": 1793677506.131901,
+          "value": 85
+        },
+        "sum_observed_nondecreasing_increments": 592,
+        "decreases_or_resets": [
+          {
+            "before": {
+              "epoch": 1793677394.1233554,
+              "value": 80
+            },
+            "after": {
+              "epoch": 1793677398.1529791,
+              "value": 19
+            }
+          },
+          {
+            "before": {
+              "epoch": 1793677432.1244705,
+              "value": 198
+            },
+            "after": {
+              "epoch": 1793677436.154345,
+              "value": 5
+            }
+          },
+          {
+            "before": {
+              "epoch": 1793677490.121156,
+              "value": 289
+            },
+            "after": {
+              "epoch": 1793677494.1485548,
+              "value": 17
+            }
+          }
+        ]
+      },
+      "rx packets": {
+        "samples": 60,
+        "first": {
+          "epoch": 1793677382.117526,
+          "value": 189
+        },
+        "last": {
+          "epoch": 1793677506.131901,
+          "value": 304
+        },
+        "sum_observed_nondecreasing_increments": 2360,
+        "decreases_or_resets": [
+          {
+            "before": {
+              "epoch": 1793677394.1233554,
+              "value": 410
+            },
+            "after": {
+              "epoch": 1793677398.1529791,
+              "value": 36
+            }
+          },
+          {
+            "before": {
+              "epoch": 1793677432.1244705,
+              "value": 800
+            },
+            "after": {
+              "epoch": 1793677436.154345,
+              "value": 14
+            }
+          },
+          {
+            "before": {
+              "epoch": 1793677490.121156,
+              "value": 1117
+            },
+            "after": {
+              "epoch": 1793677494.1485548,
+              "value": 32
+            }
+          }
+        ]
+      }
+    },
+    "measurement_deauthentication_events": [
+      {
+        "kernel_line": "[  594.995038] wlu1: deauthenticated from 02:00:00:00:00:01 (Reason: 34=DISASSOC_LOW_ACK)",
+        "monotonic_seconds": 594.995038,
+        "mapped_epoch": 1793677395.2806547,
+        "seconds_after_measurement_start": 13.165774074447654,
+        "reason": 34,
+        "local_choice": false,
+        "next_kernel_associated_seconds": 596.691441,
+        "until_next_kernel_associated_seconds": 1.696403000000032,
+        "last_reply_before": {
+          "epoch": 1793677391.875622,
+          "seq": 49,
+          "rtt_ms": 3.49
+        },
+        "first_reply_after": {
+          "epoch": 1793677402.804825,
+          "seq": 97,
+          "rtt_ms": 15.0
+        },
+        "missing_sequence_ranges_bracketing_event": [
+          {
+            "first_seq": 50,
+            "last_seq": 96,
+            "missing_count": 47,
+            "preceding_reply": {
+              "epoch": 1793677391.875622,
+              "seq": 49,
+              "rtt_ms": 3.49
+            },
+            "following_reply": {
+              "epoch": 1793677402.804825,
+              "seq": 97,
+              "rtt_ms": 15.0
+            },
+            "reply_bracket_seconds": 10.929203033447266
+          }
+        ]
+      },
+      {
+        "kernel_line": "[  633.838183] wlu1: deauthenticated from 02:00:00:00:00:01 (Reason: 34=DISASSOC_LOW_ACK)",
+        "monotonic_seconds": 633.838183,
+        "mapped_epoch": 1793677434.1237996,
+        "seconds_after_measurement_start": 52.00891907444759,
+        "reason": 34,
+        "local_choice": false,
+        "next_kernel_associated_seconds": 635.559907,
+        "until_next_kernel_associated_seconds": 1.7217239999999947,
+        "last_reply_before": {
+          "epoch": 1793677429.889525,
+          "seq": 232,
+          "rtt_ms": 2.33
+        },
+        "first_reply_after": {
+          "epoch": 1793677443.654904,
+          "seq": 294,
+          "rtt_ms": 13.0
+        },
+        "missing_sequence_ranges_bracketing_event": [
+          {
+            "first_seq": 233,
+            "last_seq": 293,
+            "missing_count": 61,
+            "preceding_reply": {
+              "epoch": 1793677429.889525,
+              "seq": 232,
+              "rtt_ms": 2.33
+            },
+            "following_reply": {
+              "epoch": 1793677443.654904,
+              "seq": 294,
+              "rtt_ms": 13.0
+            },
+            "reply_bracket_seconds": 13.765378952026367
+          }
+        ]
+      },
+      {
+        "kernel_line": "[  691.199058] wlu1: deauthenticated from 02:00:00:00:00:01 (Reason: 34=DISASSOC_LOW_ACK)",
+        "monotonic_seconds": 691.199058,
+        "mapped_epoch": 1793677491.4846747,
+        "seconds_after_measurement_start": 109.36979407444767,
+        "reason": 34,
+        "local_choice": false,
+        "next_kernel_associated_seconds": 692.939972,
+        "until_next_kernel_associated_seconds": 1.7409139999999752,
+        "last_reply_before": {
+          "epoch": 1793677485.613476,
+          "seq": 500,
+          "rtt_ms": 4.78
+        },
+        "first_reply_after": {
+          "epoch": 1793677498.666324,
+          "seq": 559,
+          "rtt_ms": 12.4
+        },
+        "missing_sequence_ranges_bracketing_event": [
+          {
+            "first_seq": 501,
+            "last_seq": 558,
+            "missing_count": 58,
+            "preceding_reply": {
+              "epoch": 1793677485.613476,
+              "seq": 500,
+              "rtt_ms": 4.78
+            },
+            "following_reply": {
+              "epoch": 1793677498.666324,
+              "seq": 559,
+              "rtt_ms": 12.4
+            },
+            "reply_bracket_seconds": 13.052847862243652
+          }
+        ]
+      }
+    ],
+    "limits": [
+      "Reply timestamps bound gaps; individual missing request transmission times were not captured",
+      "Two-second telemetry can miss short disconnections; kernel events supplement it",
+      "Counter decreases indicate resets/wrap/reassociation; positive increments are observations, not a complete loss count",
+      "rtl8192cu reported TX ACK/retry counters are not reliable proof of RF delivery",
+      "Correlation with AP low-ack deauthentication does not identify its underlying cause",
+      "USB/IP, mailbox polling, filesystem tracing, scheduling and RF conditions remain possible confounders"
+    ]
+  }
+}

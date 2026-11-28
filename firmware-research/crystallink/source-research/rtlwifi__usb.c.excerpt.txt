@@ -1,0 +1,97 @@
+Source: drivers/net/wireless/realtek/rtlwifi/usb.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+SHA256 whole source: 8ac431730aeec575c351b10a836e4c83b2f5af883722b89e68a77c493440e54c
+SPDX: GPL-2.0 (original source headers retained in upstream tree)
+
+Lines 20-55
+20: #define	REALTEK_USB_VENQT_WRITE			0x40
+21: #define REALTEK_USB_VENQT_CMD_REQ		0x05
+22: #define	REALTEK_USB_VENQT_CMD_IDX		0x00
+23: 
+24: #define MAX_USBCTRL_VENDORREQ_TIMES		10
+25: 
+26: static void _rtl_usb_cleanup_tx(struct ieee80211_hw *hw);
+27: 
+28: static void _usbctrl_vendorreq_sync(struct usb_device *udev, u8 reqtype,
+29: 				   u16 value, void *pdata, u16 len)
+30: {
+31: 	unsigned int pipe;
+32: 	int status;
+33: 	int vendorreq_times = 0;
+34: 	static int count;
+35: 
+36: 	if (reqtype == REALTEK_USB_VENQT_READ)
+37: 		pipe = usb_rcvctrlpipe(udev, 0); /* read_in */
+38: 	else
+39: 		pipe = usb_sndctrlpipe(udev, 0); /* write_out */
+40: 
+41: 	do {
+42: 		status = usb_control_msg(udev, pipe, REALTEK_USB_VENQT_CMD_REQ,
+43: 					 reqtype, value, REALTEK_USB_VENQT_CMD_IDX,
+44: 					 pdata, len, 1000);
+45: 		if (status < 0) {
+46: 			/* firmware download is checksumed, don't retry */
+47: 			if ((value >= FW_8192C_START_ADDRESS &&
+48: 			    value <= FW_8192C_END_ADDRESS))
+49: 				break;
+50: 		} else {
+51: 			break;
+52: 		}
+53: 	} while (++vendorreq_times < MAX_USBCTRL_VENDORREQ_TIMES);
+54: 
+55: 	if (status < 0 && count++ < 4)
+
+Lines 235-286
+235: 
+236: static int _rtl_usb_init(struct ieee80211_hw *hw)
+237: {
+238: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+239: 	struct rtl_usb_priv *usb_priv = rtl_usbpriv(hw);
+240: 	struct rtl_usb *rtlusb = rtl_usbdev(usb_priv);
+241: 	int err;
+242: 	u8 epidx;
+243: 	struct usb_interface	*usb_intf = rtlusb->intf;
+244: 	u8 epnums = usb_intf->cur_altsetting->desc.bNumEndpoints;
+245: 
+246: 	rtlusb->out_ep_nums = rtlusb->in_ep_nums = 0;
+247: 	for (epidx = 0; epidx < epnums; epidx++) {
+248: 		struct usb_endpoint_descriptor *pep_desc;
+249: 
+250: 		pep_desc = &usb_intf->cur_altsetting->endpoint[epidx].desc;
+251: 
+252: 		if (usb_endpoint_dir_in(pep_desc)) {
+253: 			if (usb_endpoint_xfer_bulk(pep_desc)) {
+254: 				/* The vendor drivers assume there is only one
+255: 				 * bulk in ep and that it's the first in ep.
+256: 				 */
+257: 				if (rtlusb->in_ep_nums == 0)
+258: 					rtlusb->in_ep = usb_endpoint_num(pep_desc);
+259: 				else
+260: 					pr_warn("%s: bulk in endpoint is not the first in endpoint\n",
+261: 						__func__);
+262: 			}
+263: 
+264: 			rtlusb->in_ep_nums++;
+265: 		} else if (usb_endpoint_dir_out(pep_desc)) {
+266: 			if (rtlusb->out_ep_nums < RTL_USB_MAX_BULKOUT_NUM) {
+267: 				if (usb_endpoint_xfer_bulk(pep_desc))
+268: 					rtlusb->out_eps[rtlusb->out_ep_nums] =
+269: 							usb_endpoint_num(pep_desc);
+270: 			} else {
+271: 				pr_warn("%s: found more bulk out endpoints than the expected %d\n",
+272: 					__func__, RTL_USB_MAX_BULKOUT_NUM);
+273: 			}
+274: 
+275: 			rtlusb->out_ep_nums++;
+276: 		}
+277: 
+278: 		rtl_dbg(rtlpriv, COMP_INIT, DBG_DMESG,
+279: 			"USB EP(0x%02x), MaxPacketSize=%d, Interval=%d\n",
+280: 			pep_desc->bEndpointAddress, pep_desc->wMaxPacketSize,
+281: 			pep_desc->bInterval);
+282: 	}
+283: 
+284: 	if (rtlusb->out_ep_nums == 0) {
+285: 		pr_err("No output end points found\n");
+286: 		return -EINVAL;
+

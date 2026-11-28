@@ -1,0 +1,15 @@
+{
+  "transactions": 215,
+  "native_events": 0,
+  "custom_events": 215,
+  "sequence_gaps": [],
+  "scan_exit": 0,
+  "target_ssid_observed": true,
+  "median_ms": 7.7413830000026,
+  "maximum_ms": 9.599971000000096,
+  "elapsed_seconds": 7.701837927,
+  "client_cpu_seconds": 0.524861867,
+  "retained_application_sram_bytes": 0,
+  "stock_sender_preserved": true,
+  "association_tested": false
+}

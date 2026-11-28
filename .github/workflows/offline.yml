@@ -1,0 +1,14 @@
+name: Edimax Windows offline verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: python -B observer/bootstrap.py --setup-only
+      - run: python -B tools/verify.py

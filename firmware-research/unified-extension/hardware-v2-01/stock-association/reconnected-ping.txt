@@ -1,0 +1,6 @@
+PING 192.0.2.2 (192.0.2.2) from 192.0.2.4 wlu1: 56(84) bytes of data.
+
+--- 192.0.2.2 ping statistics ---
+20 packets transmitted, 0 received, 100% packet loss, time 3874ms
+
+ping: Warning: source address might be selected on device other than: wlu1

@@ -1,0 +1,59 @@
+{
+  "derived_from": "unified-extension/hardware_unified.sh",
+  "source_sha256": "c817e483e673f65f643188660f8c83251eb214255b315402bb58337112c2b73a",
+  "derivative_sha256": "131bbfb06706ae3c010f579d6f8fdfe885c41dd849177925806badca343480f9",
+  "changes": [
+    "Require exactly one new output label",
+    "Fix association/production/unified-v2/normal modes",
+    "Relocate output to crystallink/hardware/LABEL",
+    "Verify bcdDevice0200 and production CU parameter absence",
+    "Verify immutable input source/image/helper hashes and copy this derivation into output"
+  ],
+  "source_files": [
+    {
+      "path": "unified-extension/hardware_unified.sh",
+      "sha256": "c817e483e673f65f643188660f8c83251eb214255b315402bb58337112c2b73a"
+    },
+    {
+      "path": "unified-extension/exercise_association.py",
+      "sha256": "9e5c1d8f2fa71aedc4706baee46c9dd542326deff7135233ff117cb9498d4e7b"
+    },
+    {
+      "path": "unified-extension/workload.py",
+      "sha256": "4de018980b42e776d4f16682415f617cfdc3d92f942486ceedb7927764ed274d"
+    },
+    {
+      "path": "unified-extension/unified_client.py",
+      "sha256": "6239c704c1dfe9806ed854cb4e761b13ae02e38593f86ac4d7272964dddcafb3"
+    },
+    {
+      "path": "unified-extension/programs.py",
+      "sha256": "c1d62287e90df6fe4eaee6372111aac9f83ab260b72c12f51222b8318f1c2914"
+    },
+    {
+      "path": "unified-extension/submission_probe.py",
+      "sha256": "4361b8b220740a8b95284f3a4d2dab5fea28d8b9d3ee59b993610b53ac7862e5"
+    },
+    {
+      "path": "native-extension/native_client.py",
+      "sha256": "cdf41d2c8173e809b11ca2f163f8b435553d8334dcacfc09215d4bb2226c9a79"
+    },
+    {
+      "path": "native-extension/driver/edimax_h2c.ko",
+      "sha256": "918a22c87e98f3b2aa107d326d1846bb5be3643e8debbe0b8373c2e393323c86"
+    },
+    {
+      "path": "read_status.py",
+      "sha256": "71685153456362edecc68cd2721a05a07326ac303355162d7874886fa70fda07"
+    },
+    {
+      "path": "unified-extension/manifests/unified-v2.bin",
+      "sha256": "edf34dfa20107fd48501f2cf7a937d85b7fef4e7ea6b325a5471f74851a75a42"
+    },
+    {
+      "path": "unified-extension/manifests/unified-v2.json",
+      "sha256": "18ecad3006a8ebe267737ddab8ca320d598de2838eb30cc75c5c38b0df99b55a"
+    }
+  ],
+  "hardware_executed_during_preparation": false
+}

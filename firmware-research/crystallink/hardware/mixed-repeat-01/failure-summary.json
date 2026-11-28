@@ -1,0 +1,84 @@
+{
+  "verification_passed": true,
+  "experiment_passed": false,
+  "ping_sent": 600,
+  "ping_received": 410,
+  "loss_percent": 31.666666666666668,
+  "failed_gate": "Stock baseline below 98% gateway delivery; refusing a firmware comparison",
+  "experiment_exit_code": 1,
+  "custom_image_stage_reached": false,
+  "helper_load_stage_reached": false,
+  "stage_evidence": "Verified harness aborts on failed stock command before helper insertion and candidate load; no experimental status or native association directory exists",
+  "loaded_manifest_interpretation": "Planned candidate metadata copied before stock test, not evidence that the candidate was loaded",
+  "native_events_recorded": 0,
+  "custom_events_recorded": 0,
+  "programs_executed": 0,
+  "stock_and_recovery": {
+    "stock-status.jsonl": {
+      "status": {
+        "fw_status_hex": "c6000300",
+        "checksum_bit": true,
+        "init_ready_bit": true
+      },
+      "counts": {
+        "c650": 114,
+        "c750": 135,
+        "f360": 1
+      },
+      "sha256": "419ddf70cfe38a762bbc338a20dfa69670684b4461af32543b0c6b9639187685"
+    },
+    "restored-status.jsonl": {
+      "status": {
+        "fw_status_hex": "c6000300",
+        "checksum_bit": true,
+        "init_ready_bit": true
+      },
+      "counts": {
+        "c750": 122,
+        "c650": 128
+      },
+      "sha256": "43bec20f90b329ed99db3514ce9c774aee99b539899abf5ed30f5ffaf87fae97"
+    }
+  },
+  "source_hashes_verified": 11,
+  "capture_statistics": {
+    "available": true,
+    "before": {
+      "nreaders": 0,
+      "events": 696972,
+      "text_lost": 12164
+    },
+    "after": {
+      "nreaders": 1,
+      "events": 824018,
+      "text_lost": 12164
+    },
+    "delta": {
+      "events": 127046,
+      "text_lost": 0
+    },
+    "counter_reset_detected": false,
+    "text_loss_verified_zero": true,
+    "scope": "Bus-global text statistics; absence of loss is not hardware bus attestation"
+  },
+  "negative_captured_usb_statuses": {
+    "-2": 15
+  },
+  "rx_first_descriptor_full_capture": {
+    "successful_bulk81_completions": 6293,
+    "first_descriptor_decoded": 6293,
+    "layout_consistent_first_descriptors": 6293,
+    "crc_flag_set": 4064,
+    "icv_flag_set": 0,
+    "crc_and_icv_set": 0,
+    "neither_flag_set": 2229,
+    "trailing_urb_bytes_present": 8
+  },
+  "scope": "Whole capture includes stock initialization, failed stock test and restoration; no measurement window reconstructed",
+  "limits": [
+    "15 ENOENT bulk-IN cancellation statuses are retained, not reported as measurement failures",
+    "CRC counts cover the entire lifecycle, not just ping measurement; no packet/AP identity inferred",
+    "Zero capture text loss does not make usbmon an electrical USB analyzer",
+    "This failed stock gate provides no new patched-versus-stock mixed comparison"
+  ]
+}

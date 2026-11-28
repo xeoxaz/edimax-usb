@@ -1,0 +1,44 @@
+{
+  "custom_transactions": 61,
+  "native_events_stock": 3,
+  "native_events_patched": 3,
+  "sequence_gaps": 0,
+  "h2c_slots": {
+    "0": 16,
+    "1": 15,
+    "2": 15,
+    "3": 15
+  },
+  "double_read_frames_matched": 67,
+  "successful_acknowledgments_after_matching_reads": 67,
+  "host_c2h_payload_writes": 0,
+  "one_shot_tx_report_descriptors": 6,
+  "tx_descriptor_xor_valid": true,
+  "descriptor_bytes": [
+    "7e00208c2000c0000000080000001d000830000053ff010000a00000f1e30000",
+    "7e00208c2000c0000000080000003c000830000053ff010000a00000d0e30000",
+    "7e00208c2000c0000000080000005a000830000053ff010000a00000b6e30000",
+    "7e00208c2000c0000000080000001e000830000053ff010000a00000f2e30000",
+    "7e00208c2000c0000000080000003e000830000053ff010000a00000d2e30000",
+    "7e00208c2000c0000000080000005d000830000053ff010000a00000b1e30000"
+  ],
+  "native_frames": [
+    "830c00020013000001c4",
+    "8321010c0012000001c4",
+    "833601040010000001c4"
+  ],
+  "trace_records_lost": 0,
+  "stock_sender_unchanged": true,
+  "stock_restoration_verified": true,
+  "firmware_sha256": "2ad92e3bf80cf586a63b3017853745254da443f8e56cdd7a29d69df401d452c3",
+  "program_executions": 60,
+  "distinct_programs": 5,
+  "program_uploads": 60,
+  "incomplete_generations": [],
+  "adapter_application_sram_bytes": 0,
+  "firmware_window_writes_between_custom_commands": 0,
+  "whole_workload_passed": true,
+  "experimental_exit_code": 0,
+  "retry_evidence": null,
+  "scope": "Captured paired stock/unified workload; host-backed program storage"
+}

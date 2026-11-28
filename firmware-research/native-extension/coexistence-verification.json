@@ -1,0 +1,35 @@
+{
+  "custom_transactions": 301,
+  "native_events_stock": 3,
+  "native_events_patched": 3,
+  "sequence_gaps": 0,
+  "h2c_slots": {
+    "0": 76,
+    "1": 75,
+    "2": 75,
+    "3": 75
+  },
+  "double_read_frames_matched": 307,
+  "successful_acknowledgments_after_matching_reads": 307,
+  "host_c2h_payload_writes": 0,
+  "one_shot_tx_report_descriptors": 6,
+  "tx_descriptor_xor_valid": true,
+  "descriptor_bytes": [
+    "7e00208c2000c00000000800000013000830000053ff010000a00000ffe30000",
+    "7e00208c2000c0000000080000002c000830000053ff010000a00000c0e30000",
+    "7e00208c2000c00000000800000044000830000053ff010000a00000a8e30000",
+    "7e00208c2000c00000000800000014000830000053ff010000a00000f8e30000",
+    "7e00208c2000c00000000800000033000830000053ff010000a00000dfe30000",
+    "7e00208c2000c00000000800000051000830000053ff010000a00000bde30000"
+  ],
+  "native_frames": [
+    "831601060013000001c4",
+    "836700050010000001c4",
+    "83b9000e0010000001c4"
+  ],
+  "trace_records_lost": 0,
+  "stock_sender_unchanged": true,
+  "stock_restoration_verified": true,
+  "firmware_sha256": "2f7a74a9732c5a4c970b98cc804bcb192d6976dd863b80c62eb570d20f1f6326",
+  "scope": "One paired association run; bounded commands and three native reports per profile"
+}

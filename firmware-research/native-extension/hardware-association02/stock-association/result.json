@@ -1,0 +1,19 @@
+{
+  "profile": "stock",
+  "ssid": "REDACTED_NETWORK",
+  "association": true,
+  "dhcp": true,
+  "association_seconds": 1.7676882700000078,
+  "address": "192.0.2.3",
+  "gateway": "192.0.2.2",
+  "ping_exit": 0,
+  "connected_after_workload": true,
+  "native_events": 0,
+  "custom_events": 0,
+  "sequence_gaps": [],
+  "disconnection_verified": true,
+  "elapsed_seconds": 14.161626958000056,
+  "client_cpu_seconds": 0.611609099,
+  "default_route_unchanged": true,
+  "dns_unchanged": true
+}

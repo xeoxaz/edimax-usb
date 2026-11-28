@@ -1,0 +1,287 @@
+{
+  "scope": "Reviewed source upgrades only; original hardware evidence and inventories remain unchanged",
+  "baseline_commit": "74bdcc27668ea523c97106e83aae46c7e9c4f77e",
+  "manifests": {
+    "firmware-research/native-extension/ARTIFACT-SHA256.json": "f0ec006dbe29faceb1164f05b349b3f92211b4873b5cd142132d937321f38091",
+    "firmware-research/unified-extension/ARTIFACT-SHA256.json": "691c4224d2f537ed22756ae0b58ae665c6d1e1e9d395a84afe74501027eb343b",
+    "firmware-research/crystallink/ARTIFACT-SHA256.json": "316b59df67289771b07d6964ed2ce6225b30d4e69011ad6649167bf344ff8fe0"
+  },
+  "recovery_manifest_sha256": "0f670a9789fc38c25a690e2a66371792f1fc2fabecea68c0513daea46ce3f0f1",
+  "sources": {
+    "firmware-research/build_code_retention.py": {
+      "original_sha256": "f070282c1b8f7a3ae26a472b377cbe6bd47f3a38c46c6a2adb4eab58b794a7bd",
+      "current_sha256": "889e5ae42155040624983027a7701dd3c1dd533f573af5948c06b283d154b738"
+    },
+    "firmware-research/build_stack_observer.py": {
+      "original_sha256": "e6d43469a40f5ed8c1f68de1e51cd7c144c1f76acc8c183c3586a28bb24a98f6",
+      "current_sha256": "fe20438a63b77b3bddc9a2ee6abbdeff281a34796411f3354d1499ffa5a6e60c"
+    },
+    "firmware-research/build_stack_roundtrip.py": {
+      "original_sha256": "1949dc163ce986d2d865f35577ebf7425eb5c08e0d7f3c5e62451d5fbf70ceba",
+      "current_sha256": "853aaf9e472c749bbdd2aab1540d70c7c92c6c37714305d09d1df7d9dd52a66b"
+    },
+    "firmware-research/crystallink/README.md": {
+      "original_sha256": "1289ca92b9eb5ab3517142514d21af42ecbd4778e6a6d045f46f7c1cfb1fa379",
+      "current_sha256": "14b3352eb9805d3a8c39aa9636511a17077551183c75a1d64965dc27937298b8"
+    },
+    "firmware-research/crystallink/analyze_alternating.py": {
+      "original_sha256": "d5f8aead4bd90a3d933f4d3513c1c3ff8b0ee05cf233719213676559bdc85ee2",
+      "current_sha256": "050147e4d91fc8fa18013289790ce7a2a3ae0435aab2abc4e548ddc074dd80d7"
+    },
+    "firmware-research/crystallink/controller/controller.py": {
+      "original_sha256": "9eee74a46816c49e59d0b23650463e71c2f2523eb770f215ef7f5c3e11271fa0",
+      "current_sha256": "f59712dc6c1798dc9f4de508c9823ef1435263adff83c97dac038b1aeb25e9b4"
+    },
+    "firmware-research/crystallink/descriptor_cycle.sh": {
+      "original_sha256": "3697e72230682ccf935be706784a4c85098916e5ab55d74351b310cad08e6b22",
+      "current_sha256": "e683e47860fb328cef12169a3d3547a9e72fd84c9148141f8d0e4e909ae7c6bd"
+    },
+    "firmware-research/crystallink/descriptor_probe.py": {
+      "original_sha256": "517baad56ae52ac9fb88bb112c75c6e856864949c2107cf76b3d7ab6c0b25f08",
+      "current_sha256": "7021c6661dcf166006314fba916e95f913fafd1e12864e0f8c48c92541ca0829"
+    },
+    "firmware-research/crystallink/reliability/run_alternating.sh": {
+      "original_sha256": "47103d801bee21ddfd3d395dc484aaa885ef24fc1ea80bca1ad8de7ba38a71f4",
+      "current_sha256": "cac74178e2f6b870df80b19abd388512089cd7daae80a8af6612279188c54f72"
+    },
+    "firmware-research/crystallink/reliability/run_mixed_repeat.sh": {
+      "original_sha256": "131bbfb06706ae3c010f579d6f8fdfe885c41dd849177925806badca343480f9",
+      "current_sha256": "3193ce48576e76f85ac3f1ad25354e7f9043b15b340c75455730232038997cc3"
+    },
+    "firmware-research/crystallink/reliability/trial.py": {
+      "original_sha256": "f601b5d58d3dfefe9038cf2e5e3d138ebaa15a6976aa51ad83b875c5743400e8",
+      "current_sha256": "e1272068ab67514d98eac984908d5c2f64cfdde34a487822e2d3edc826b050cc"
+    },
+    "firmware-research/crystallink/verify_artifacts.py": {
+      "original_sha256": "e4e1075a4dcea1b73669c2a7d01efe7080d6cd8938fcb0ff6914c6177a2ab12b",
+      "current_sha256": "a50ce9ef09799cea11549d471bd54a03e90824a49a75d292b1489aba9bc159f8"
+    },
+    "firmware-research/crystallink/verify_descriptors.py": {
+      "original_sha256": "347afbcaa22adea7537172dbbde22e4b406e4658a7eee927587ef6f6d98ffc6a",
+      "current_sha256": "ea428665ff017106af64ba87c8e7f5a80ace3535044b60cf9541a8d9e83d118e"
+    },
+    "firmware-research/crystallink/verify_failed_mixed.py": {
+      "original_sha256": "8c3f349eb8d7dbdb87c5e54ab1a26cadef826abcf73a12e6a5a5f1e725873027",
+      "current_sha256": "694c5875d020723e77c5b73443992d1add1c9caf230f79de12829119c41f291b"
+    },
+    "firmware-research/crystallink/verify_preservation.py": {
+      "original_sha256": "2be2c3722b7dd76c5711746d6d653b61d6284b185da4d670d6275606cd9cf258",
+      "current_sha256": "91ee37dea04d5921af6ac149c654ac09fda2c04cecae6affef1e4e0ee9d1091b"
+    },
+    "firmware-research/live-experiments/build_offline.py": {
+      "original_sha256": "042bb3d786f97e663dac5fb13832f768edb833260ca70c073695cb04b188fb18",
+      "current_sha256": "135f50ff169ddf724c9e813289a9c19dbdc0e3a1a320bb862f96bf976d155fec"
+    },
+    "firmware-research/live-experiments/exercise_live.py": {
+      "original_sha256": "63cc2a3dc2743269b4ad518ac48287a7e7239ff36a93b4af8a006cedfd68431c",
+      "current_sha256": "978df9f717c190aa111ded21f4ce0051ac3690e3efb67eadba423a5b5017df1a"
+    },
+    "firmware-research/live-experiments/test_exhaustive.py": {
+      "original_sha256": "38f8d5d8bf8257676857ef42a48cd30e515bcfb4ec2669acd70d5c76024d5aec",
+      "current_sha256": "b41cc8d3331e760609a850497182c2884e352aa935e628d4cb8f9241ee8c3b1c"
+    },
+    "firmware-research/live-experiments/test_hardware.sh": {
+      "original_sha256": "b80277731819e84845a66757b79275ad1b00c9081afa139a15c2a6e505c21699",
+      "current_sha256": "6a8261c662709d217482a62bb994a663eda461258d3a4d9da28af65ce49d9914"
+    },
+    "firmware-research/live-experiments/test_offline.py": {
+      "original_sha256": "9c5f08286d6dd60cb713b44ee115929f9bdec676a2565b680f85d1ff2f67a9e0",
+      "current_sha256": "049200a6b663efbef19ed176e0ff16f94620184c4ad1396059760353450ccc1a"
+    },
+    "firmware-research/live-experiments/test_registers.py": {
+      "original_sha256": "4ac6773000999c480c3e041486407d7d357dc3f20e0f6697f29adf478479ea68",
+      "current_sha256": "8b7625b20f3128837792ab648889598d86e526d8bcf67bd181e3204e322f44b3"
+    },
+    "firmware-research/live-experiments/test_vm.py": {
+      "original_sha256": "83d1dc6791daef4e138644ee03b7b23972a721ed47570958eafd33c9c59eecbb",
+      "current_sha256": "b8c18b498d2b65f26cd6d367f19b03d43ff2b2977ce32b0c37374200b3dbe9d7"
+    },
+    "firmware-research/live-experiments/verify_evidence.py": {
+      "original_sha256": "d91dbf238d60eff530ca29330c728f326d1b61b819ed30e4bcd17675fb0474bd",
+      "current_sha256": "d88811f5de25bfe9fac4c635c4c6e59e01a4d3beacad75e6004d23a21b3b54e2"
+    },
+    "firmware-research/native-extension/build-environment/generate-partial-symvers.py": {
+      "original_sha256": "c5aed5a1664176329369e06e19019494c8402a759fc20373ef8f4122eb8c2a2e",
+      "current_sha256": "507faa481846b83255be84c6ca89e060d1eb4b9de777c725a2780c733b1f2b7a"
+    },
+    "firmware-research/native-extension/driver-ccx/generate-symvers.py": {
+      "original_sha256": "44ab64269807ca6131ecaf115abe92696dc73a1fa90e545b407a397a2075d311",
+      "current_sha256": "399d885f8c3273bf06bc508de4aeed97761ef7db3b1f2348d740cfebac6521fd"
+    },
+    "firmware-research/native-extension/driver-ccx/prepare.py": {
+      "original_sha256": "6c6ae95f30e7815d39a0c4d7c9b68342666f875794e6e88adeedd1298c891c58",
+      "current_sha256": "f4dd520772ede553afcc506a9098a1fd0ba0a0482843885f578c6cd225af07a4"
+    },
+    "firmware-research/native-extension/driver-ccx/validate.py": {
+      "original_sha256": "6c457067d6feed81543d13c44714db755b40cb32151959b663e4dd7fd749f1f6",
+      "current_sha256": "5ad9bd360c17f16e21407f4c98246e7ca05668e4c03ec2d695e266e5004c3201"
+    },
+    "firmware-research/native-extension/exercise_association.py": {
+      "original_sha256": "cec55969715f36f148237abd48d8c81516856623df68920f0b4c99f56d21f810",
+      "current_sha256": "a6aadd3d8eaaba3422ab75edbb200e73ecd13cb1de689be4847a650e8f885bd9"
+    },
+    "firmware-research/native-extension/exercise_native.py": {
+      "original_sha256": "d1b3e3edef71da34c66733e677e0c82def852ddc1b999a14e89dfbdb807a466f",
+      "current_sha256": "ed6b3cc8918b6a68c2eafb60b0a2b94135052e5005e15f4265ffd3a889ca416a"
+    },
+    "firmware-research/native-extension/firmware/build_sim.py": {
+      "original_sha256": "1ff7faf1be7bdc1933c4a94659c36b8bd5108bbb788abfb24a14e6b761bf1c08",
+      "current_sha256": "c1f1b8856794df8beea71d9b4a6ae2db5f49fc1dd0d2cadb2687ef8cc40714db"
+    },
+    "firmware-research/native-extension/firmware/test_native.py": {
+      "original_sha256": "dc1494a84d3dad47c61073d03be2cf26a2cb6df04a8c8d9a39794b9f21fbe9bc",
+      "current_sha256": "c382763bb21053b27f42c21c1b467743eae884c51866eda788561c0b03a717b4"
+    },
+    "firmware-research/native-extension/firmware/test_sender_interleave.py": {
+      "original_sha256": "e5225e08f805b34081cbc7384d709b1e6ccd8bd4bd5dbbe5188c32546fdd8d1c",
+      "current_sha256": "122c5b8f78262a4e4f0f255897225f14d55124122a881d25d6306b4745694396"
+    },
+    "firmware-research/native-extension/firmware/test_sender_wait.py": {
+      "original_sha256": "0af965f3eb17ef6c632949d901eefc989ef3f410e16c2c85934e1fecf8faf260",
+      "current_sha256": "5d1b8ba10420f96f09e0082d9598e9c7252e3c2d0e51d65f4a08899369d7e976"
+    },
+    "firmware-research/native-extension/hardware_native.sh": {
+      "original_sha256": "19cc7102d7813281dcd554fe65ccb036e18f008a08e2b1d33803fe6bd37c8583",
+      "current_sha256": "0f52edde8596be5a5a44f16f5de92487b53d85f1d7fc1e942879ca0d1e9ae8b0"
+    },
+    "firmware-research/native-extension/native_client.py": {
+      "original_sha256": "cdf41d2c8173e809b11ca2f163f8b435553d8334dcacfc09215d4bb2226c9a79",
+      "current_sha256": "095dcd965cc977fc556ab03d3b02b3403af4a951f8956b876a40582ee8e020f1"
+    },
+    "firmware-research/native-extension/regression.py": {
+      "original_sha256": "36a2c9f54cb62a9461e166c002a3bd3181870c80649d0a0d087006749027394c",
+      "current_sha256": "d4b64ea9aba72aa67d4f90a3b6c061977a1fd3c832e26192369fc25388eed46b"
+    },
+    "firmware-research/native-extension/test_native_client.py": {
+      "original_sha256": "6a3e3e98a280663a29fade70b5bd493b03523d754ca13d341b63bd09ca007797",
+      "current_sha256": "5d9d52bf4f2c46eadd35416e766479fb8a6f56009fb17d8005b398bae5c4878b"
+    },
+    "firmware-research/native-extension/throughput_client.py": {
+      "original_sha256": "e841e62d001b571b2f8e8cf103b16b118cc22dcc945e07b6a196bdd3d072c0fc",
+      "current_sha256": "fa6f25dfa785cda1279c864d05538c332f7f63b00948ce9d0d9ed812322b594d"
+    },
+    "firmware-research/native-extension/verify_coexistence.py": {
+      "original_sha256": "d8e7bf0f8426cefce85c54690c3a750bafa281b323a31a2f3daf4c4e1456243e",
+      "current_sha256": "70f67ed99352dc3ec0f44c5a45627919b2ea8cb07e7a15e52816880f2547c64e"
+    },
+    "firmware-research/native-extension/verify_native_evidence.py": {
+      "original_sha256": "c4413f3b1aff276e2852b3edbc8fbabe156785dab0523b4c2929eb092cf1638d",
+      "current_sha256": "b306f205728ff9594015361ee4317c5e156d5affb15c659efb1567f0aebf41f5"
+    },
+    "firmware-research/native-extension/verify_performance.py": {
+      "original_sha256": "5db4a4a3abfe7a1fa2af5a6302c6281909cd6c9029cc5d71b578bf55780adfaa",
+      "current_sha256": "deae2ad0c51ff572d8e5fb530d063cfa680f8fa072f953562a2e887565cad44d"
+    },
+    "firmware-research/native-extension/verify_release.py": {
+      "original_sha256": "9480b9779446afa7cd4579b2013c788b7b75ce1135444f613e243b37fcf94e36",
+      "current_sha256": "e21f49ab13971463f83252cdc344ae52c26d5e66c1363849baa8ae6f08ad979c"
+    },
+    "firmware-research/offline-analysis/build_heartbeat_candidate.py": {
+      "original_sha256": "198e007d472b3331debb770aa28ab99cac28afe7a051ab04831764ab1645dc00",
+      "current_sha256": "67ecfb18da5ddc676c668873d15d720ef578767f4475acbee024beaebc630afe"
+    },
+    "firmware-research/offline-analysis/build_simulator_probe.py": {
+      "original_sha256": "ca9a0319c2f0a1af31da629c6ecc94b9fa439c96caef4411db53c8855f3acb37",
+      "current_sha256": "e1ad32ba5594794e2822b8edbc83f3c9907ea47d95954836500f654a2e68e1de"
+    },
+    "firmware-research/offline-analysis/cave_audit.py": {
+      "original_sha256": "d4850e27ae2d517dfb6dffa5b0488b1f70f714aab8f259ce8f1e7bee77200ce9",
+      "current_sha256": "0778f24aafff90f8ecfb3175ba4fff73e6ba7435fb3eb7c2185b4e165a868580"
+    },
+    "firmware-research/read_status.py": {
+      "original_sha256": "71685153456362edecc68cd2721a05a07326ac303355162d7874886fa70fda07",
+      "current_sha256": "403c5b855de9518fba2a487838612092de099ac4a341fa47c3fe8b9249fca1c5"
+    },
+    "firmware-research/sample_code_table.py": {
+      "original_sha256": "865563167da1a360c3fee242c9472ff868043b5badb3b2683a3acea7e9fe7edb",
+      "current_sha256": "f0981d903daad4b5e320bf415841a361d140ad630245598baff65059031bc265"
+    },
+    "firmware-research/test_code_retention.sh": {
+      "original_sha256": "871f7d8596c031bedb7c2a1d153d0004bb01c8a232c0e57f71ddb10b0349f6ef",
+      "current_sha256": "3d8d95f4c765181f053dc4b3701cc1f753f67e8661538e39450f69c3fd544f62"
+    },
+    "firmware-research/unified-extension/build.py": {
+      "original_sha256": "041574c8bbe4d7d7484056f309221bf5250af326d8619c0eb55cec16cafe2d9c",
+      "current_sha256": "c02f8b2d700db5c4b56e59ea4d1c2ee0c231f9857a6dfb7ce4128cee6d084dfe"
+    },
+    "firmware-research/unified-extension/diagnostic_association.py": {
+      "original_sha256": "a3df4cf7493e77a0f261605b9975b49652b4d9f38849593176975ef62881e5ea",
+      "current_sha256": "caf2714b522e47c32a185df0b09b078d144b870e99820681ae424a36a079efaa"
+    },
+    "firmware-research/unified-extension/exercise_association.py": {
+      "original_sha256": "9e5c1d8f2fa71aedc4706baee46c9dd542326deff7135233ff117cb9498d4e7b",
+      "current_sha256": "25e7bcbadcc1eb1916a3688452a48a8042efbf00f82369929de178064d040291"
+    },
+    "firmware-research/unified-extension/hardware_network_control.sh": {
+      "original_sha256": "f96ec3799f7fd0a5a5791d4eecc15e2edd23f650158e9ac6223bf9163d82b09d",
+      "current_sha256": "aeb74cfb3dc60e42bbd84275d8d4a2073810dcf651227bf4f4f109f98914912b"
+    },
+    "firmware-research/unified-extension/hardware_unified.sh": {
+      "original_sha256": "c817e483e673f65f643188660f8c83251eb214255b315402bb58337112c2b73a",
+      "current_sha256": "3c02b4c987f65e65fa2d8f2c1e80fbba083fb8cc9e470d665a9fc007f051c707"
+    },
+    "firmware-research/unified-extension/network_control.py": {
+      "original_sha256": "a44b7ac59cbc1f71e01b07a0f23a58cb0fbab9f52227692d4f17af9d053d12f8",
+      "current_sha256": "0e86ae231c49336d2e58a0c18972302d37ccc39d2eebe66d17edc25b5540d839"
+    },
+    "firmware-research/unified-extension/simulate.py": {
+      "original_sha256": "c8a7dc263b2ede3334dbc9b97191bbe0f1cc604f06b07c2693de5d59931ea2d7",
+      "current_sha256": "02f48be6de8e817dcd1d8baa8707471eb0b69c6113cf048e9254a25258d7e4b9"
+    },
+    "firmware-research/unified-extension/submission_probe.py": {
+      "original_sha256": "4361b8b220740a8b95284f3a4d2dab5fea28d8b9d3ee59b993610b53ac7862e5",
+      "current_sha256": "1b1d060abebc83cfc311eeaa2a16b48ea2af6a0439f5d360292f2e2732b352dc"
+    },
+    "firmware-research/unified-extension/test_unified_client.py": {
+      "original_sha256": "6f96e220c1fc5f9d2dc91c3274d32ac2e8b5088c8db912822b8e0e07601b170c",
+      "current_sha256": "9a68c981fd40688a33ab5345593e11868969e04e5e8e4c4de8117a330ad51949"
+    },
+    "firmware-research/unified-extension/unified_client.py": {
+      "original_sha256": "6239c704c1dfe9806ed854cb4e761b13ae02e38593f86ac4d7272964dddcafb3",
+      "current_sha256": "850fe6da08180672cd1d870df9e3a1bbb989a304f973314d2d126d81eb0bf3d5"
+    },
+    "firmware-research/unified-extension/verify_all.py": {
+      "original_sha256": "be66df5fe609148cd7a9559283e21ed017696a04791ac7e0462177b176e815a5",
+      "current_sha256": "c87dbac142e867035b265fd25aab80f72e3f3b2d44f226ed15efd1d64ccb4f4d"
+    },
+    "firmware-research/unified-extension/verify_hardware.py": {
+      "original_sha256": "664edcd86bd28abfec073d8f4d660e17b4be19157597c162c44810bce606a5b2",
+      "current_sha256": "b5844a77e0dff8433d287585c680b2bbea5de96076e029f1342785a4f283607d"
+    },
+    "firmware-research/unified-extension/verify_network.py": {
+      "original_sha256": "566915fa2cc8b38eef0a7e5ebf14a66b74ae8438e879491cdb52cd4a87c84c44",
+      "current_sha256": "945e89aa7db3f269de80d8dd83ea79fbf65b4f23e35ce53917fb51cb2cb14e8d"
+    },
+    "firmware-research/unified-extension/workload.py": {
+      "original_sha256": "4de018980b42e776d4f16682415f617cfdc3d92f942486ceedb7927764ed274d",
+      "current_sha256": "92c8efb468ae60d98333572f340545a6034c535672bbf0dee1b6563757e7a400"
+    },
+    "firmware-research/verify_hardware_evidence.py": {
+      "original_sha256": "c57097d1953101979e84bc7fdf9895ba79af0857f5ebfd02208b3d856e459d88",
+      "current_sha256": "3ce84c38607b44a0650103d3ea538d4cb636179b243d0803f970ea527233a6d6"
+    },
+    "firmware-research/verify_memory_evidence.py": {
+      "original_sha256": "b0cbc03d217dbc868cdde1290dfd3613d40ec9627cc1f29d99d66528ba9ce42c",
+      "current_sha256": "7851de4f6d412ea7eb949852691972cddfaaed92398b590fdc86bd5a81f341e8"
+    },
+    "firmware-research/verify_retention_evidence.py": {
+      "original_sha256": "eaf9f059608fc5c29a17180fed62b92f4a03354f6c5e6c48eb1d72695af8dd0d",
+      "current_sha256": "479b4c60b4a4405fb17c2ec4d3d8441aa8d53359e83875fbf39321032b60b316"
+    },
+    "firmware-research/crystallink/research-usb.md": {
+      "original_sha256": "8b7829aae15a9d9871aab751f54d43e6b2996ca9525eb2fe450d194343567d52",
+      "current_sha256": "74674709d5a6d8c61bcfa09bd2778343220ebbc253488bf172f22f01622c70aa"
+    },
+    "firmware-research/crystallink/verify_offline.py": {
+      "original_sha256": "44a90fcd9ae8c65ba722382f472a0fe7b848a2993400b1be67cd3236654f4010",
+      "current_sha256": "605dbf0d113404a76fa2add3534879aa155b78f3dfc2036937d77943407ae1b5"
+    }
+  },
+  "retired_archives": [
+    {
+      "path": "retired/ps4-receiver.zip",
+      "prefix": "firmware-research/crystallink/controller/",
+      "sha256": "2f5d3997231654c15503d359adc1ced774d18b561733bf377f0aa47fbcb847db"
+    }
+  ]
+}

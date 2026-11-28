@@ -1,0 +1,129 @@
+Source: drivers/net/wireless/realtek/rtlwifi/rtl8192cu/hw.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+SHA256 whole source: 056a8f838800201a1620b30d2b1ac2f19ea9f126946e512343fcf9b58702b893
+SPDX: GPL-2.0 (original source headers retained in upstream tree)
+
+Lines 307-329
+307: 
+308: static void _rtl92cu_read_adapter_info(struct ieee80211_hw *hw)
+309: {
+310: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+311: 	struct rtl_efuse *rtlefuse = rtl_efuse(rtl_priv(hw));
+312: 	struct rtl_hal *rtlhal = rtl_hal(rtl_priv(hw));
+313: 	int params[] = {RTL8190_EEPROM_ID, EEPROM_VID, EEPROM_DID,
+314: 			EEPROM_SVID, EEPROM_SMID, EEPROM_MAC_ADDR,
+315: 			EEPROM_CHANNELPLAN, EEPROM_VERSION, EEPROM_CUSTOMER_ID,
+316: 			0};
+317: 	u8 *hwinfo;
+318: 
+319: 	hwinfo = kzalloc(HWSET_MAX_SIZE, GFP_KERNEL);
+320: 	if (!hwinfo)
+321: 		return;
+322: 
+323: 	if (rtl_get_hwinfo(hw, rtlpriv, HWSET_MAX_SIZE, hwinfo, params))
+324: 		goto exit;
+325: 
+326: 	_rtl92cu_read_txpower_info_from_hwpg(hw,
+327: 					   rtlefuse->autoload_failflag, hwinfo);
+328: 	_rtl92cu_read_board_type(hw, hwinfo);
+329: 
+
+Lines 382-402
+382: void rtl92cu_read_eeprom_info(struct ieee80211_hw *hw)
+383: {
+384: 
+385: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+386: 	struct rtl_efuse *rtlefuse = rtl_efuse(rtl_priv(hw));
+387: 	struct rtl_hal *rtlhal = rtl_hal(rtl_priv(hw));
+388: 	u8 tmp_u1b;
+389: 
+390: 	if (!IS_NORMAL_CHIP(rtlhal->version))
+391: 		return;
+392: 	tmp_u1b = rtl_read_byte(rtlpriv, REG_9346CR);
+393: 	rtlefuse->epromtype = (tmp_u1b & BOOT_FROM_EEPROM) ?
+394: 			       EEPROM_93C46 : EEPROM_BOOT_EFUSE;
+395: 	rtl_dbg(rtlpriv, COMP_INIT, DBG_DMESG, "Boot from %s\n",
+396: 		tmp_u1b & BOOT_FROM_EEPROM ? "EERROM" : "EFUSE");
+397: 	rtlefuse->autoload_failflag = (tmp_u1b & EEPROM_EN) ? false : true;
+398: 	rtl_dbg(rtlpriv, COMP_INIT, DBG_LOUD, "Autoload %s\n",
+399: 		tmp_u1b & EEPROM_EN ? "OK!!" : "ERR!!");
+400: 	_rtl92cu_read_adapter_info(hw);
+401: 	_rtl92cu_hal_customized_behavior(hw);
+402: 	return;
+
+Lines 852-925
+852: int rtl92cu_hw_init(struct ieee80211_hw *hw)
+853: {
+854: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+855: 	struct rtl_hal *rtlhal = rtl_hal(rtl_priv(hw));
+856: 	struct rtl_mac *mac = rtl_mac(rtl_priv(hw));
+857: 	struct rtl_phy *rtlphy = &(rtlpriv->phy);
+858: 	struct rtl_ps_ctl *ppsc = rtl_psc(rtl_priv(hw));
+859: 	int err = 0;
+860: 	unsigned long flags;
+861: 
+862: 	/* As this function can take a very long time (up to 350 ms)
+863: 	 * and can be called with irqs disabled, reenable the irqs
+864: 	 * to let the other devices continue being serviced.
+865: 	 *
+866: 	 * It is safe doing so since our own interrupts will only be enabled
+867: 	 * in a subsequent step.
+868: 	 */
+869: 	local_save_flags(flags);
+870: 	local_irq_enable();
+871: 
+872: 	rtlhal->fw_ready = false;
+873: 	rtlhal->hw_type = HARDWARE_TYPE_RTL8192CU;
+874: 	err = _rtl92cu_init_mac(hw);
+875: 	if (err) {
+876: 		pr_err("init mac failed!\n");
+877: 		goto exit;
+878: 	}
+879: 	err = rtl92c_download_fw(hw);
+880: 	if (err) {
+881: 		rtl_dbg(rtlpriv, COMP_ERR, DBG_WARNING,
+882: 			"Failed to download FW. Init HW without FW now..\n");
+883: 		err = 1;
+884: 		goto exit;
+885: 	}
+886: 
+887: 	rtlhal->fw_ready = true;
+888: 	rtlhal->last_hmeboxnum = 0; /* h2c */
+889: 	_rtl92cu_phy_param_tab_init(hw);
+890: 	rtl92cu_phy_mac_config(hw);
+891: 	rtl92cu_phy_bb_config(hw);
+892: 	rtlphy->rf_mode = RF_OP_BY_SW_3WIRE;
+893: 	rtl92c_phy_rf_config(hw);
+894: 	if (IS_VENDOR_UMC_A_CUT(rtlhal->version) &&
+895: 	    !IS_92C_SERIAL(rtlhal->version)) {
+896: 		rtl_set_rfreg(hw, RF90_PATH_A, RF_RX_G1, MASKDWORD, 0x30255);
+897: 		rtl_set_rfreg(hw, RF90_PATH_A, RF_RX_G2, MASKDWORD, 0x50a00);
+898: 	}
+899: 	rtlphy->rfreg_chnlval[0] = rtl_get_rfreg(hw, (enum radio_path)0,
+900: 						 RF_CHNLBW, RFREG_OFFSET_MASK);
+901: 	rtlphy->rfreg_chnlval[1] = rtl_get_rfreg(hw, (enum radio_path)1,
+902: 						 RF_CHNLBW, RFREG_OFFSET_MASK);
+903: 	rtl92cu_bb_block_on(hw);
+904: 	rtl_cam_reset_all_entry(hw);
+905: 	rtl92cu_enable_hw_security_config(hw);
+906: 	ppsc->rfpwr_state = ERFON;
+907: 	rtlpriv->cfg->ops->set_hw_reg(hw, HW_VAR_ETHER_ADDR, mac->mac_addr);
+908: 	if (ppsc->rfpwr_state == ERFON) {
+909: 		rtl92c_phy_set_rfpath_switch(hw, 1);
+910: 		if (rtlphy->iqk_initialized) {
+911: 			rtl92c_phy_iq_calibrate(hw, true);
+912: 		} else {
+913: 			rtl92c_phy_iq_calibrate(hw, false);
+914: 			rtlphy->iqk_initialized = true;
+915: 		}
+916: 		rtl92c_dm_check_txpower_tracking(hw);
+917: 		rtl92c_phy_lc_calibrate(hw);
+918: 	}
+919: 	_rtl92cu_hw_configure(hw);
+920: 	_initpabias(hw);
+921: 	rtl92c_dm_init(hw);
+922: exit:
+923: 	local_irq_disable();
+924: 	local_irq_restore(flags);
+925: 	return err;
+

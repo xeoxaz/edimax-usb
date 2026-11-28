@@ -1,0 +1,4 @@
+/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko: OK
+lo               UNKNOWN        127.0.0.1/8 192.0.2.4/32 ::1/128 
+eth0             UP             192.0.2.5/20 fe80::215:5dff:fe35:4fed/64 
+wlu1             DOWN           

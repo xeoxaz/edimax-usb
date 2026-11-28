@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Lab\edimax-usb\firmware-research\unified-extension\throughput_sink.py", line 61, in <module>
+    main(parser.parse_args().out)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Lab\edimax-usb\firmware-research\unified-extension\throughput_sink.py", line 56, in main
+    raise TimeoutError(f'completed {completed} of {COUNT} transfers')
+TimeoutError: completed 0 of 4 transfers

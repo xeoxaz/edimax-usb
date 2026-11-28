@@ -1,0 +1,16 @@
+Source: drivers/usb/mon/mon_text.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+Whole source SHA256: bcef43cb95c2ceeed14e306e5b477ad31f6b94b9fadccac1d2f8591cc6499426
+Original license and attribution: see upstream source header
+
+182: static inline unsigned int mon_get_timestamp(void)
+183: {
+184: 	struct timespec64 now;
+185: 	unsigned int stamp;
+186: 
+187: 	ktime_get_ts64(&now);
+188: 	stamp = now.tv_sec & 0xFFF;  /* 2^32 = 4294967296. Limit to 4096s. */
+189: 	stamp = stamp * USEC_PER_SEC + now.tv_nsec / NSEC_PER_USEC;
+190: 	return stamp;
+191: }
+

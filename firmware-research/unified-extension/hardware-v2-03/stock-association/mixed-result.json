@@ -1,0 +1,19 @@
+{
+  "ping_exit": 0,
+  "program_replacements": 0,
+  "native_events": 0,
+  "custom_events": 0,
+  "sequence_gaps": [],
+  "ccx_report_requests": [],
+  "program_storage": "host RAM",
+  "adapter_application_sram_bytes": 0,
+  "host_memory_bytes": 16,
+  "host_retention_idle_seconds": 20,
+  "host_pattern": "031425364758697a8b9cadbecfe0f102",
+  "host_memory_final": null,
+  "mixed_workload_seconds": 122.690088607,
+  "reconnected": true,
+  "reconnect_seconds": 2.074711592,
+  "reconnect_ipv4_seconds": 8.668111622999987,
+  "reconnected_ping_exit": 0
+}

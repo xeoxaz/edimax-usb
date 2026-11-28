@@ -1,0 +1,10 @@
+filename:       /mnt/c/Lab/edimax-usb/firmware-research/native-extension/driver/edimax_h2c.ko
+author:         Local Edimax firmware research
+description:    Bounded Edimax experiment using the native rtl92c H2C sender
+license:        GPL
+depends:        mac80211,rtl8192c-common
+name:           edimax_h2c
+retpoline:      Y
+vermagic:       6.18.54.1-microsoft-standard-WSL2 SMP preempt mod_unload modversions 
+parm:           ifname:Existing rtl8192cu interface for the inspected Edimax (charp)
+918a22c87e98f3b2aa107d326d1846bb5be3643e8debbe0b8373c2e393323c86  /mnt/c/Lab/edimax-usb/firmware-research/native-extension/driver/edimax_h2c.ko

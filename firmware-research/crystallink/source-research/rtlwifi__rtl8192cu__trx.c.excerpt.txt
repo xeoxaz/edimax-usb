@@ -1,0 +1,67 @@
+Source: drivers/net/wireless/realtek/rtlwifi/rtl8192cu/trx.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+SHA256 whole source: 08de6208cd22db3925dfc870ebe98c17fec68533d17310e9544ca47ae0661041
+SPDX: GPL-2.0 (original source headers retained in upstream tree)
+
+Lines 17-76
+17: static int configvertoutep(struct ieee80211_hw *hw)
+18: {
+19: 	u8 ep_cfg, txqsele;
+20: 	u8 ep_nums = 0;
+21: 
+22: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+23: 	struct rtl_usb_priv *usb_priv = rtl_usbpriv(hw);
+24: 	struct rtl_usb *rtlusb = rtl_usbdev(usb_priv);
+25: 
+26: 	rtlusb->out_queue_sel = 0;
+27: 	ep_cfg = rtl_read_byte(rtlpriv, REG_TEST_SIE_OPTIONAL);
+28: 	ep_cfg = (ep_cfg & USB_TEST_EP_MASK) >> USB_TEST_EP_SHIFT;
+29: 	switch (ep_cfg)	{
+30: 	case 0:		/* 2 bulk OUT, 1 bulk IN */
+31: 	case 3:
+32: 		rtlusb->out_queue_sel  = TX_SELE_HQ | TX_SELE_LQ;
+33: 		ep_nums = 2;
+34: 		break;
+35: 	case 1:	/* 1 bulk IN/OUT => map all endpoint to Low queue */
+36: 	case 2:	/* 1 bulk IN, 1 bulk OUT => map all endpoint to High queue */
+37: 		txqsele = rtl_read_byte(rtlpriv, REG_TEST_USB_TXQS);
+38: 		if (txqsele & 0x0F) /* /map all endpoint to High queue */
+39: 			rtlusb->out_queue_sel =  TX_SELE_HQ;
+40: 		else if (txqsele&0xF0) /* map all endpoint to Low queue */
+41: 			rtlusb->out_queue_sel =  TX_SELE_LQ;
+42: 		ep_nums = 1;
+43: 		break;
+44: 	default:
+45: 		break;
+46: 	}
+47: 	return (rtlusb->out_ep_nums == ep_nums) ? 0 : -EINVAL;
+48: }
+49: 
+50: static int configvernoutep(struct ieee80211_hw *hw)
+51: {
+52: 	u8 ep_cfg;
+53: 	u8 ep_nums = 0;
+54: 
+55: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+56: 	struct rtl_usb_priv *usb_priv = rtl_usbpriv(hw);
+57: 	struct rtl_usb *rtlusb = rtl_usbdev(usb_priv);
+58: 
+59: 	rtlusb->out_queue_sel = 0;
+60: 	/* Normal and High queue */
+61: 	ep_cfg =  rtl_read_byte(rtlpriv, (REG_NORMAL_SIE_EP + 1));
+62: 	if (ep_cfg & USB_NORMAL_SIE_EP_MASK) {
+63: 		rtlusb->out_queue_sel |= TX_SELE_HQ;
+64: 		ep_nums++;
+65: 	}
+66: 	if ((ep_cfg >> USB_NORMAL_SIE_EP_SHIFT) & USB_NORMAL_SIE_EP_MASK) {
+67: 		rtlusb->out_queue_sel |= TX_SELE_NQ;
+68: 		ep_nums++;
+69: 	}
+70: 	/* Low queue */
+71: 	ep_cfg =  rtl_read_byte(rtlpriv, (REG_NORMAL_SIE_EP + 2));
+72: 	if (ep_cfg & USB_NORMAL_SIE_EP_MASK) {
+73: 		rtlusb->out_queue_sel |= TX_SELE_LQ;
+74: 		ep_nums++;
+75: 	}
+76: 	return (rtlusb->out_ep_nums == ep_nums) ? 0 : -EINVAL;
+

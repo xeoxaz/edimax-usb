@@ -1,0 +1,81 @@
+struct device {
+	struct kobject             kobj;                 /*     0    64 */
+
+	/* XXX last struct has 27 bits of padding */
+
+	/* --- cacheline 1 boundary (64 bytes) --- */
+	struct device *            parent;               /*    64     8 */
+	struct device_private *    p;                    /*    72     8 */
+	const char  *              init_name;            /*    80     8 */
+	const struct device_type  * type;                /*    88     8 */
+	const struct bus_type  *   bus;                  /*    96     8 */
+	struct device_driver *     driver;               /*   104     8 */
+	void *                     platform_data;        /*   112     8 */
+	void *                     driver_data;          /*   120     8 */
+	/* --- cacheline 2 boundary (128 bytes) --- */
+	struct {
+		const char  *      name;                 /*   128     8 */
+		spinlock_t         lock;                 /*   136     4 */
+	} driver_override;                               /*   128    16 */
+
+	/* XXX last struct has 4 bytes of padding */
+
+	struct mutex               mutex;                /*   144    32 */
+	struct dev_links_info      links;                /*   176    56 */
+
+	/* XXX last struct has 4 bytes of padding */
+
+	/* --- cacheline 3 boundary (192 bytes) was 40 bytes ago --- */
+	struct dev_pm_info         power;                /*   232   320 */
+
+	/* XXX last struct has 7 bytes of padding, 7 bits of padding, 3 holes, 3 bit holes */
+
+	/* --- cacheline 8 boundary (512 bytes) was 40 bytes ago --- */
+	struct dev_pm_domain *     pm_domain;            /*   552     8 */
+	struct dev_pin_info *      pins;                 /*   560     8 */
+	struct dev_msi_info        msi;                  /*   568    16 */
+	/* --- cacheline 9 boundary (576 bytes) was 8 bytes ago --- */
+	u64 *                      dma_mask;             /*   584     8 */
+	u64                        coherent_dma_mask;    /*   592     8 */
+	u64                        bus_dma_limit;        /*   600     8 */
+	const struct bus_dma_region  * dma_range_map;    /*   608     8 */
+	struct device_dma_parameters * dma_parms;        /*   616     8 */
+	struct list_head           dma_pools;            /*   624    16 */
+	/* --- cacheline 10 boundary (640 bytes) --- */
+	struct io_tlb_mem *        dma_io_tlb_mem;       /*   640     8 */
+	struct dev_archdata        archdata;             /*   648     0 */
+	struct device_node *       of_node;              /*   648     8 */
+	struct fwnode_handle *     fwnode;               /*   656     8 */
+	int                        numa_node;            /*   664     4 */
+	dev_t                      devt;                 /*   668     4 */
+	u32                        id;                   /*   672     4 */
+	spinlock_t                 devres_lock;          /*   676     4 */
+	struct list_head           devres_head;          /*   680    16 */
+	const struct class  *      class;                /*   696     8 */
+	/* --- cacheline 11 boundary (704 bytes) --- */
+	const struct attribute_group  * * groups;        /*   704     8 */
+	void                       (*release)(struct device *); /*   712     8 */
+	struct iommu_group *       iommu_group;          /*   720     8 */
+	struct dev_iommu *         iommu;                /*   728     8 */
+	struct device_physical_location * physical_location; /*   736     8 */
+	enum device_removable      removable;            /*   744     4 */
+	bool                       offline_disabled:1;   /*   748: 0  1 */
+	bool                       offline:1;            /*   748: 1  1 */
+	bool                       of_node_reused:1;     /*   748: 2  1 */
+	bool                       state_synced:1;       /*   748: 3  1 */
+	bool                       dma_skip_sync:1;      /*   748: 4  1 */
+	bool                       dma_iommu:1;          /*   748: 5  1 */
+
+	/* XXX 2 bits hole, try to pack */
+	/* XXX 3 bytes hole, try to pack */
+
+	long unsigned int          flags[1];             /*   752     8 */
+
+	/* size: 760, cachelines: 12, members: 45 */
+	/* sum members: 756, holes: 1, sum holes: 3 */
+	/* sum bitfield members: 6 bits, bit holes: 1, sum bit holes: 2 bits */
+	/* member types with holes: 1, total: 3, bit holes: 1, total: 3, bit paddings: 2, total: 34 bits */
+	/* paddings: 3, sum paddings: 15 */
+	/* last cacheline: 56 bytes */
+};
+

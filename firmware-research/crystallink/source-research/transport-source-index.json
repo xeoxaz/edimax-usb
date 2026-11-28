@@ -1,0 +1,144 @@
+[
+  {
+    "source": "drivers/net/wireless/realtek/rtlwifi/usb.c",
+    "commit": "d504d40ab83839cb61942a812a99d183c42227b9",
+    "whole_source_sha256": "8ac431730aeec575c351b10a836e4c83b2f5af883722b89e68a77c493440e54c",
+    "excerpt": "transport__drivers__net__wireless__realtek__rtlwifi__usb.c.txt",
+    "ranges": [
+      [
+        409,
+        459
+      ],
+      [
+        478,
+        499
+      ],
+      [
+        538,
+        589
+      ]
+    ],
+    "url": "https://github.com/microsoft/WSL2-Linux-Kernel/blob/d504d40ab83839cb61942a812a99d183c42227b9/drivers/net/wireless/realtek/rtlwifi/usb.c"
+  },
+  {
+    "source": "drivers/net/wireless/realtek/rtlwifi/usb.h",
+    "commit": "d504d40ab83839cb61942a812a99d183c42227b9",
+    "whole_source_sha256": "1153d1f7170118de9e6f6aa599027b5cb86be491dc7d3f2467119c6aecc81342",
+    "excerpt": "transport__drivers__net__wireless__realtek__rtlwifi__usb.h.txt",
+    "ranges": [
+      [
+        1,
+        14
+      ]
+    ],
+    "url": "https://github.com/microsoft/WSL2-Linux-Kernel/blob/d504d40ab83839cb61942a812a99d183c42227b9/drivers/net/wireless/realtek/rtlwifi/usb.h"
+  },
+  {
+    "source": "drivers/net/wireless/realtek/rtlwifi/rtl8192cu/trx.h",
+    "commit": "d504d40ab83839cb61942a812a99d183c42227b9",
+    "whole_source_sha256": "af054e94ab79d79ad4105b873c6d44fb64f8b89275b8b2501d9063ed7378a31d",
+    "excerpt": "transport__drivers__net__wireless__realtek__rtlwifi__rtl8192cu__trx.h.txt",
+    "ranges": [
+      [
+        70,
+        106
+      ]
+    ],
+    "url": "https://github.com/microsoft/WSL2-Linux-Kernel/blob/d504d40ab83839cb61942a812a99d183c42227b9/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/trx.h"
+  },
+  {
+    "source": "drivers/net/wireless/realtek/rtlwifi/rtl8192cu/trx.c",
+    "commit": "d504d40ab83839cb61942a812a99d183c42227b9",
+    "whole_source_sha256": "08de6208cd22db3925dfc870ebe98c17fec68533d17310e9544ca47ae0661041",
+    "excerpt": "transport__drivers__net__wireless__realtek__rtlwifi__rtl8192cu__trx.c.txt",
+    "ranges": [
+      [
+        287,
+        324
+      ]
+    ],
+    "url": "https://github.com/microsoft/WSL2-Linux-Kernel/blob/d504d40ab83839cb61942a812a99d183c42227b9/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/trx.c"
+  },
+  {
+    "source": "drivers/net/wireless/realtek/rtlwifi/rtl8192cu/sw.c",
+    "commit": "d504d40ab83839cb61942a812a99d183c42227b9",
+    "whole_source_sha256": "e7baea46422c1b02a8640619cfb179d57112c07942b42c84e45f62b34bf57688",
+    "excerpt": "transport__drivers__net__wireless__realtek__rtlwifi__rtl8192cu__sw.c.txt",
+    "ranges": [
+      [
+        142,
+        155
+      ]
+    ],
+    "url": "https://github.com/microsoft/WSL2-Linux-Kernel/blob/d504d40ab83839cb61942a812a99d183c42227b9/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/sw.c"
+  },
+  {
+    "source": "drivers/net/wireless/realtek/rtlwifi/rtl8192cu/hw.c",
+    "commit": "d504d40ab83839cb61942a812a99d183c42227b9",
+    "whole_source_sha256": "056a8f838800201a1620b30d2b1ac2f19ea9f126946e512343fcf9b58702b893",
+    "excerpt": "transport__drivers__net__wireless__realtek__rtlwifi__rtl8192cu__hw.c.txt",
+    "ranges": [
+      [
+        689,
+        710
+      ]
+    ],
+    "url": "https://github.com/microsoft/WSL2-Linux-Kernel/blob/d504d40ab83839cb61942a812a99d183c42227b9/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/hw.c"
+  },
+  {
+    "source": "drivers/net/wireless/realtek/rtlwifi/rtl8192ce/reg.h",
+    "commit": "d504d40ab83839cb61942a812a99d183c42227b9",
+    "whole_source_sha256": "b8b622184af2741af7f2f8732194b7d9b2eb0855d3c8ae227f1b21aebab63560",
+    "excerpt": "transport__drivers__net__wireless__realtek__rtlwifi__rtl8192ce__reg.h.txt",
+    "ranges": [
+      [
+        620,
+        650
+      ],
+      [
+        236,
+        236
+      ]
+    ],
+    "url": "https://github.com/microsoft/WSL2-Linux-Kernel/blob/d504d40ab83839cb61942a812a99d183c42227b9/drivers/net/wireless/realtek/rtlwifi/rtl8192ce/reg.h"
+  },
+  {
+    "source": "drivers/net/wireless/realtek/rtlwifi/core.c",
+    "commit": "d504d40ab83839cb61942a812a99d183c42227b9",
+    "whole_source_sha256": "6d8b88812ac80491a04bb5cc11c62d3bea409ca4bdf3435c02e833fce7ec6320",
+    "excerpt": "transport__drivers__net__wireless__realtek__rtlwifi__core.c.txt",
+    "ranges": [
+      [
+        792,
+        804
+      ]
+    ],
+    "url": "https://github.com/microsoft/WSL2-Linux-Kernel/blob/d504d40ab83839cb61942a812a99d183c42227b9/drivers/net/wireless/realtek/rtlwifi/core.c"
+  },
+  {
+    "source": "drivers/usb/mon/mon_text.c",
+    "commit": "d504d40ab83839cb61942a812a99d183c42227b9",
+    "whole_source_sha256": "bcef43cb95c2ceeed14e306e5b477ad31f6b94b9fadccac1d2f8591cc6499426",
+    "excerpt": "transport__drivers__usb__mon__mon_text.c.txt",
+    "ranges": [
+      [
+        182,
+        191
+      ]
+    ],
+    "url": "https://github.com/microsoft/WSL2-Linux-Kernel/blob/d504d40ab83839cb61942a812a99d183c42227b9/drivers/usb/mon/mon_text.c"
+  },
+  {
+    "source": "drivers/usb/usbip/vhci_hcd.c",
+    "commit": "d504d40ab83839cb61942a812a99d183c42227b9",
+    "whole_source_sha256": "a239d378b8c9d99fcc7592d94b107d7a7fc987ec7a249f1572fa803b7d316721",
+    "excerpt": "transport__drivers__usb__usbip__vhci_hcd.c.txt",
+    "ranges": [
+      [
+        677,
+        688
+      ]
+    ],
+    "url": "https://github.com/microsoft/WSL2-Linux-Kernel/blob/d504d40ab83839cb61942a812a99d183c42227b9/drivers/usb/usbip/vhci_hcd.c"
+  }
+]

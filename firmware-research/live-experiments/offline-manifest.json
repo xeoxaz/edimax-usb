@@ -1,0 +1,9 @@
+{
+  "original_sha256": "c083f2db36ef33d0ffffc979aba1d40f55fa9dc38dce50f26e0108a21c080286",
+  "experimental_sha256": "c6c9b98270387c1fa0326470698148d3adb7c9a8f8f64d48dd2300205bd216e7",
+  "bytes": 16358,
+  "code_start": "0x7ede",
+  "code_end": "0x7fc3",
+  "code_bytes": 230,
+  "hardware_approved": false
+}

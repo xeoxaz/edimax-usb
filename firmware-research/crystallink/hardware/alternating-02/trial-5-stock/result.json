@@ -1,0 +1,89 @@
+{
+  "profile": "stock",
+  "condition": {
+    "count": 600,
+    "interval_seconds": 0.2,
+    "telemetry_seconds": 2,
+    "settle_seconds": 5,
+    "collector": "original NativeClient",
+    "custom_commands": false,
+    "gateway": "192.0.2.2"
+  },
+  "started_epoch": 1793677806.1252878,
+  "association": true,
+  "association_seconds": 1.7931782570000223,
+  "address": "192.0.2.3",
+  "ipv4_ready_seconds": 7.8055365249999795,
+  "ping_command": [
+    "ping",
+    "-n",
+    "-D",
+    "-I",
+    "wlu1",
+    "-c",
+    "600",
+    "-i",
+    "0.2",
+    "-W",
+    "2",
+    "192.0.2.2"
+  ],
+  "measurement_started_epoch": 1793677818.9328473,
+  "measurement_finished_epoch": 1793677940.3806336,
+  "ping_exit_code": 0,
+  "ping": {
+    "transmitted": 600,
+    "received": 371,
+    "loss_percent": 38.166666666666664,
+    "rtt_ms": {
+      "minimum": 1.735,
+      "mean": 10.33,
+      "maximum": 111.277,
+      "mdev": 14.771
+    }
+  },
+  "signal": {
+    "samples": 61,
+    "minimum_dbm": -44.0,
+    "maximum_dbm": -26.0,
+    "median_dbm": -42.0
+  },
+  "native_events": 0,
+  "custom_events": 0,
+  "sequence_gaps": [],
+  "connected_after_measurement": true,
+  "elapsed_seconds": 134.2724438209999,
+  "client_cpu_seconds": 10.689314446000001,
+  "cleanup": {
+    "default_route_unchanged": true,
+    "dns_unchanged": true,
+    "remaining_ipv4": [],
+    "interface": [
+      {
+        "ifindex": 13,
+        "ifname": "wlu1",
+        "flags": [
+          "NO-CARRIER",
+          "BROADCAST",
+          "MULTICAST",
+          "UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "noqueue",
+        "operstate": "DOWN",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "02:00:00:00:00:02",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "altnames": [
+          "wlx74da380fb6e7"
+        ]
+      }
+    ],
+    "passed": true,
+    "errors": []
+  },
+  "completed": true
+}

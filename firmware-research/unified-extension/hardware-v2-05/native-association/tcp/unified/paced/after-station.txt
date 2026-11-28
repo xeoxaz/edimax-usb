@@ -1,0 +1,33 @@
+exit=0
+Station 02:00:00:00:00:01 (on wlu1)
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	inactive time:	32 ms
+	rx bytes:	226585
+	rx packets:	1133
+	tx bytes:	4489187
+	tx packets:	3043
+	tx retries:	0
+	tx failed:	0
+	beacon loss:	0
+	rx drop misc:	231
+	signal:  	-29 dBm
+	signal avg:	-31 dBm
+	tx bitrate:	72.2 MBit/s MCS 7 short GI
+	tx duration:	0 us
+	rx bitrate:	65.0 MBit/s MCS 7
+	rx duration:	0 us
+	DTIM period:	2
+	beacon interval:100
+	short preamble:	yes
+	short slot time:yes
+	connected time:	25 seconds
+	associated at [boottime]:	343.054s
+	associated at:	1793671700662 ms
+	current time:	1793671724708 ms
+

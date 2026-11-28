@@ -1,0 +1,15 @@
+{
+  "bytes": 2097152,
+  "sha256": "91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938",
+  "seconds": 4.766907199998968,
+  "mbps": 3.5195180640402715,
+  "client_started": 1793669462.2749739,
+  "client_elapsed": 4.895727323000074,
+  "source": "192.0.2.3",
+  "interface": "wlu1",
+  "peer": "192.0.2.6",
+  "paced": false,
+  "callback_count": 0,
+  "gateway": "192.0.2.2",
+  "ping_exit": 0
+}

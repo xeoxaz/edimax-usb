@@ -1,0 +1,162 @@
+[
+  {
+    "file": "code-table-16-0-evidence\\early.jsonl",
+    "sha256": "342b8ebb554395d8c570495a0c7c81574d09a8a81d04cb041d0b6e5965b77712"
+  },
+  {
+    "file": "code-table-16-0-evidence\\kernel.log",
+    "sha256": "96c5d70d958258cfda03783f6816ee6b91fb3c0eb7b8de70434c0a8fe5f0843e"
+  },
+  {
+    "file": "code-table-16-0-evidence\\late.jsonl",
+    "sha256": "05b2ba9c2fdea18fcbe0401c9c7c8055f68a23beacae6d8a044a2fb21826c0fc"
+  },
+  {
+    "file": "code-table-16-0-evidence\\restored-status.jsonl",
+    "sha256": "6a8dc9a8cb11e9ba40f131e3dd16bc97ea8f9ea22600e25d4833b29bced8c72c"
+  },
+  {
+    "file": "code-table-16-0-evidence\\usbmon.txt",
+    "sha256": "5bee7cb1c7fc6edea1b2faaa94112bec7b5b65b6f441e33089a7f3f1f25b7c06"
+  },
+  {
+    "file": "code-table-16-0.bin",
+    "sha256": "258efc6e6566ef588c90fbbdd7ebaedfff01e7d7c0705be35edc8a678e811fa5"
+  },
+  {
+    "file": "code-table-16-0.ihex",
+    "sha256": "72f75c634a6020a5a6ca71b1fdb92cbe0e4682d22546a435b7ff6141c6d6c573"
+  },
+  {
+    "file": "code-table-16-0.json",
+    "sha256": "3ce8392fd94a1a06d20486f18bbb4ccba6b3477bb49624981c743a9bc8aa1bf1"
+  },
+  {
+    "file": "code-table-16-1-evidence\\early.jsonl",
+    "sha256": "af4c6edb62dafba0ee9b9df21e843ddc9ce65687b4f540c92e30c7a0de03a4a3"
+  },
+  {
+    "file": "code-table-16-1-evidence\\kernel.log",
+    "sha256": "11e8c566309d1fc23af96195ee3228a247a372130ad60fac316a1d917c14acbe"
+  },
+  {
+    "file": "code-table-16-1-evidence\\late.jsonl",
+    "sha256": "532dd4c19c35ab200f965937b0f2cf65e09b542aa7498134d3808c34f1dc5e8f"
+  },
+  {
+    "file": "code-table-16-1-evidence\\restored-status.jsonl",
+    "sha256": "91d5f6178aa6e50481eb2c21a7953995983118a951665e8f3e54bcb674abba0e"
+  },
+  {
+    "file": "code-table-16-1-evidence\\usbmon.txt",
+    "sha256": "53b7680e4cb311d763c8b46f89fde6b9af8edd46d3114ead0d14c4b22fbcddd9"
+  },
+  {
+    "file": "code-table-16-1.bin",
+    "sha256": "0585f8e1de874ca65e3fc7312e23bf52d0452c20dba6d53a60540f2a14eee550"
+  },
+  {
+    "file": "code-table-16-1.ihex",
+    "sha256": "03d0365d5d0c8fc4fd18b21f49b280ed49184fe743f5f2a0ec6bdec9bf1a7829"
+  },
+  {
+    "file": "code-table-16-1.json",
+    "sha256": "749d1b623a2b9ac57813e0e7bdafd1c6d083f3e365f3492629e7384d39d6ef55"
+  },
+  {
+    "file": "code-table-32-0-evidence\\early.jsonl",
+    "sha256": "92f2bdd1f60f5479a1db8e5bea3c162c4546d6b7e78f0296daed565f68a89f56"
+  },
+  {
+    "file": "code-table-32-0-evidence\\kernel.log",
+    "sha256": "61484df1034b85a3d273cd7e26b598bd700d8699d562dd2d483d90ca28b75a48"
+  },
+  {
+    "file": "code-table-32-0-evidence\\late.jsonl",
+    "sha256": "de89ceb8fe06de73746a0c21c8887d8190527952f68c14ffdfe4ed2690e27385"
+  },
+  {
+    "file": "code-table-32-0-evidence\\restored-status.jsonl",
+    "sha256": "39b4be9771e06837b84174b645f24329f05cf98d233097ed9fecfca99954b27c"
+  },
+  {
+    "file": "code-table-32-0-evidence\\usbmon.txt",
+    "sha256": "413613403aa176a146d44b696f6c962ed2b0f4ac510a4f4d0bae74d0e97c9dec"
+  },
+  {
+    "file": "code-table-32-0.bin",
+    "sha256": "8babeac11f990beeb9771d1e1c9ba381e25669c3869f9d53c476a85073be7ecb"
+  },
+  {
+    "file": "code-table-32-0.ihex",
+    "sha256": "39d73ace91140620198cd8d21eabdbb6040e3cab11a9a1d010d25fcdce1eb9f6"
+  },
+  {
+    "file": "code-table-32-0.json",
+    "sha256": "6be2a1c9c196a63076e6530bf88fe89fd2bec6aa3070a13741abf46850f7d602"
+  },
+  {
+    "file": "code-table-32-1-evidence\\early.jsonl",
+    "sha256": "7e3664659eb13e4ee6e9038aba2147f140e57b55beaab06915e2d2eb1117fde2"
+  },
+  {
+    "file": "code-table-32-1-evidence\\kernel.log",
+    "sha256": "96340a1befa0d0ec5aeb06af2a8d955a69afe0ed32865549a7ba65c5bee84f47"
+  },
+  {
+    "file": "code-table-32-1-evidence\\late.jsonl",
+    "sha256": "db9b9a2712f197e4c1b8fc242092ef015a7a700213cbc232a5c55a480da1d203"
+  },
+  {
+    "file": "code-table-32-1-evidence\\restored-status.jsonl",
+    "sha256": "bb0aada3daae361d4926e79df2648986d548e77fbb0ee69a13abf597e6eb67c5"
+  },
+  {
+    "file": "code-table-32-1-evidence\\usbmon.txt",
+    "sha256": "f86c11517b2e870a9ebcb1baaf10be00902d65c9c216d7b24fbfac10b55f8e5c"
+  },
+  {
+    "file": "code-table-32-1.bin",
+    "sha256": "4017f94078c6f6ad39770b74bbd78d28f881ff35f25aa5a42d0ba5d1c297688c"
+  },
+  {
+    "file": "code-table-32-1.ihex",
+    "sha256": "70fcd3d3826087ba5384ce0a6e991b6ffb10066e64494f4dd45cf9a868a902b8"
+  },
+  {
+    "file": "code-table-32-1.json",
+    "sha256": "054936282a0c3e0322c9b7ff0df6e60a013d1ba96eea7af00d2cb87da98fcdea"
+  },
+  {
+    "file": "simulate.cmd",
+    "sha256": "d330290f046718dc509ab73b76f39421ed6a12a019424bb0712bc4eab35e522f"
+  },
+  {
+    "file": "simulate32.cmd",
+    "sha256": "a8b5f2e02f1ed11fdeb563be37622be33fcd55be81ec0a092e5c70eba07acf95"
+  },
+  {
+    "file": "simulation.log",
+    "sha256": "67307018d04e17fafe437311196a65b05bd3dee0fe04bb4740e27895e141aa72"
+  },
+  {
+    "file": "simulation32.log",
+    "sha256": "9042f7f76f0f253f74c1fa796824435b7f6da535144d9148189d8e69e4572996"
+  },
+  {
+    "file": "verified-summary.json",
+    "sha256": "640e6e2252e9b4cc1bf52848e15846efa27952d054b9754fc43006ffe5a44ddf"
+  },
+  {
+    "file": "windows-device-final.txt",
+    "sha256": "f8b517acc3719cde3c378d5ca7fa8001f8069d039e616ce4fd8a030cdba7a76c"
+  },
+  {
+    "file": "windows-network-final.txt",
+    "sha256": "f0707b99e2eeaade5a7a7292ed63ed23d3a0f0b970e18b2d26e6dded0782daeb"
+  },
+  {
+    "file": "windows-usb-final.txt",
+    "sha256": "d28cf75645dcce8fab120b64f1e0c3821a7cfc3be5ef196caea236c14d6f8c72"
+  }
+]

@@ -1,0 +1,44 @@
+Source: drivers/net/wireless/realtek/rtlwifi/rtl8192cu/trx.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+Whole source SHA256: 08de6208cd22db3925dfc870ebe98c17fec68533d17310e9544ca47ae0661041
+Original license and attribution: see upstream source header
+
+287:  *
+288:  *---------------------------------------------------------------------- */
+289: bool rtl92cu_rx_query_desc(struct ieee80211_hw *hw,
+290: 			   struct rtl_stats *stats,
+291: 			   struct ieee80211_rx_status *rx_status,
+292: 			   u8 *pdesc8, struct sk_buff *skb)
+293: {
+294: 	struct rx_fwinfo_92c *p_drvinfo;
+295: 	struct rx_desc_92c *p_desc = (struct rx_desc_92c *)pdesc8;
+296: 	__le32 *pdesc = (__le32 *)pdesc8;
+297: 	u32 phystatus = get_rx_desc_phy_status(pdesc);
+298: 
+299: 	stats->length = (u16)get_rx_desc_pkt_len(pdesc);
+300: 	stats->rx_drvinfo_size = (u8)get_rx_desc_drvinfo_size(pdesc) *
+301: 				 RX_DRV_INFO_SIZE_UNIT;
+302: 	stats->rx_bufshift = (u8)(get_rx_desc_shift(pdesc) & 0x03);
+303: 	stats->icv = (u16)get_rx_desc_icv(pdesc);
+304: 	stats->crc = (u16)get_rx_desc_crc32(pdesc);
+305: 	stats->hwerror = (stats->crc | stats->icv);
+306: 	stats->decrypted = !get_rx_desc_swdec(pdesc);
+307: 	stats->rate = (u8)get_rx_desc_rx_mcs(pdesc);
+308: 	stats->shortpreamble = (u16)get_rx_desc_splcp(pdesc);
+309: 	stats->isampdu = (bool)(get_rx_desc_paggr(pdesc) == 1);
+310: 	stats->isfirst_ampdu = (bool)((get_rx_desc_paggr(pdesc) == 1) &&
+311: 				      (get_rx_desc_faggr(pdesc) == 1));
+312: 	stats->timestamp_low = get_rx_desc_tsfl(pdesc);
+313: 	stats->rx_is40mhzpacket = (bool)get_rx_desc_bw(pdesc);
+314: 	stats->is_ht = (bool)get_rx_desc_rx_ht(pdesc);
+315: 	rx_status->freq = hw->conf.chandef.chan->center_freq;
+316: 	rx_status->band = hw->conf.chandef.chan->band;
+317: 	if (get_rx_desc_crc32(pdesc))
+318: 		rx_status->flag |= RX_FLAG_FAILED_FCS_CRC;
+319: 	if (!get_rx_desc_swdec(pdesc))
+320: 		rx_status->flag |= RX_FLAG_DECRYPTED;
+321: 	if (get_rx_desc_bw(pdesc))
+322: 		rx_status->bw = RATE_INFO_BW_40;
+323: 	if (get_rx_desc_rx_ht(pdesc))
+324: 		rx_status->encoding = RX_ENC_HT;
+

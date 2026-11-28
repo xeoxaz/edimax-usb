@@ -1,0 +1,86 @@
+{
+  "profile": "stock",
+  "ssid": "REDACTED_NETWORK",
+  "association": true,
+  "dhcp": true,
+  "association_seconds": 1.7673046469999463,
+  "address": "192.0.2.3",
+  "gateway": "192.0.2.2",
+  "ping_exit": 0,
+  "program_replacements": 0,
+  "native_events": 4,
+  "custom_events": 0,
+  "sequence_gaps": [],
+  "ccx_report_requests": [
+    {
+      "label": "retention-start",
+      "time": 1793669329.9551737,
+      "events_before": 0
+    },
+    {
+      "label": "program-10",
+      "time": 1793669353.2566113,
+      "events_before": 1
+    },
+    {
+      "label": "program-80",
+      "time": 1793669374.2642534,
+      "events_before": 2
+    },
+    {
+      "label": "program-150",
+      "time": 1793669395.2720182,
+      "events_before": 3
+    }
+  ],
+  "program_storage": "host RAM",
+  "adapter_application_sram_bytes": 0,
+  "host_memory_bytes": 16,
+  "host_retention_idle_seconds": 20,
+  "host_pattern": "031425364758697a8b9cadbecfe0f102",
+  "host_memory_final": null,
+  "mixed_workload_seconds": 120.47528857899988,
+  "ccx_arm_consumed": true,
+  "reconnected": true,
+  "reconnect_seconds": 1.7981992730001366,
+  "reconnect_ipv4_seconds": 7.38191542200002,
+  "reconnected_ping_exit": 0,
+  "tcp": [
+    {
+      "bytes": 2097152,
+      "sha256": "91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938",
+      "seconds": 4.766907199998968,
+      "mbps": 3.5195180640402715,
+      "client_started": 1793669462.2749739,
+      "client_elapsed": 4.895727323000074,
+      "source": "192.0.2.3",
+      "interface": "wlu1",
+      "peer": "192.0.2.6",
+      "paced": false,
+      "callback_count": 0,
+      "gateway": "192.0.2.2",
+      "ping_exit": 0
+    },
+    {
+      "bytes": 2097152,
+      "sha256": "91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938",
+      "seconds": 8.464848699994036,
+      "mbps": 1.9819865179647949,
+      "client_started": 1793669467.196089,
+      "client_elapsed": 8.738511109000001,
+      "source": "192.0.2.3",
+      "interface": "wlu1",
+      "peer": "192.0.2.6",
+      "paced": true,
+      "callback_count": 0,
+      "gateway": "192.0.2.2",
+      "ping_exit": 0
+    }
+  ],
+  "connected_after_workload": true,
+  "disconnection_verified": true,
+  "elapsed_seconds": 155.71932041800005,
+  "client_cpu_seconds": 6.790251458,
+  "default_route_unchanged": true,
+  "dns_unchanged": true
+}

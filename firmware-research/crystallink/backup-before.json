@@ -1,0 +1,104 @@
+[
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\RESTORATION.md",
+    "Expected": "07C65CB7788D135AEA66DE7E9A1FA709587975A8A14EBB83EBBB85600CAF2B47",
+    "Actual": "07C65CB7788D135AEA66DE7E9A1FA709587975A8A14EBB83EBBB85600CAF2B47",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\baseline\\adapter-advanced-properties.txt",
+    "Expected": "4ABD702643778067BE0788342DAE2FCC75A61CE373E288F737EE2D59147E27B4",
+    "Actual": "4ABD702643778067BE0788342DAE2FCC75A61CE373E288F737EE2D59147E27B4",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\baseline\\device-registry.reg",
+    "Expected": "9FEF56B03B2536F5A033822B0D15013670566867B1CFBA687D7B66B65FF87507",
+    "Actual": "9FEF56B03B2536F5A033822B0D15013670566867B1CFBA687D7B66B65FF87507",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\baseline\\ip-configuration.txt",
+    "Expected": "B7684B6CFA8A7E9D4652779B08C26A5BEE88C943F8B3267C44693A5681FBAC4D",
+    "Actual": "B7684B6CFA8A7E9D4652779B08C26A5BEE88C943F8B3267C44693A5681FBAC4D",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\baseline\\network-adapter.txt",
+    "Expected": "3687A3A37141FD7A75579B21B65536628C6C59322B12484CC59C780F3A59B1C6",
+    "Actual": "3687A3A37141FD7A75579B21B65536628C6C59322B12484CC59C780F3A59B1C6",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\baseline\\pnp-device.txt",
+    "Expected": "F8B517ACC3719CDE3C378D5CA7FA8001F8069D039E616CE4FD8A030CDBA7A76C",
+    "Actual": "F8B517ACC3719CDE3C378D5CA7FA8001F8069D039E616CE4FD8A030CDBA7A76C",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\baseline\\pnp-properties.txt",
+    "Expected": "54E29206CA44A0E9FFF255672C3C23AE57FD93B82A6F56241DA87624DB71FC3D",
+    "Actual": "54E29206CA44A0E9FFF255672C3C23AE57FD93B82A6F56241DA87624DB71FC3D",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\baseline\\signed-driver.txt",
+    "Expected": "7595B89C51E5E797EE84339F4910ED0B8938FD49D66A92FE63127EA7EDB55543",
+    "Actual": "7595B89C51E5E797EE84339F4910ED0B8938FD49D66A92FE63127EA7EDB55543",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\linux-originals\\rtl8192cufw_A.bin",
+    "Expected": "32846065B017C8B1D2D448E8C0EA2F5E741424809BE49F2C6A6261339CD0B0CF",
+    "Actual": "32846065B017C8B1D2D448E8C0EA2F5E741424809BE49F2C6A6261339CD0B0CF",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\linux-originals\\rtl8192cufw_B.bin",
+    "Expected": "479E5E6732B0E07CFCAB4CC190B8C30465C0B7F8C0ED22D742BEDD4412CBCF2A",
+    "Actual": "479E5E6732B0E07CFCAB4CC190B8C30465C0B7F8C0ED22D742BEDD4412CBCF2A",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\linux-originals\\rtl8192cufw_TMSC.bin",
+    "Expected": "C083F2DB36EF33D0FFFFC979ABA1D40F55FA9DC38DCE50F26E0108A21C080286",
+    "Actual": "C083F2DB36EF33D0FFFFC979ABA1D40F55FA9DC38DCE50F26E0108A21C080286",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\linux-originals\\rtl8192cufw.bin",
+    "Expected": "6327DE71C544C27FE909D509A3D5605D46B94C102A3C27700F812B95CBE74254",
+    "Actual": "6327DE71C544C27FE909D509A3D5605D46B94C102A3C27700F812B95CBE74254",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\windows-active-files\\rtwlanu_oldic.inf",
+    "Expected": "E4733847349FF27E2DF0E1E9FCC66B71E4C1EEC1875B6BE670910E8092D3236A",
+    "Actual": "E4733847349FF27E2DF0E1E9FCC66B71E4C1EEC1875B6BE670910E8092D3236A",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\windows-active-files\\rtwlanu_oldIC.sys",
+    "Expected": "BC3915336E7AA0A308D485C8437CBB747B3D1647BAE23133AFC5C7BDC79E32B2",
+    "Actual": "BC3915336E7AA0A308D485C8437CBB747B3D1647BAE23133AFC5C7BDC79E32B2",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\windows-driver-store\\rtwlanu_oldic.inf_amd64_de1bf895eba0afa5\\rtwlanu_oldic.inf",
+    "Expected": "E4733847349FF27E2DF0E1E9FCC66B71E4C1EEC1875B6BE670910E8092D3236A",
+    "Actual": "E4733847349FF27E2DF0E1E9FCC66B71E4C1EEC1875B6BE670910E8092D3236A",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\windows-driver-store\\rtwlanu_oldic.inf_amd64_de1bf895eba0afa5\\rtwlanu_oldic.PNF",
+    "Expected": "B567775FFDAAB5B5E8849F41C8A504164214466ED6FEF01A789F42310A87B134",
+    "Actual": "B567775FFDAAB5B5E8849F41C8A504164214466ED6FEF01A789F42310A87B134",
+    "Match": true
+  },
+  {
+    "Path": "C:\\Lab\\edimax-usb\\firmware-research\\backups\\2026-11-02-windows-baseline\\windows-driver-store\\rtwlanu_oldic.inf_amd64_de1bf895eba0afa5\\rtwlanu_oldIC.sys",
+    "Expected": "BC3915336E7AA0A308D485C8437CBB747B3D1647BAE23133AFC5C7BDC79E32B2",
+    "Actual": "BC3915336E7AA0A308D485C8437CBB747B3D1647BAE23133AFC5C7BDC79E32B2",
+    "Match": true
+  }
+]

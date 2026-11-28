@@ -1,0 +1,20 @@
+Source: drivers/net/wireless/realtek/rtlwifi/usb.h
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+Whole source SHA256: 1153d1f7170118de9e6f6aa599027b5cb86be491dc7d3f2467119c6aecc81342
+Original license and attribution: see upstream source header
+
+1: /* SPDX-License-Identifier: GPL-2.0 */
+2: /* Copyright(c) 2009-2012  Realtek Corporation.*/
+3: 
+4: #ifndef __RTL_USB_H__
+5: #define __RTL_USB_H__
+6: 
+7: #include <linux/skbuff.h>
+8: 
+9: #define RTL_RX_DESC_SIZE		24
+10: 
+11: #define RTL_USB_DEVICE(vend, prod, cfg) \
+12: 	.match_flags = USB_DEVICE_ID_MATCH_DEVICE, \
+13: 	.idVendor = (vend), \
+14: 	.idProduct = (prod), \
+

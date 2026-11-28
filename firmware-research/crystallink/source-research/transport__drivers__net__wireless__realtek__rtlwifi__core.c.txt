@@ -1,0 +1,19 @@
+Source: drivers/net/wireless/realtek/rtlwifi/core.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+Whole source SHA256: 6d8b88812ac80491a04bb5cc11c62d3bea409ca4bdf3435c02e833fce7ec6320
+Original license and attribution: see upstream source header
+
+792: 	if (changed_flags & FIF_FCSFAIL) {
+793: 		if (*new_flags & FIF_FCSFAIL) {
+794: 			mac->rx_conf |= rtlpriv->cfg->maps[MAC_RCR_ACRC32];
+795: 			rtl_dbg(rtlpriv, COMP_MAC80211, DBG_LOUD,
+796: 				"Enable receive FCS error frame\n");
+797: 		} else {
+798: 			mac->rx_conf &= ~rtlpriv->cfg->maps[MAC_RCR_ACRC32];
+799: 			rtl_dbg(rtlpriv, COMP_MAC80211, DBG_LOUD,
+800: 				"Disable receive FCS error frame\n");
+801: 		}
+802: 		if (!update_rcr)
+803: 			update_rcr = true;
+804: 	}
+

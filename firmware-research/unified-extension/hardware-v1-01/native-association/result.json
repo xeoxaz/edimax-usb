@@ -1,0 +1,43 @@
+{
+  "profile": "native",
+  "ssid": "REDACTED_NETWORK",
+  "association": true,
+  "dhcp": true,
+  "association_seconds": 1.7737488389999783,
+  "address": "192.0.2.3",
+  "gateway": "192.0.2.2",
+  "ping_exit": 0,
+  "program_replacements": 60,
+  "native_events": 3,
+  "custom_events": 61,
+  "sequence_gaps": [],
+  "ccx_report_requests": [
+    {
+      "iteration": 10,
+      "time": 1793668669.5235922,
+      "events_before": 0
+    },
+    {
+      "iteration": 30,
+      "time": 1793668672.6703029,
+      "events_before": 1
+    },
+    {
+      "iteration": 50,
+      "time": 1793668675.8239026,
+      "events_before": 2
+    }
+  ],
+  "adapter_application_sram_bytes": 0,
+  "program_storage": "host RAM",
+  "ccx_arm_consumed": true,
+  "transactions": 61,
+  "median_ms": 7.350474000020313,
+  "maximum_ms": 9.922530999972423,
+  "connected_after_workload": true,
+  "disconnection_verified": true,
+  "elapsed_seconds": 19.391078281999967,
+  "client_cpu_seconds": 0.879747722,
+  "default_route_unchanged": true,
+  "dns_unchanged": true
+}

@@ -1,0 +1,220 @@
+{
+  "time": 1793676943.4670572,
+  "requests": [
+    {
+      "name": "device",
+      "bmRequestType": 128,
+      "bRequest": 6,
+      "wValue": 256,
+      "wIndex": 0,
+      "wLength": 18,
+      "result": 18,
+      "hex": "120100020000004092731178000201020301"
+    },
+    {
+      "name": "configuration_header",
+      "bmRequestType": 128,
+      "bRequest": 6,
+      "wValue": 512,
+      "wIndex": 0,
+      "wLength": 9,
+      "result": 9,
+      "hex": "09022e0001010080fa"
+    },
+    {
+      "name": "configuration",
+      "bmRequestType": 128,
+      "bRequest": 6,
+      "wValue": 512,
+      "wIndex": 0,
+      "wLength": 46,
+      "result": 46,
+      "hex": "09022e0001010080fa0904000004ffffff0007058102000200070502020002000705030200020007058403400001"
+    },
+    {
+      "name": "languages",
+      "bmRequestType": 128,
+      "bRequest": 6,
+      "wValue": 768,
+      "wIndex": 0,
+      "wLength": 255,
+      "result": 4,
+      "hex": "04030904"
+    },
+    {
+      "name": "string_1",
+      "bmRequestType": 128,
+      "bRequest": 6,
+      "wValue": 769,
+      "wIndex": 1033,
+      "wLength": 255,
+      "result": 18,
+      "hex": "12035200650061006c00740065006b000000"
+    },
+    {
+      "name": "string_2",
+      "bmRequestType": 128,
+      "bRequest": 6,
+      "wValue": 770,
+      "wIndex": 1033,
+      "wLength": 255,
+      "result": 42,
+      "hex": "2a033800300032002e00310031006e00200057004c0041004e0020004100640061007000740065007200"
+    },
+    {
+      "name": "string_3",
+      "bmRequestType": 128,
+      "bRequest": 6,
+      "wValue": 771,
+      "wIndex": 1033,
+      "wLength": 255,
+      "result": 26,
+      "hex": "1a03300030003000300030003000300030003000300030003000"
+    },
+    {
+      "name": "device_qualifier",
+      "bmRequestType": 128,
+      "bRequest": 6,
+      "wValue": 1536,
+      "wIndex": 0,
+      "wLength": 10,
+      "result": 10,
+      "hex": "0a060002000000400100"
+    },
+    {
+      "name": "other_speed_configuration",
+      "bmRequestType": 128,
+      "bRequest": 6,
+      "wValue": 1792,
+      "wIndex": 0,
+      "wLength": 4096,
+      "result": 0,
+      "hex": ""
+    },
+    {
+      "name": "get_configuration",
+      "bmRequestType": 128,
+      "bRequest": 8,
+      "wValue": 0,
+      "wIndex": 0,
+      "wLength": 1,
+      "result": 1,
+      "hex": "01"
+    },
+    {
+      "name": "get_interface",
+      "bmRequestType": 129,
+      "bRequest": 10,
+      "wValue": 0,
+      "wIndex": 0,
+      "wLength": 1,
+      "result": 1,
+      "hex": "00"
+    },
+    {
+      "name": "hid_descriptor_interface0",
+      "bmRequestType": 129,
+      "bRequest": 6,
+      "wValue": 8448,
+      "wIndex": 0,
+      "wLength": 255,
+      "result": -9,
+      "hex": ""
+    },
+    {
+      "name": "hid_report_interface0",
+      "bmRequestType": 129,
+      "bRequest": 6,
+      "wValue": 8704,
+      "wIndex": 0,
+      "wLength": 1024,
+      "result": -9,
+      "hex": ""
+    },
+    {
+      "name": "firmware_status",
+      "bmRequestType": 192,
+      "bRequest": 5,
+      "wValue": 128,
+      "wIndex": 0,
+      "wLength": 4,
+      "result": 4,
+      "hex": "04000300"
+    },
+    {
+      "name": "firmware_heartbeat",
+      "bmRequestType": 192,
+      "bRequest": 5,
+      "wValue": 452,
+      "wIndex": 0,
+      "wLength": 2,
+      "result": 2,
+      "hex": "eaea"
+    }
+  ],
+  "usb_out_requests": 0,
+  "configuration_parts": [
+    {
+      "type": 2,
+      "hex": "09022e0001010080fa"
+    },
+    {
+      "type": 4,
+      "hex": "0904000004ffffff00"
+    },
+    {
+      "type": 5,
+      "hex": "07058102000200"
+    },
+    {
+      "type": 5,
+      "hex": "07050202000200"
+    },
+    {
+      "type": 5,
+      "hex": "07050302000200"
+    },
+    {
+      "type": 5,
+      "hex": "07058403400001"
+    }
+  ],
+  "endpoints": [
+    {
+      "address": 129,
+      "attributes": 2,
+      "max_packet": 512,
+      "interval": 0
+    },
+    {
+      "address": 2,
+      "attributes": 2,
+      "max_packet": 512,
+      "interval": 0
+    },
+    {
+      "address": 3,
+      "attributes": 2,
+      "max_packet": 512,
+      "interval": 0
+    },
+    {
+      "address": 132,
+      "attributes": 3,
+      "max_packet": 64,
+      "interval": 1
+    }
+  ],
+  "interfaces": [
+    {
+      "number": 0,
+      "alternate": 0,
+      "class": 255,
+      "subclass": 255,
+      "protocol": 255
+    }
+  ],
+  "publication_redactions": [
+    "The USB serial string descriptor payload contains placeholder zero characters. Use the publication inventory for this derived record; it is not the original capture."
+  ]
+}

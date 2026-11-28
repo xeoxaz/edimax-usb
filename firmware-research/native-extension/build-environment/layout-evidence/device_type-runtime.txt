@@ -1,0 +1,12 @@
+struct device_type {
+	const char  *              name;                 /*     0     8 */
+	const struct attribute_group  * * groups;        /*     8     8 */
+	int                        (*uevent)(const struct device  *, struct kobj_uevent_env *); /*    16     8 */
+	char *                     (*devnode)(const struct device  *, umode_t *, kuid_t *, kgid_t *); /*    24     8 */
+	void                       (*release)(struct device *); /*    32     8 */
+	const struct dev_pm_ops  * pm;                   /*    40     8 */
+
+	/* size: 48, cachelines: 1, members: 6 */
+	/* last cacheline: 48 bytes */
+};
+

@@ -1,0 +1,42 @@
+Source: drivers/net/wireless/realtek/rtlwifi/core.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+SHA256 whole source: 6d8b88812ac80491a04bb5cc11c62d3bea409ca4bdf3435c02e833fce7ec6320
+SPDX: GPL-2.0 (original source headers retained in upstream tree)
+
+Lines 1879-1913
+1879: const struct ieee80211_ops rtl_ops = {
+1880: 	.add_chanctx = ieee80211_emulate_add_chanctx,
+1881: 	.remove_chanctx = ieee80211_emulate_remove_chanctx,
+1882: 	.change_chanctx = ieee80211_emulate_change_chanctx,
+1883: 	.switch_vif_chanctx = ieee80211_emulate_switch_vif_chanctx,
+1884: 	.start = rtl_op_start,
+1885: 	.stop = rtl_op_stop,
+1886: 	.tx = rtl_op_tx,
+1887: 	.wake_tx_queue = ieee80211_handle_wake_tx_queue,
+1888: 	.add_interface = rtl_op_add_interface,
+1889: 	.remove_interface = rtl_op_remove_interface,
+1890: 	.change_interface = rtl_op_change_interface,
+1891: #ifdef CONFIG_PM
+1892: 	.suspend = rtl_op_suspend,
+1893: 	.resume = rtl_op_resume,
+1894: #endif
+1895: 	.config = rtl_op_config,
+1896: 	.configure_filter = rtl_op_configure_filter,
+1897: 	.set_key = rtl_op_set_key,
+1898: 	.conf_tx = rtl_op_conf_tx,
+1899: 	.bss_info_changed = rtl_op_bss_info_changed,
+1900: 	.get_tsf = rtl_op_get_tsf,
+1901: 	.set_tsf = rtl_op_set_tsf,
+1902: 	.reset_tsf = rtl_op_reset_tsf,
+1903: 	.sta_notify = rtl_op_sta_notify,
+1904: 	.ampdu_action = rtl_op_ampdu_action,
+1905: 	.sw_scan_start = rtl_op_sw_scan_start,
+1906: 	.sw_scan_complete = rtl_op_sw_scan_complete,
+1907: 	.rfkill_poll = rtl_op_rfkill_poll,
+1908: 	.sta_add = rtl_op_sta_add,
+1909: 	.sta_remove = rtl_op_sta_remove,
+1910: 	.flush = rtl_op_flush,
+1911: 	.set_tim = rtl_op_set_tim,
+1912: };
+1913: EXPORT_SYMBOL_GPL(rtl_ops);
+

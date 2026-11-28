@@ -1,0 +1,16 @@
+struct rtl_usb_priv {
+	struct bt_coexist_info     bt_coexist;           /*     0   120 */
+
+	/* XXX last struct has 7 bytes of padding, 2 holes */
+
+	/* --- cacheline 1 boundary (64 bytes) was 56 bytes ago --- */
+	struct rtl_usb             dev;                  /*   120   872 */
+
+	/* XXX last struct has 5 holes */
+
+	/* size: 992, cachelines: 16, members: 2 */
+	/* member types with holes: 2, total: 7 */
+	/* paddings: 1, sum paddings: 7 */
+	/* last cacheline: 32 bytes */
+};
+

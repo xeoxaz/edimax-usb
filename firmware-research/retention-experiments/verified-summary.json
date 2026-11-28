@@ -1,0 +1,84 @@
+[
+  {
+    "experiment": "code-table-16-0",
+    "capacity_bytes": 16,
+    "kind": "loader-initialized CODE data",
+    "early": {
+      "valid": 483,
+      "invalid": 117,
+      "minimum_samples_per_index": 19
+    },
+    "late": {
+      "valid": 468,
+      "invalid": 132,
+      "minimum_samples_per_index": 19
+    },
+    "idle_gap_seconds": 20.10533833503723,
+    "restoration": {
+      "c650": 135,
+      "c750": 115
+    }
+  },
+  {
+    "experiment": "code-table-16-1",
+    "capacity_bytes": 16,
+    "kind": "loader-initialized CODE data",
+    "early": {
+      "valid": 493,
+      "invalid": 107,
+      "minimum_samples_per_index": 20
+    },
+    "late": {
+      "valid": 490,
+      "invalid": 110,
+      "minimum_samples_per_index": 21
+    },
+    "idle_gap_seconds": 20.117085456848145,
+    "restoration": {
+      "c750": 121,
+      "c650": 128,
+      "f350": 1
+    }
+  },
+  {
+    "experiment": "code-table-32-0",
+    "capacity_bytes": 32,
+    "kind": "loader-initialized CODE data",
+    "early": {
+      "valid": 502,
+      "invalid": 98,
+      "minimum_samples_per_index": 6
+    },
+    "late": {
+      "valid": 475,
+      "invalid": 125,
+      "minimum_samples_per_index": 7
+    },
+    "idle_gap_seconds": 20.133970737457275,
+    "restoration": {
+      "c750": 122,
+      "c650": 127,
+      "f360": 1
+    }
+  },
+  {
+    "experiment": "code-table-32-1",
+    "capacity_bytes": 32,
+    "kind": "loader-initialized CODE data",
+    "early": {
+      "valid": 493,
+      "invalid": 107,
+      "minimum_samples_per_index": 8
+    },
+    "late": {
+      "valid": 497,
+      "invalid": 103,
+      "minimum_samples_per_index": 9
+    },
+    "idle_gap_seconds": 20.123603343963623,
+    "restoration": {
+      "c650": 137,
+      "c750": 113
+    }
+  }
+]

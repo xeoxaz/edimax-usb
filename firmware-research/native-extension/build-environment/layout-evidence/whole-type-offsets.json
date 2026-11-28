@@ -1,0 +1,47 @@
+{
+  "device": {
+    "runtime_count": 47,
+    "object_count": 47,
+    "offset_size_sequences_match": true
+  },
+  "device_driver": {
+    "runtime_count": 19,
+    "object_count": 19,
+    "offset_size_sequences_match": true
+  },
+  "device_type": {
+    "runtime_count": 6,
+    "object_count": 6,
+    "offset_size_sequences_match": true
+  },
+  "net_device": {
+    "runtime_count": 199,
+    "object_count": 199,
+    "offset_size_sequences_match": true
+  },
+  "usb_device": {
+    "runtime_count": 65,
+    "object_count": 65,
+    "offset_size_sequences_match": true
+  },
+  "usb_device_descriptor": {
+    "runtime_count": 14,
+    "object_count": 14,
+    "offset_size_sequences_match": true
+  },
+  "usb_interface": {
+    "runtime_count": 19,
+    "object_count": 19,
+    "offset_size_sequences_match": true
+  },
+  "wiphy": {
+    "runtime_count": 97,
+    "object_count": 97,
+    "offset_size_sequences_match": true
+  },
+  "wireless_dev": {
+    "runtime_count": 86,
+    "object_count": 86,
+    "offset_size_sequences_match": true
+  }
+}

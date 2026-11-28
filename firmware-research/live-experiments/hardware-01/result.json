@@ -1,0 +1,15 @@
+{
+  "transactions": 513,
+  "malformed_or_mismatched_responses": 0,
+  "timeouts": 0,
+  "verified_mailbox_storage_bytes": 4,
+  "verified_general_sram_bytes": 0,
+  "idle_seconds": 20.000154495239258,
+  "median_ms": 2.3169629999983954,
+  "max_ms": 3.044542999987243,
+  "sequence_wraps": 2,
+  "expected_rejections": 3,
+  "dynamic_program_execution": false,
+  "execution_kind": null,
+  "program_results": []
+}

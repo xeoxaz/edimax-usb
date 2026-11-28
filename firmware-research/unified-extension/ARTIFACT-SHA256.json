@@ -1,0 +1,2401 @@
+{
+  "created_utc": "2026-11-03T02:20:14.599045+00:00",
+  "scope": "Unified research artifacts; excludes this inventory and Python caches. Credentials remain outside the project.",
+  "files": [
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 7641,
+      "sha256": "7bf258c02fcdbb899cfe3c3cd4c135f081dd6343dcd4b28d00d15583c1026c58"
+    },
+    {
+      "path": "README-program.md",
+      "bytes": 1861,
+      "sha256": "52aedaf2c34b54ff76405ea47ab77872db7cce82a4fffa41d2a2f92a2cf0efc8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7106,
+      "sha256": "55d2797dbf1b474dbcd92c66e347316c0e2b3e33292c5b0cb2879bf684b21219"
+    },
+    {
+      "path": "RECOVERY.md",
+      "bytes": 4064,
+      "sha256": "3c0d6c686c4f4c0ab42464b0037ea80f62785a58526900ab8bb77cb7fd9b2911"
+    },
+    {
+      "path": "RESULT.md",
+      "bytes": 12991,
+      "sha256": "a8a81cba1aa618819b40160ae1c1a9b5ad31de4d814b1b5ff02b5a27ecd22683"
+    },
+    {
+      "path": "backup-verification-final.json",
+      "bytes": 6057,
+      "sha256": "8df884128b61c9b31f6e84f1843a718be05dbe6fb233292f5cb3d98692015f09"
+    },
+    {
+      "path": "bridge-api.md",
+      "bytes": 6557,
+      "sha256": "a64ccf12677febe5dfb7d41337828ca2db65ed940719ce416d76cc350972711b"
+    },
+    {
+      "path": "build.py",
+      "bytes": 1875,
+      "sha256": "041574c8bbe4d7d7484056f309221bf5250af326d8619c0eb55cec16cafe2d9c"
+    },
+    {
+      "path": "controlflow-review.md",
+      "bytes": 3468,
+      "sha256": "42123a1aea4fd9e39f90c338ed12429f689116e0b71e6e969c9d7d95e52cb69f"
+    },
+    {
+      "path": "diagnostic_association.py",
+      "bytes": 6308,
+      "sha256": "a3df4cf7493e77a0f261605b9975b49652b4d9f38849593176975ef62881e5ea"
+    },
+    {
+      "path": "edimax_program.py",
+      "bytes": 4539,
+      "sha256": "1033a6e19579b50022b776824ba6b569b8b373a4e59d2d61f2067bd132a5cdac"
+    },
+    {
+      "path": "example-session.json",
+      "bytes": 231,
+      "sha256": "c73698dc8be3d874c738bbc087a26ce29d6211b4609a6f92181c441393e7beb7"
+    },
+    {
+      "path": "exercise_association.py",
+      "bytes": 6916,
+      "sha256": "9e5c1d8f2fa71aedc4706baee46c9dd542326deff7135233ff117cb9498d4e7b"
+    },
+    {
+      "path": "firmware/SIM_ONLY_unified-v1.ihex",
+      "bytes": 44748,
+      "sha256": "44b0fe33d1aa4ed44a20872fa93f29def9a5a40ac264ec021431438dc1e130e0"
+    },
+    {
+      "path": "firmware/SIM_ONLY_unified-v2.ihex",
+      "bytes": 44928,
+      "sha256": "9b675730e47cfe652c5c11b221d3f1140566262d1b97cd606a341f45add50ef3"
+    },
+    {
+      "path": "firmware/unified-v1-simulation.json",
+      "bytes": 1133,
+      "sha256": "64461a2d04465d70296829dd64cba51fac0e4518e3a788e9d7abd763866b1fb0"
+    },
+    {
+      "path": "firmware/unified-v1-simulation.txt",
+      "bytes": 25001,
+      "sha256": "dac09b217e1adb7886293f27c96bf8b0d69dd0ede0110918051b34654efd536e"
+    },
+    {
+      "path": "firmware/unified-v2-simulation.json",
+      "bytes": 10084,
+      "sha256": "4fa0356bd1c66aa917c1a3f5d11514ac48deb11fc15269cc2855690101aac176"
+    },
+    {
+      "path": "firmware/unified-v2-simulation.txt",
+      "bytes": 257620,
+      "sha256": "c4e8990732e12d1a273bd4238e749e53006186a38effa6ac890fef599438e8c6"
+    },
+    {
+      "path": "firmware/unified_v1.asm",
+      "bytes": 1486,
+      "sha256": "890bee2211c388ef7968cbc2bc47c189dee09e3f5e15db703799cc40b9f12fcf"
+    },
+    {
+      "path": "firmware/unified_v1.ihx",
+      "bytes": 372,
+      "sha256": "8a42637362c5206ea66bdd6f31e28e27411f1fe31a19816c437b7cecb6ef15d1"
+    },
+    {
+      "path": "firmware/unified_v1.lst",
+      "bytes": 5791,
+      "sha256": "282887f47ec7100f000b92f253cb494f922f617e0f7220f240c3ab7952e01c85"
+    },
+    {
+      "path": "firmware/unified_v1.sym",
+      "bytes": 10431,
+      "sha256": "7a4e39c29d61e5fed7164a539a3c87995b58d729a06f08d75d63b3ce541513cc"
+    },
+    {
+      "path": "firmware/unified_v2.asm",
+      "bytes": 2048,
+      "sha256": "ee401ba03e9de6893602903d971058284e2f13859747ff422f8e92d4414a66fd"
+    },
+    {
+      "path": "firmware/unified_v2.ihx",
+      "bytes": 526,
+      "sha256": "0c1443051c5591e3df17f0b56823ef0a8f3b9c76ce3d2ae1506d0d31d759c3fe"
+    },
+    {
+      "path": "firmware/unified_v2.lst",
+      "bytes": 8403,
+      "sha256": "2967b4fe01d3f4f71837e66d313dce2188af983d930979d6b2bcd2f4ad42dfd1"
+    },
+    {
+      "path": "firmware/unified_v2.sym",
+      "bytes": 10723,
+      "sha256": "de6c3d842eed47d22081b7ec2fdb411c026413d43a10ff8804c78de5b8c26e40"
+    },
+    {
+      "path": "hardware-control-01/candidate-not-loaded.json",
+      "bytes": 1157,
+      "sha256": "18ecad3006a8ebe267737ddab8ca320d598de2838eb30cc75c5c38b0df99b55a"
+    },
+    {
+      "path": "hardware-control-01/experiment-exit-code.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "hardware-control-01/firmware-path-before.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "hardware-control-01/kernel-taint-after.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "hardware-control-01/kernel-taint-before.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "hardware-control-01/kernel.log",
+      "bytes": 42688,
+      "sha256": "9454d7e5bf458f7e5e4db3d2988d17031b8299289b4cdab42dff24f3ee04e164"
+    },
+    {
+      "path": "hardware-control-01/production-module-before.sha256",
+      "bytes": 180,
+      "sha256": "220097be0980a536becf66ac203664f9448f6dea3c603bcac5dcb6ddd3c1de45"
+    },
+    {
+      "path": "hardware-control-01/reason-code-source.txt",
+      "bytes": 42,
+      "sha256": "d49f116e7440b324f33cb6cfc1dea649f9e7db3a627324b81b28edd39543c1fa"
+    },
+    {
+      "path": "hardware-control-01/regulatory.txt",
+      "bytes": 651,
+      "sha256": "0ab66a5a354bef27b057daee1a0cb7fda85bca09bf321429ebcca49468297b40"
+    },
+    {
+      "path": "hardware-control-01/restored-status.jsonl",
+      "bytes": 13820,
+      "sha256": "893612f06d106a43437fabd381a1dc36619ff4f3ec4198f2024ca1dddd82f288"
+    },
+    {
+      "path": "hardware-control-01/stock-association/associated-link.txt",
+      "bytes": 284,
+      "sha256": "d74947d593ca503ecd0c00f6fe0c1a11f581fcb130b23469ce86fdb4119cb394"
+    },
+    {
+      "path": "hardware-control-01/stock-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-control-01/stock-association/connection-trace.txt",
+      "bytes": 1727,
+      "sha256": "3e338b0b85afb3de76320cdc4139e928ded6fa450efaa9d0eb0a3e0caceea1d2"
+    },
+    {
+      "path": "hardware-control-01/stock-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-control-01/stock-association/dhcp.log",
+      "bytes": 521,
+      "sha256": "9ea494ca2e539f19f7e746caa3528d2875b078d2e45a12ada8dfc942662120bd"
+    },
+    {
+      "path": "hardware-control-01/stock-association/final-status.txt",
+      "bytes": 127,
+      "sha256": "cbb3afcf11a88aae1089aa8d2949cfa40cc748e0e6d7da04d7ffd538c75a692b"
+    },
+    {
+      "path": "hardware-control-01/stock-association/network.pcap",
+      "bytes": 19024,
+      "sha256": "a5d2cc17125f2523a88686c46679abc30ca976c3e42043b337a39c7565e7eaea"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/idle-ping.txt",
+      "bytes": 1640,
+      "sha256": "56e6bcbff5f74b86601a7a47f03acf36e94c51dd9b894129d642533fe600c9cc"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/result.json",
+      "bytes": 131,
+      "sha256": "910c57a446d7045e2bf8f87eb2e0e7bb896856773035b5a82185fd7ecaa09198"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/after-link.txt",
+      "bytes": 442,
+      "sha256": "2eb9456e041fed3f61010fa80f68b827c6f674418b8a4d1de784638bb2dae90d"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/after-neighbors.txt",
+      "bytes": 157,
+      "sha256": "2d11888b08ed63dc493c0124db7845b945cd9bf68a1166dca24e93965735aec6"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/after-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/after-station.txt",
+      "bytes": 657,
+      "sha256": "77969b31033764906aad0332b3ba2d868212f89798b29579bf9cff4f5c08cf8a"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/before-link.txt",
+      "bytes": 442,
+      "sha256": "9a5caeb64cbdd44928b17aed4ee484a6da175561f557ca80a24d9635bffd6ac0"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/before-neighbors.txt",
+      "bytes": 82,
+      "sha256": "826f890121a2c40050bd33d82406bfe199590a98b1e7dc1029c596f9b25e3414"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/before-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/before-station.txt",
+      "bytes": 662,
+      "sha256": "f8dc989aa9d4a1ee8354229f75270a2cead0ad87971f084574d1c623c0f15ac3"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/error.json",
+      "bytes": 75,
+      "sha256": "0f13c2d9eea4d8f11c4f3dbe3a4758790b139d739d3b0f68c9caa6b8fb77990a"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-off/tcp/stock/burst/ping.txt",
+      "bytes": 182,
+      "sha256": "2db208ffde5e8d926dc35ecb409f45fb6141708d8d468875540924a569f834c6"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-on/idle-ping.txt",
+      "bytes": 181,
+      "sha256": "7bba2737379e1951151af71e554e669b22642553e4fe831ccaf64809c87e747f"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-on/protocol/events.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-on/protocol/transactions.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-control-01/stock-association/polling-on/result.json",
+      "bytes": 145,
+      "sha256": "2712a1b5afa2685e80d1b01b5a12aee31ae40ada957cdbf636807170f6bcf287"
+    },
+    {
+      "path": "hardware-control-01/stock-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-control-01/stock-association/supplicant.log",
+      "bytes": 1248,
+      "sha256": "ede0fc8ccf0f12281759d916b1c80d1677b16a30448757e1e5c647e6379f7f00"
+    },
+    {
+      "path": "hardware-control-01/stock-association/tcpdump.log",
+      "bytes": 163,
+      "sha256": "d689d2c1ef8c34d32e60f9bd1c04be3b47dee2672256eff563fa1ee117006609"
+    },
+    {
+      "path": "hardware-control-01/stock-status.jsonl",
+      "bytes": 13800,
+      "sha256": "bcb8d85356799d9999b30184ca636b4646a1ac4b33447a8deb01a346c20d156f"
+    },
+    {
+      "path": "hardware-control-01/usbmon-statistics-after.txt",
+      "bytes": 37,
+      "sha256": "8e734c3fa255c8b18c47d9b319f4a87f7ab3cd72c42d238f01b3cc301f9e2a0c"
+    },
+    {
+      "path": "hardware-control-01/usbmon-statistics-before.txt",
+      "bytes": 37,
+      "sha256": "19b16f1fff6526acfb2695039e3bb7c179c60b30616fcb2067778c57fe95d25b"
+    },
+    {
+      "path": "hardware-control-01/usbmon.txt",
+      "bytes": 2375634,
+      "sha256": "ce407d31a78ba7d961d6e2f36a52b2e15f0f919013e407171b72707262d65768"
+    },
+    {
+      "path": "hardware-v1-01/experiment-exit-code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "hardware-v1-01/experimental-status.jsonl",
+      "bytes": 13803,
+      "sha256": "af3de2db8f36df40792a6e27589ee4ee4c3057ba45b95af08b7f051d31ffa2ad"
+    },
+    {
+      "path": "hardware-v1-01/firmware-path-before.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "hardware-v1-01/helper-module.txt",
+      "bytes": 679,
+      "sha256": "68948360e91873f1ed47730b6bdf368ef3a5055d39a921bf41e7e080765e05b1"
+    },
+    {
+      "path": "hardware-v1-01/independent-verification.json",
+      "bytes": 1518,
+      "sha256": "7dfebd6cbe17ccf23e2ae87367ff958c7abcb1ff455b3b8ed004ff10fb0a3913"
+    },
+    {
+      "path": "hardware-v1-01/kernel-taint-after.txt",
+      "bytes": 5,
+      "sha256": "25ac87b7309b7946b51c32e824793ff48b56b735efa16875cf33e4ba67523d91"
+    },
+    {
+      "path": "hardware-v1-01/kernel-taint-before.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "hardware-v1-01/kernel.log",
+      "bytes": 47563,
+      "sha256": "987aa02df5949fc8c391ea0b4491a6cecb06bace395b0aa1cc8e306aa58311eb"
+    },
+    {
+      "path": "hardware-v1-01/loaded-manifest.json",
+      "bytes": 1157,
+      "sha256": "d84f142184639499572d41236eb3bfcb4dcce1c4555fe3016bddba7c89025603"
+    },
+    {
+      "path": "hardware-v1-01/native-association/associated-link.txt",
+      "bytes": 284,
+      "sha256": "d5ec3af323150187add8c786c9c0d9754b5f307aeaec63b32441f410c678af4e"
+    },
+    {
+      "path": "hardware-v1-01/native-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v1-01/native-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-v1-01/native-association/dhcp.log",
+      "bytes": 451,
+      "sha256": "71513051095cc17544bb2ff0116b07c326824db9c9eddcdf2abad8a771624be4"
+    },
+    {
+      "path": "hardware-v1-01/native-association/disconnected-link.txt",
+      "bytes": 15,
+      "sha256": "8355bd37192ada177b8da220dd619d77cc71759e0d525ea687b1d22a4ea769f4"
+    },
+    {
+      "path": "hardware-v1-01/native-association/final-status.txt",
+      "bytes": 333,
+      "sha256": "4eb0d1f5e6a160c0d025fcb5610b505400c8bb6ddadbbaca6a11572de8851585"
+    },
+    {
+      "path": "hardware-v1-01/native-association/ping.txt",
+      "bytes": 6133,
+      "sha256": "ec852dbca82fcbf624817b347434927ac17fdf3f68e76c56dc06447ee8d377f5"
+    },
+    {
+      "path": "hardware-v1-01/native-association/programs.jsonl",
+      "bytes": 18606,
+      "sha256": "fe4795dab09d7624030e3e435d519c3bff5098422623fc56ae048967ae5bc00a"
+    },
+    {
+      "path": "hardware-v1-01/native-association/protocol/events.jsonl",
+      "bytes": 10457,
+      "sha256": "3e61e42ff2022b8776feff35bc66240803637c24bbcd1ca9f3ed3622dd9d7430"
+    },
+    {
+      "path": "hardware-v1-01/native-association/protocol/transactions.jsonl",
+      "bytes": 8395,
+      "sha256": "6cb96115eddf430f96f920548afead19f646237c5edf6528f9945492922d6ecc"
+    },
+    {
+      "path": "hardware-v1-01/native-association/result.json",
+      "bytes": 1020,
+      "sha256": "ac33735a7c050c738cea7b19d8cb9728be133160d823dd5b97bf761247c4d309"
+    },
+    {
+      "path": "hardware-v1-01/native-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v1-01/native-association/supplicant.log",
+      "bytes": 912,
+      "sha256": "ea40ff662bafd8726c67ac0e06dd20b47422eb44193f98bfefe5d32c7164577f"
+    },
+    {
+      "path": "hardware-v1-01/production-module-before.sha256",
+      "bytes": 180,
+      "sha256": "220097be0980a536becf66ac203664f9448f6dea3c603bcac5dcb6ddd3c1de45"
+    },
+    {
+      "path": "hardware-v1-01/regulatory.txt",
+      "bytes": 651,
+      "sha256": "7a6897c880a8c0f0464e2efb69a66ff16e5c43e22a5c08fdd75d6bda93c2d1c8"
+    },
+    {
+      "path": "hardware-v1-01/restored-status.jsonl",
+      "bytes": 13787,
+      "sha256": "f6ba3fff5e121009c9488e70d036f6b5c27778b3c1c81a503e6e85dff5ec3a16"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/associated-link.txt",
+      "bytes": 284,
+      "sha256": "d5ec3af323150187add8c786c9c0d9754b5f307aeaec63b32441f410c678af4e"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/dhcp.log",
+      "bytes": 451,
+      "sha256": "71513051095cc17544bb2ff0116b07c326824db9c9eddcdf2abad8a771624be4"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/disconnected-link.txt",
+      "bytes": 15,
+      "sha256": "8355bd37192ada177b8da220dd619d77cc71759e0d525ea687b1d22a4ea769f4"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/final-status.txt",
+      "bytes": 333,
+      "sha256": "4eb0d1f5e6a160c0d025fcb5610b505400c8bb6ddadbbaca6a11572de8851585"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/ping.txt",
+      "bytes": 6067,
+      "sha256": "178a4459f5cba6ef2445ddc98afcaaf08d15d9b8f468641c2212749d9b489f9e"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/programs.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/protocol/events.jsonl",
+      "bytes": 533,
+      "sha256": "c1e53487dc4d948e3c29f402f7cf7a298a0210788eae0f2ad44ed09c22218987"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/protocol/transactions.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/result.json",
+      "bytes": 930,
+      "sha256": "19180c7c2bbfa594f860a625598d0ae8ab646ac77c373a8737c9f53bcff997d7"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v1-01/stock-association/supplicant.log",
+      "bytes": 912,
+      "sha256": "ea40ff662bafd8726c67ac0e06dd20b47422eb44193f98bfefe5d32c7164577f"
+    },
+    {
+      "path": "hardware-v1-01/stock-status.jsonl",
+      "bytes": 13803,
+      "sha256": "0aed42d59a88fbb1f825092b6b5403137c77668dc3aad61bd2775eb4d5d8c4a0"
+    },
+    {
+      "path": "hardware-v1-01/usbmon-statistics-after.txt",
+      "bytes": 36,
+      "sha256": "3b1fc3172f9720da31900ff1aa2e57e980b8719dc208148004ae84b83be215aa"
+    },
+    {
+      "path": "hardware-v1-01/usbmon-statistics-before.txt",
+      "bytes": 32,
+      "sha256": "50b570202d9d3d8d50d37c652fed33c46e56079d61166606aa8486f29c61d75a"
+    },
+    {
+      "path": "hardware-v1-01/usbmon.txt",
+      "bytes": 4633265,
+      "sha256": "ab67664983226fb65caba15f1581921d07316e6ccb9b22c0a610621a6f888d0b"
+    },
+    {
+      "path": "hardware-v2-01/experiment-exit-code.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "hardware-v2-01/firmware-path-before.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "hardware-v2-01/kernel-taint-after.txt",
+      "bytes": 5,
+      "sha256": "25ac87b7309b7946b51c32e824793ff48b56b735efa16875cf33e4ba67523d91"
+    },
+    {
+      "path": "hardware-v2-01/kernel-taint-before.txt",
+      "bytes": 5,
+      "sha256": "25ac87b7309b7946b51c32e824793ff48b56b735efa16875cf33e4ba67523d91"
+    },
+    {
+      "path": "hardware-v2-01/kernel.log",
+      "bytes": 51495,
+      "sha256": "253198a5608e949b89a1f1fbdacadcc765f4853bce9d9809fcf26c37ee8aa3d9"
+    },
+    {
+      "path": "hardware-v2-01/loaded-manifest.json",
+      "bytes": 1157,
+      "sha256": "18ecad3006a8ebe267737ddab8ca320d598de2838eb30cc75c5c38b0df99b55a"
+    },
+    {
+      "path": "hardware-v2-01/production-module-before.sha256",
+      "bytes": 180,
+      "sha256": "220097be0980a536becf66ac203664f9448f6dea3c603bcac5dcb6ddd3c1de45"
+    },
+    {
+      "path": "hardware-v2-01/regulatory.txt",
+      "bytes": 651,
+      "sha256": "f53b433521fda8a29814f4407cb82aa693eaba3d59f507a12732b126edb16f1b"
+    },
+    {
+      "path": "hardware-v2-01/restored-status.jsonl",
+      "bytes": 13819,
+      "sha256": "b8bf0cc1a3c62425723dd6dc2ff939a9c992edf36526e03503c1b23c77cbb309"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/associated-link.txt",
+      "bytes": 284,
+      "sha256": "92f350ccccb1ad60fbfc5da3ed88c8b1c63459381662d923e82807fee9bbd904"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/dhcp.log",
+      "bytes": 654,
+      "sha256": "ac3baae67822548c9869ca99f63a0f869780aa84cb151c69c73b6cc052c4cf14"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/ping.txt",
+      "bytes": 36126,
+      "sha256": "6f8ab0742b4f801d02634ee461264731f8f6d8d68d659b9b8948618240b6ceaa"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/programs.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/protocol/events.jsonl",
+      "bytes": 712,
+      "sha256": "20f0ed5e558514932e1a9b8134d8d0a054e8f4a163d2022f57bfe0ec8b3b97e1"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/protocol/transactions.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/reconnected-ping.txt",
+      "bytes": 258,
+      "sha256": "7b5b055962a71953b2470aa880a85d922be2c36d485bb7d35970d6d02f2a8783"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/reconnected-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-01/stock-association/supplicant.log",
+      "bytes": 1418,
+      "sha256": "73c62a67ab6df406353fdd1c69631f01933fbcf33458bb607605e31ada49a0eb"
+    },
+    {
+      "path": "hardware-v2-01/stock-status.jsonl",
+      "bytes": 13795,
+      "sha256": "8cb8ef1b8881730b862ba95bb7881f1c12a6f48a53a696260010896130a96731"
+    },
+    {
+      "path": "hardware-v2-01/usbmon-statistics-after.txt",
+      "bytes": 37,
+      "sha256": "e0a08a8a79673814492646134da1a80afe5773df26a065ff91f5ad2f632ddb57"
+    },
+    {
+      "path": "hardware-v2-01/usbmon-statistics-before.txt",
+      "bytes": 36,
+      "sha256": "8b1ecec159f5a42feaf0c7c2b0086adf1d1ed464b83d752a78a61d1d79a09cd6"
+    },
+    {
+      "path": "hardware-v2-01/usbmon.txt",
+      "bytes": 9339796,
+      "sha256": "41526336849de2e544433b22cdf6a159f126bff10a4a7f3071d86d43eafddae2"
+    },
+    {
+      "path": "hardware-v2-02/experiment-exit-code.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "hardware-v2-02/experimental-status.jsonl",
+      "bytes": 13828,
+      "sha256": "c913a8c2b626d0c304ba710c2d053fe1966fe2fb2686d144d3b5a119c52b220f"
+    },
+    {
+      "path": "hardware-v2-02/firmware-path-before.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "hardware-v2-02/helper-module.txt",
+      "bytes": 679,
+      "sha256": "68948360e91873f1ed47730b6bdf368ef3a5055d39a921bf41e7e080765e05b1"
+    },
+    {
+      "path": "hardware-v2-02/independent-verification.json",
+      "bytes": 1701,
+      "sha256": "58f7567662c09798b9d57c8f967220639f00d2502431bebb59d6e1f9bb11d3b4"
+    },
+    {
+      "path": "hardware-v2-02/kernel-taint-after.txt",
+      "bytes": 5,
+      "sha256": "25ac87b7309b7946b51c32e824793ff48b56b735efa16875cf33e4ba67523d91"
+    },
+    {
+      "path": "hardware-v2-02/kernel-taint-before.txt",
+      "bytes": 5,
+      "sha256": "25ac87b7309b7946b51c32e824793ff48b56b735efa16875cf33e4ba67523d91"
+    },
+    {
+      "path": "hardware-v2-02/kernel.log",
+      "bytes": 64228,
+      "sha256": "778a5e728c1ad469a536ef7a749fa724ac8a2f86f092e81f8d9da226aa597f0f"
+    },
+    {
+      "path": "hardware-v2-02/loaded-manifest.json",
+      "bytes": 1157,
+      "sha256": "18ecad3006a8ebe267737ddab8ca320d598de2838eb30cc75c5c38b0df99b55a"
+    },
+    {
+      "path": "hardware-v2-02/native-association/associated-link.txt",
+      "bytes": 284,
+      "sha256": "9c888e1e9aa4041274502e896c0748db01e76ed556a11ea41be6dab4bf4f00de"
+    },
+    {
+      "path": "hardware-v2-02/native-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-02/native-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-v2-02/native-association/dhcp.log",
+      "bytes": 1211,
+      "sha256": "fd3c74f5c236ba2e13f15c75cd625e2e9e95aaea0ae0e43fb35d3d80056c078a"
+    },
+    {
+      "path": "hardware-v2-02/native-association/ping.txt",
+      "bytes": 30074,
+      "sha256": "79d53a1d50635b190eea7d3a8217bf84c7cccf7ed782f57b296dab5f43fea3cd"
+    },
+    {
+      "path": "hardware-v2-02/native-association/programs-after-reconnect.jsonl",
+      "bytes": 750,
+      "sha256": "2079b057bb84c4054d2c6319499ad01e79536629cd5a17653382ac42a88de48a"
+    },
+    {
+      "path": "hardware-v2-02/native-association/programs-tcp.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-02/native-association/programs.jsonl",
+      "bytes": 208658,
+      "sha256": "b8179e690413ab5b9b962541e1dbc34eb74465559e25205ebede097e29177d30"
+    },
+    {
+      "path": "hardware-v2-02/native-association/protocol/events.jsonl",
+      "bytes": 124598,
+      "sha256": "8694d12ce2801b4b379fd01c8b24ee66d754dd496e0c5aeba4ee9fe37f7f248a"
+    },
+    {
+      "path": "hardware-v2-02/native-association/protocol/transactions.jsonl",
+      "bytes": 104269,
+      "sha256": "278e8e437915ff45780de673a28e2f5dde1771518b8ceb294023088d3b2fe48f"
+    },
+    {
+      "path": "hardware-v2-02/native-association/reconnected-address.json",
+      "bytes": 410,
+      "sha256": "0dbc94e11bc74a5d9933c16f56711583d44db596d66c1dc17a2ae90444138be0"
+    },
+    {
+      "path": "hardware-v2-02/native-association/reconnected-ping.txt",
+      "bytes": 697,
+      "sha256": "f6515c5a8176c38bb3f5d57dd8305e5fa0792a584312dc3ccd0f49d3c8d4ad51"
+    },
+    {
+      "path": "hardware-v2-02/native-association/reconnected-route.json",
+      "bytes": 92,
+      "sha256": "9c6ec4eb1fe6885ae66c517ad90f5498efdf86b90d47ceca0d004431bd256828"
+    },
+    {
+      "path": "hardware-v2-02/native-association/reconnected-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-02/native-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-02/native-association/supplicant.log",
+      "bytes": 2778,
+      "sha256": "a7f5d9cfe6b7c66b4c412ff0fbf7a770b5122681044431b2b7de30f4613b14c4"
+    },
+    {
+      "path": "hardware-v2-02/native-association/tcp/unified/burst/after-link.txt",
+      "bytes": 443,
+      "sha256": "35e954273a3531667242f2752544f3c216f0495c86cf98eb0d8161228b016887"
+    },
+    {
+      "path": "hardware-v2-02/native-association/tcp/unified/burst/after-station.txt",
+      "bytes": 657,
+      "sha256": "7f86ea8d47b6124bef2c6bda7fa90ebb2edb88916565baccf5647f289340aa12"
+    },
+    {
+      "path": "hardware-v2-02/native-association/tcp/unified/burst/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-02/native-association/tcp/unified/burst/before-link.txt",
+      "bytes": 443,
+      "sha256": "7a0976969b642751ef2635924dfa7836fc1bc2f821f21e0931f3b6f6dd05b641"
+    },
+    {
+      "path": "hardware-v2-02/native-association/tcp/unified/burst/before-station.txt",
+      "bytes": 662,
+      "sha256": "23fb55f3a9b08698727853443206e959c5f724a8875281330dc3a254bc7be6a5"
+    },
+    {
+      "path": "hardware-v2-02/native-association/tcp/unified/burst/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-02/native-association/tcp/unified/burst/error.json",
+      "bytes": 75,
+      "sha256": "0f13c2d9eea4d8f11c4f3dbe3a4758790b139d739d3b0f68c9caa6b8fb77990a"
+    },
+    {
+      "path": "hardware-v2-02/native-association/tcp/unified/burst/ping.txt",
+      "bytes": 182,
+      "sha256": "0dd12e4fb1958dd7db5ec8275d3dee0bce17668a9ba72e3a4dda681fa5638225"
+    },
+    {
+      "path": "hardware-v2-02/production-module-before.sha256",
+      "bytes": 180,
+      "sha256": "220097be0980a536becf66ac203664f9448f6dea3c603bcac5dcb6ddd3c1de45"
+    },
+    {
+      "path": "hardware-v2-02/regulatory.txt",
+      "bytes": 651,
+      "sha256": "44f510d53128fc97ec38bc0daba32acac1c6409007d6535536f904c2378fc5b3"
+    },
+    {
+      "path": "hardware-v2-02/restored-status.jsonl",
+      "bytes": 13800,
+      "sha256": "0df9d5cb3d14b290d37d586db085f7e25653daefcf273341276a25879a323d9a"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/associated-link.txt",
+      "bytes": 282,
+      "sha256": "4f1fe6f9c39d9d6e2bcf2d1f86ee9f7c4c2b9d0f5fc963725a2e831790b6a959"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/dhcp.log",
+      "bytes": 747,
+      "sha256": "2eddd7d6fbfabe121fe4c1bee77094dcba5503011392c6b828207911252345de"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/disconnected-link.txt",
+      "bytes": 15,
+      "sha256": "8355bd37192ada177b8da220dd619d77cc71759e0d525ea687b1d22a4ea769f4"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/final-status.txt",
+      "bytes": 333,
+      "sha256": "4eb0d1f5e6a160c0d025fcb5610b505400c8bb6ddadbbaca6a11572de8851585"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/ping.txt",
+      "bytes": 36070,
+      "sha256": "b27277b98ee374079aeb572cdaf4974611a31b1e3409ac4f8737f745308cb328"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/programs.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/protocol/events.jsonl",
+      "bytes": 712,
+      "sha256": "4e658c4b420471fe34d7d53570cc7619dccfa512e0efcf8a0f834b00364ba515"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/protocol/transactions.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/reconnected-address.json",
+      "bytes": 410,
+      "sha256": "f5586bd93d19c9ab5a54aaf4ac46ece5e22d82dc9a33bfb2cc9d0ee631e7b572"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/reconnected-ping.txt",
+      "bytes": 1401,
+      "sha256": "e9051e9936957ac1a88a9dfedbba3588b85fec2be9b67dffcc76add060deef78"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/reconnected-route.json",
+      "bytes": 92,
+      "sha256": "9c6ec4eb1fe6885ae66c517ad90f5498efdf86b90d47ceca0d004431bd256828"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/reconnected-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/result.json",
+      "bytes": 2341,
+      "sha256": "090feb0b1dde5a027c0026a7df53725d9905e94a6d2a5afd07847af255039cd8"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/supplicant.log",
+      "bytes": 1509,
+      "sha256": "841595b37f38cc6f9fe83b08e7fb20da962b75a9829e0df627b3da93376fa023"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/burst/after-link.txt",
+      "bytes": 443,
+      "sha256": "9ac879de85583925709d0acb423bb04a40b584e40b2f94839a211014fe26aeda"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/burst/after-station.txt",
+      "bytes": 668,
+      "sha256": "c4af35693747543791edc0263612f457863852efa6f2dd6351e2dd3a22788e88"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/burst/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/burst/before-link.txt",
+      "bytes": 443,
+      "sha256": "73715c5a22e04c699af3863e9e2cc46970650e90632396f5271919a90671b3a8"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/burst/before-station.txt",
+      "bytes": 661,
+      "sha256": "0bca056a3289b4a4745d815ce3d9933a07348d5c5b1e0aca9997de5bb42eecab"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/burst/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/burst/ping.txt",
+      "bytes": 1578,
+      "sha256": "94fd92e1cc5f247afb0f11c337c9862290ee792f52e3ec11b70630c972d58f81"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/burst/result.json",
+      "bytes": 408,
+      "sha256": "722307bcbf84bb72213880e9fc8481ff67b964223269c8bb88915f9369f9ff47"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/paced/after-link.txt",
+      "bytes": 443,
+      "sha256": "1116ac90e2f1c8bd9b596cc2ecc0cb4c1b950d5d17fa7f987dd710dcd4c0683c"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/paced/after-station.txt",
+      "bytes": 669,
+      "sha256": "abf09954ffced449ecb372b7859e08bdebde5a7d618eff53d62d2420d2a0f862"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/paced/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/paced/before-link.txt",
+      "bytes": 443,
+      "sha256": "9ac879de85583925709d0acb423bb04a40b584e40b2f94839a211014fe26aeda"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/paced/before-station.txt",
+      "bytes": 668,
+      "sha256": "2045624ab0110eef54061e62ae02b10af6cc38552b1f9c8b242d8e47ea1c1878"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/paced/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/paced/ping.txt",
+      "bytes": 2638,
+      "sha256": "f1ac7e996f77824ac3abef6abb57fa9a77cfdbb0a1719c97912cb6d9caa7ba77"
+    },
+    {
+      "path": "hardware-v2-02/stock-association/tcp/stock/paced/result.json",
+      "bytes": 406,
+      "sha256": "96a2939a45acab447e8fa387f7595febf28ba3779ef289968c27add301763636"
+    },
+    {
+      "path": "hardware-v2-02/stock-status.jsonl",
+      "bytes": 13793,
+      "sha256": "0d8828ed6e4d92b82187663cba657998b3d1d6da1562d0ef81e5d3d93fb23ccd"
+    },
+    {
+      "path": "hardware-v2-02/usbmon-statistics-after.txt",
+      "bytes": 37,
+      "sha256": "f995a4669b9be55419d37fe414070bb58a412fc07c4de83cb9022c088cda4ca8"
+    },
+    {
+      "path": "hardware-v2-02/usbmon-statistics-before.txt",
+      "bytes": 37,
+      "sha256": "c176a615fe1c038c43e804b7ab2fb2064e807ff3574d21ce03d6623f238e1cdb"
+    },
+    {
+      "path": "hardware-v2-02/usbmon.txt",
+      "bytes": 23263250,
+      "sha256": "bd5ea6326ca08961bd62de1aed0224844bcd3665f1b6fa926217aa94d68f4bb1"
+    },
+    {
+      "path": "hardware-v2-03/experiment-exit-code.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "hardware-v2-03/firmware-path-before.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "hardware-v2-03/kernel-taint-after.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "hardware-v2-03/kernel-taint-before.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "hardware-v2-03/kernel.log",
+      "bytes": 39179,
+      "sha256": "27e4cf550df770e190a05a4327476cc3c5e88512e9be6e58a166f05bc0ed0a8f"
+    },
+    {
+      "path": "hardware-v2-03/loaded-manifest.json",
+      "bytes": 1157,
+      "sha256": "18ecad3006a8ebe267737ddab8ca320d598de2838eb30cc75c5c38b0df99b55a"
+    },
+    {
+      "path": "hardware-v2-03/production-module-before.sha256",
+      "bytes": 180,
+      "sha256": "220097be0980a536becf66ac203664f9448f6dea3c603bcac5dcb6ddd3c1de45"
+    },
+    {
+      "path": "hardware-v2-03/regulatory.txt",
+      "bytes": 651,
+      "sha256": "e0d66858cb20143580a383d99ca2af5a0af1ba6e35dd1d753778fe44014f0fb6"
+    },
+    {
+      "path": "hardware-v2-03/restored-status.jsonl",
+      "bytes": 13802,
+      "sha256": "00463dbbaa884556aab1e1de2113d53cfcdd9b9e8be30866020d5308f3dc6c78"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/associated-link.txt",
+      "bytes": 284,
+      "sha256": "d85670eebfa3c01de94a28fe7100adbd4ff3835129e8c75ee04df743b53e9a1d"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/dhcp.log",
+      "bytes": 1211,
+      "sha256": "bf9279aea2c45360e6c1396307fe0ac678a089508f42f01318d0a67205964337"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/mixed-result.json",
+      "bytes": 544,
+      "sha256": "d8076eeab0cc60f5f03f9974629f412857234f3f595a5add31725cc14b778dbf"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/ping.txt",
+      "bytes": 24017,
+      "sha256": "9ddaab421cbc8b1058fd156b1455e7830808fbb9f63f6744a625366a82f7f583"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/programs.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/protocol/events.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/protocol/transactions.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/reconnected-address.json",
+      "bytes": 409,
+      "sha256": "b13b7aa1d8a37d2ad80021597f0c9a70c40c4432b83f338218c068e5d50b21df"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/reconnected-ping.txt",
+      "bytes": 348,
+      "sha256": "ed69faee58b32b2b37b0d2923731d872331c7ccbc264afbfe37339183bdff9b8"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/reconnected-route.json",
+      "bytes": 92,
+      "sha256": "9c6ec4eb1fe6885ae66c517ad90f5498efdf86b90d47ceca0d004431bd256828"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/reconnected-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/supplicant.log",
+      "bytes": 2778,
+      "sha256": "d2745f1654b3fc35fed39105bae31b51c2db12ac797918e7ece3d22bb25da8f4"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/after-link.txt",
+      "bytes": 442,
+      "sha256": "4362cb011e6ba5cd9f58459962c157b171a41c35d93a8a41965024f7ba493113"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/after-neighbors.txt",
+      "bytes": 82,
+      "sha256": "826f890121a2c40050bd33d82406bfe199590a98b1e7dc1029c596f9b25e3414"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/after-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/after-station.txt",
+      "bytes": 660,
+      "sha256": "3c4a4569ae92b3a718b8ee18a618fa758b5ff595bc8642ec12db5b39de26e20a"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/before-link.txt",
+      "bytes": 442,
+      "sha256": "c51fe6132c53fc974faa0eae8230b088fa4b20dfd94915c5ef24e02b4ac654c1"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/before-neighbors.txt",
+      "bytes": 78,
+      "sha256": "bfab695f71e07b2fc1d358345cd52945ba056c71479dec603ad8d876d7f6b43e"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/before-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/before-station.txt",
+      "bytes": 661,
+      "sha256": "cc520307ac3e8d5e184ec3b0206d4572afabfda493dc8ebf3da575d4b58c3a05"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/error.json",
+      "bytes": 75,
+      "sha256": "0f13c2d9eea4d8f11c4f3dbe3a4758790b139d739d3b0f68c9caa6b8fb77990a"
+    },
+    {
+      "path": "hardware-v2-03/stock-association/tcp/stock/burst/ping.txt",
+      "bytes": 1123,
+      "sha256": "ba6b1f5654f0f5e32310f5bd1cd600f5c95d5cee423dc4ffa60589172296eb0e"
+    },
+    {
+      "path": "hardware-v2-03/stock-status.jsonl",
+      "bytes": 13804,
+      "sha256": "060832942a45c9e10cc0937dd8579af677737441ccbe38712b8434355ee3db81"
+    },
+    {
+      "path": "hardware-v2-03/usbmon-statistics-after.txt",
+      "bytes": 37,
+      "sha256": "2fc4b6f09f8638efbed2c089eaaf443e80d1888947c9c53454d77f2e3c98baa0"
+    },
+    {
+      "path": "hardware-v2-03/usbmon-statistics-before.txt",
+      "bytes": 32,
+      "sha256": "50b570202d9d3d8d50d37c652fed33c46e56079d61166606aa8486f29c61d75a"
+    },
+    {
+      "path": "hardware-v2-03/usbmon.txt",
+      "bytes": 11088774,
+      "sha256": "fa58c73bc2fe2d7ab2484d3f231f5b7f748fea68e9c0a2eea37344a40be90f22"
+    },
+    {
+      "path": "hardware-v2-04/experiment-exit-code.txt",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "hardware-v2-04/experimental-status.jsonl",
+      "bytes": 13847,
+      "sha256": "5a8dee28888949718b3a5edf3920c102ef880432aa118b1bc1005d6be8e599bd"
+    },
+    {
+      "path": "hardware-v2-04/firmware-path-before.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "hardware-v2-04/helper-module.txt",
+      "bytes": 679,
+      "sha256": "68948360e91873f1ed47730b6bdf368ef3a5055d39a921bf41e7e080765e05b1"
+    },
+    {
+      "path": "hardware-v2-04/independent-verification.json",
+      "bytes": 1020,
+      "sha256": "a24ee694bd59b38e79bb4739b40cd04c509234d402d6bfd92a503506d9dbe56f"
+    },
+    {
+      "path": "hardware-v2-04/kernel-taint-after.txt",
+      "bytes": 5,
+      "sha256": "25ac87b7309b7946b51c32e824793ff48b56b735efa16875cf33e4ba67523d91"
+    },
+    {
+      "path": "hardware-v2-04/kernel-taint-before.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "hardware-v2-04/kernel.log",
+      "bytes": 52707,
+      "sha256": "d81557c5f6f568c7fbcac216adc40cd5978fbdec99de045261a099d6f41f06a8"
+    },
+    {
+      "path": "hardware-v2-04/loaded-manifest.json",
+      "bytes": 1157,
+      "sha256": "18ecad3006a8ebe267737ddab8ca320d598de2838eb30cc75c5c38b0df99b55a"
+    },
+    {
+      "path": "hardware-v2-04/native-association/associated-link.txt",
+      "bytes": 284,
+      "sha256": "809bf6bee5080346716f80c5d8775059cebcf823d2f79bb8e61c263f9aac6f61"
+    },
+    {
+      "path": "hardware-v2-04/native-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-04/native-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-v2-04/native-association/dhcp.log",
+      "bytes": 915,
+      "sha256": "2ae2868e5f1596331d9d6c4976029974a4953777f9456b320eeb28c1458816dd"
+    },
+    {
+      "path": "hardware-v2-04/native-association/programs.jsonl",
+      "bytes": 167646,
+      "sha256": "6f0ff9989e560265fed883df062bf57def6e664b37bd0ee7e63f9b4773ad974d"
+    },
+    {
+      "path": "hardware-v2-04/native-association/protocol/events.jsonl",
+      "bytes": 98584,
+      "sha256": "feec14097e9294abf467af352276147085c4ef6bce3b286822d928b0e952f8ba"
+    },
+    {
+      "path": "hardware-v2-04/native-association/protocol/transactions.jsonl",
+      "bytes": 83450,
+      "sha256": "e1855161ed906943d39330bec12525b465ffb3434e23fbc3418adcee62d672c3"
+    },
+    {
+      "path": "hardware-v2-04/native-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-04/native-association/supplicant.log",
+      "bytes": 2181,
+      "sha256": "823a1ed3ba7900eaae6fdf185b2a2a08c885b284272e0775ab93a43b167777e9"
+    },
+    {
+      "path": "hardware-v2-04/production-module-before.sha256",
+      "bytes": 180,
+      "sha256": "220097be0980a536becf66ac203664f9448f6dea3c603bcac5dcb6ddd3c1de45"
+    },
+    {
+      "path": "hardware-v2-04/regulatory.txt",
+      "bytes": 651,
+      "sha256": "f53b433521fda8a29814f4407cb82aa693eaba3d59f507a12732b126edb16f1b"
+    },
+    {
+      "path": "hardware-v2-04/restored-status.jsonl",
+      "bytes": 13821,
+      "sha256": "556d986c21c71a9944446e28f02c83be7d3804061ffaa2c1407425548359c5c5"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/associated-link.txt",
+      "bytes": 284,
+      "sha256": "6fef019d2b9ccf7b0f411ad85a86a7fd45cfef44931cb1371a1d2acbc865f462"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/dhcp.log",
+      "bytes": 747,
+      "sha256": "2eddd7d6fbfabe121fe4c1bee77094dcba5503011392c6b828207911252345de"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/disconnected-link.txt",
+      "bytes": 15,
+      "sha256": "8355bd37192ada177b8da220dd619d77cc71759e0d525ea687b1d22a4ea769f4"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/final-status.txt",
+      "bytes": 333,
+      "sha256": "4eb0d1f5e6a160c0d025fcb5610b505400c8bb6ddadbbaca6a11572de8851585"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/mixed-ping-summary.json",
+      "bytes": 59,
+      "sha256": "ef933b790da9ec8598940c7f87f13e40c4dfaf7fb95eb2403cc7260fba58aef7"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/mixed-result.json",
+      "bytes": 556,
+      "sha256": "a48709084a807eb6176350f59041d7abd9c0b37317d34af857671f8341ebef4d"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/ping.txt",
+      "bytes": 36071,
+      "sha256": "3a5277ffa66c45de5c9561a2466d9581658025995ba89a167f1b27a143e745e6"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/programs.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/protocol/events.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/protocol/transactions.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/reconnected-address.json",
+      "bytes": 409,
+      "sha256": "fd548b801d717dda33f9977efb1bd5e9b8a82d951b3ba2dbafeaaabed9a71acc"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/reconnected-ping.txt",
+      "bytes": 1403,
+      "sha256": "6d4a5eb8634eeb38617abb8d02fefdb51fd929e3d047ff376aa32dd39d82ffb2"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/reconnected-route.json",
+      "bytes": 92,
+      "sha256": "9c6ec4eb1fe6885ae66c517ad90f5498efdf86b90d47ceca0d004431bd256828"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/reconnected-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/result.json",
+      "bytes": 1900,
+      "sha256": "179a44ed1f58ced137f055bab4723e9b536a0c667b9213b50bcc22a3bae2e5b8"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/supplicant.log",
+      "bytes": 1509,
+      "sha256": "841595b37f38cc6f9fe83b08e7fb20da962b75a9829e0df627b3da93376fa023"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/after-link.txt",
+      "bytes": 442,
+      "sha256": "d7eb6eaa2059187e241d7d6645d7fc6139ce4b26f70cf8a733698d152744f4b2"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/after-neighbors.txt",
+      "bytes": 157,
+      "sha256": "2d11888b08ed63dc493c0124db7845b945cd9bf68a1166dca24e93965735aec6"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/after-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/after-station.txt",
+      "bytes": 668,
+      "sha256": "e812da78584320caef1dc0781d53aeaf5e5cbab241bd595f0659df88682b61de"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/before-link.txt",
+      "bytes": 442,
+      "sha256": "ba6413ba8177d4b56308bd7361e3f48baa7685c1160b77f4f094789f2f796d1f"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/before-neighbors.txt",
+      "bytes": 82,
+      "sha256": "826f890121a2c40050bd33d82406bfe199590a98b1e7dc1029c596f9b25e3414"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/before-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/before-station.txt",
+      "bytes": 661,
+      "sha256": "5f856958754a578c8064e06e70a2309414a3dcc288f9fbb9259f9c33358f4083"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/ping.txt",
+      "bytes": 2110,
+      "sha256": "68682cd02bb8d33a197a8ea697e3f7920a33718d0329be56e1a9f0c8f5ef39a0"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/burst/result.json",
+      "bytes": 407,
+      "sha256": "12ee4a800fc8b52c6b80055d55562a10359a4864fcb75a26d858e2c4723fe82f"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/after-link.txt",
+      "bytes": 442,
+      "sha256": "0ccccac28b839d12ce9248cb5e09e6448128e8cb9caab361647f6c544f3cc645"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/after-neighbors.txt",
+      "bytes": 157,
+      "sha256": "2d11888b08ed63dc493c0124db7845b945cd9bf68a1166dca24e93965735aec6"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/after-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/after-station.txt",
+      "bytes": 669,
+      "sha256": "613004858bb018db1a3a3698daf958300def69124016976732884ec7c1b887c9"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/before-link.txt",
+      "bytes": 442,
+      "sha256": "d7eb6eaa2059187e241d7d6645d7fc6139ce4b26f70cf8a733698d152744f4b2"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/before-neighbors.txt",
+      "bytes": 157,
+      "sha256": "2d11888b08ed63dc493c0124db7845b945cd9bf68a1166dca24e93965735aec6"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/before-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/before-station.txt",
+      "bytes": 668,
+      "sha256": "f2c191055687b737ab347cc20c394d1580d3a22bb3fbcf20acf1ea2a0c60b16d"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/ping.txt",
+      "bytes": 2520,
+      "sha256": "c4cc9caebd10903025cada4031115d3daaa7805834b1fcdb5a622d58a783f41d"
+    },
+    {
+      "path": "hardware-v2-04/stock-association/tcp/stock/paced/result.json",
+      "bytes": 406,
+      "sha256": "6eb2d18a8a5bfd648cf1342a94e4af36079797a3b5c882d15189bc86883a93aa"
+    },
+    {
+      "path": "hardware-v2-04/stock-status.jsonl",
+      "bytes": 13805,
+      "sha256": "1f0198824f25085b2fb1916f93317698fd6c9e552d87e1516a5855bf4dac0fdd"
+    },
+    {
+      "path": "hardware-v2-04/timeout-usb-analysis.json",
+      "bytes": 92021,
+      "sha256": "f63a1ec6a631a81489c95d378252a005fe2e11a39ec995749d4ec0d1528546b3"
+    },
+    {
+      "path": "hardware-v2-04/usbmon-statistics-after.txt",
+      "bytes": 37,
+      "sha256": "06bc89c22112c8e9d1c3e9b33c91d70c9668d18b9d5d8f5302138787f4ecedf6"
+    },
+    {
+      "path": "hardware-v2-04/usbmon-statistics-before.txt",
+      "bytes": 37,
+      "sha256": "93de19b2167714680bd6ddd3eeb55a9b9387ec2a0e3bc3a471e3f2dc968c3e75"
+    },
+    {
+      "path": "hardware-v2-04/usbmon.txt",
+      "bytes": 20916326,
+      "sha256": "e6763341a4ae2408a27d9ffb5e726a2d1ef86e17bf8191b07ab9aabadb681dbc"
+    },
+    {
+      "path": "hardware-v2-05/experiment-exit-code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "hardware-v2-05/experimental-status.jsonl",
+      "bytes": 13789,
+      "sha256": "dc6595bbf0cc4d3d6b651ce3594f7015cb79bbea474ba4fb7b6641954aabe1fe"
+    },
+    {
+      "path": "hardware-v2-05/firmware-path-before.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "hardware-v2-05/helper-module.txt",
+      "bytes": 679,
+      "sha256": "68948360e91873f1ed47730b6bdf368ef3a5055d39a921bf41e7e080765e05b1"
+    },
+    {
+      "path": "hardware-v2-05/independent-verification.json",
+      "bytes": 1295,
+      "sha256": "5abf8984909f64451a17153b1e9d6bcf606ff9624cca242252a681171ab9593a"
+    },
+    {
+      "path": "hardware-v2-05/kernel-taint-after.txt",
+      "bytes": 5,
+      "sha256": "25ac87b7309b7946b51c32e824793ff48b56b735efa16875cf33e4ba67523d91"
+    },
+    {
+      "path": "hardware-v2-05/kernel-taint-before.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "hardware-v2-05/kernel.log",
+      "bytes": 42994,
+      "sha256": "e470cdf0491d36876d84015e74c2fa78611da321482148c2eded7bc9bf396b0e"
+    },
+    {
+      "path": "hardware-v2-05/loaded-manifest.json",
+      "bytes": 1157,
+      "sha256": "18ecad3006a8ebe267737ddab8ca320d598de2838eb30cc75c5c38b0df99b55a"
+    },
+    {
+      "path": "hardware-v2-05/native-association/associated-link.txt",
+      "bytes": 268,
+      "sha256": "d984be9e5e0e6454f33ec0e2547dd80bffdba6b7b86d12192ecf63089226f29f"
+    },
+    {
+      "path": "hardware-v2-05/native-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-05/native-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-v2-05/native-association/dhcp.log",
+      "bytes": 1008,
+      "sha256": "6da5b91a7ed00163f0237bd7163bb7c8e87a0cc39f3040b22f74c6fe0fa3e2c8"
+    },
+    {
+      "path": "hardware-v2-05/native-association/disconnected-link.txt",
+      "bytes": 15,
+      "sha256": "8355bd37192ada177b8da220dd619d77cc71759e0d525ea687b1d22a4ea769f4"
+    },
+    {
+      "path": "hardware-v2-05/native-association/final-status.txt",
+      "bytes": 333,
+      "sha256": "4eb0d1f5e6a160c0d025fcb5610b505400c8bb6ddadbbaca6a11572de8851585"
+    },
+    {
+      "path": "hardware-v2-05/native-association/mixed-ping-summary.json",
+      "bytes": 60,
+      "sha256": "4e166de53ff5b032625d243cf542f4f8aeb6781570584f2e5201f92724b90678"
+    },
+    {
+      "path": "hardware-v2-05/native-association/mixed-result.json",
+      "bytes": 797,
+      "sha256": "691ef007f47ecac404f7cb8414a9e2efbfeef9b2688bc0ec4af2576519f47de6"
+    },
+    {
+      "path": "hardware-v2-05/native-association/ping.txt",
+      "bytes": 33190,
+      "sha256": "a85a01069c2705673ad38131e92db49133fb033f7f7770fab75f9a7cca951069"
+    },
+    {
+      "path": "hardware-v2-05/native-association/programs-after-reconnect.jsonl",
+      "bytes": 747,
+      "sha256": "c4bb6450feafc8c4b5921163cee205536ef59322cc6d07bde910ddaee3619c5e"
+    },
+    {
+      "path": "hardware-v2-05/native-association/programs-tcp.jsonl",
+      "bytes": 76157,
+      "sha256": "819465b30921107c2b607fa65c1cdf54ca842da8278f03bd4f04183dc3f2d670"
+    },
+    {
+      "path": "hardware-v2-05/native-association/programs.jsonl",
+      "bytes": 208614,
+      "sha256": "0df80813ee50fda8088f51723ee9b9eef02736313b0783d42a605f01d1ff92bf"
+    },
+    {
+      "path": "hardware-v2-05/native-association/protocol/attempts.jsonl",
+      "bytes": 191283,
+      "sha256": "bf900ff38301f3bc12367af62350655141fb5b2efa19a1aa1104b2b7ad646491"
+    },
+    {
+      "path": "hardware-v2-05/native-association/protocol/events.jsonl",
+      "bytes": 144008,
+      "sha256": "7d38c11ff6088caf84ca1e7c5cb40366b592e2190b567714a4c7e453d09e11bd"
+    },
+    {
+      "path": "hardware-v2-05/native-association/protocol/transactions.jsonl",
+      "bytes": 121940,
+      "sha256": "de46094c6dcc6037ca643bffbc14bdfbfff30a1ca35cb4754e24b9b1b6f4c8d3"
+    },
+    {
+      "path": "hardware-v2-05/native-association/reconnected-address.json",
+      "bytes": 409,
+      "sha256": "4d1faa52bf122fcb9950b4669a3fcfc391097947865d7e63f2d9095cf627a9cb"
+    },
+    {
+      "path": "hardware-v2-05/native-association/reconnected-ping.txt",
+      "bytes": 1403,
+      "sha256": "85fee2298aeae612ef106b1773aacd68f6f92b1fa6237c68132a89152973a72f"
+    },
+    {
+      "path": "hardware-v2-05/native-association/reconnected-route.json",
+      "bytes": 92,
+      "sha256": "9c6ec4eb1fe6885ae66c517ad90f5498efdf86b90d47ceca0d004431bd256828"
+    },
+    {
+      "path": "hardware-v2-05/native-association/reconnected-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-05/native-association/result.json",
+      "bytes": 2408,
+      "sha256": "6ca25670b8ae4d70b4be47045868200aca67104c0392299565d60606b29c59ac"
+    },
+    {
+      "path": "hardware-v2-05/native-association/submission-drop-probe.json",
+      "bytes": 228,
+      "sha256": "11ef5cee6ba2f0b5dbaf1470b232e84fb0f3d5a55edb284915533f98bc93d409"
+    },
+    {
+      "path": "hardware-v2-05/native-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-05/native-association/supplicant.log",
+      "bytes": 2189,
+      "sha256": "88bcb49850755f99c81e19c0802a962a9a87485c4eae64a3f16085dff909df33"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/after-link.txt",
+      "bytes": 442,
+      "sha256": "f6c7ddd31a0257d458fb3a4fae95ba29067c3bd617cdf54eb44297bb1de740ff"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/after-neighbors.txt",
+      "bytes": 157,
+      "sha256": "2d11888b08ed63dc493c0124db7845b945cd9bf68a1166dca24e93965735aec6"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/after-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/after-station.txt",
+      "bytes": 667,
+      "sha256": "f20c6e77f6ff833d5e9f1eaa6edf76de96d3c14d54158530590170160282f35e"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/before-link.txt",
+      "bytes": 442,
+      "sha256": "cefcea36dcb66aa8bbb057b838c55cfd5e84fa6d454eabf81b7a16fe8aae0297"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/before-neighbors.txt",
+      "bytes": 82,
+      "sha256": "826f890121a2c40050bd33d82406bfe199590a98b1e7dc1029c596f9b25e3414"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/before-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/before-station.txt",
+      "bytes": 660,
+      "sha256": "2951c4a1d28e4b558971c44464f2c66d280b6e13d7bc060a55c17c3e7c036a68"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/ping.txt",
+      "bytes": 1346,
+      "sha256": "6b35110faf75eda0e361449840d3175e8b725a3ea68ce39e714e875dfdb2ff5d"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/burst/result.json",
+      "bytes": 408,
+      "sha256": "bdcefaacdf5a55b1516a11d21fc23bd3b2230dd57c99d1f54577beaea60601ed"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/after-link.txt",
+      "bytes": 442,
+      "sha256": "e49b02a4a5a07d54292f23cd19dee22ad131421fe480965852640509707be9f8"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/after-neighbors.txt",
+      "bytes": 157,
+      "sha256": "2d11888b08ed63dc493c0124db7845b945cd9bf68a1166dca24e93965735aec6"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/after-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/after-station.txt",
+      "bytes": 669,
+      "sha256": "33e7a347ef0bace384b5926679afa5af658ef9fdb3ffef5ef8e05686cb87018b"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/before-link.txt",
+      "bytes": 442,
+      "sha256": "f6c7ddd31a0257d458fb3a4fae95ba29067c3bd617cdf54eb44297bb1de740ff"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/before-neighbors.txt",
+      "bytes": 157,
+      "sha256": "2d11888b08ed63dc493c0124db7845b945cd9bf68a1166dca24e93965735aec6"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/before-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/before-station.txt",
+      "bytes": 668,
+      "sha256": "8f2bf58f007953c2388e8f77593673368e44b819582e72cb5806cabd0074c93e"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/ping.txt",
+      "bytes": 2230,
+      "sha256": "39dec4ed97c715e3c169bb769c89fd903e9d185e31ccfb4978d873686c380966"
+    },
+    {
+      "path": "hardware-v2-05/native-association/tcp/unified/paced/result.json",
+      "bytes": 406,
+      "sha256": "c6fc92377dc6cd1665dc4854cee680afb4b51882ae13fbee3a6ed8db86c54f1b"
+    },
+    {
+      "path": "hardware-v2-05/network-verification.json",
+      "bytes": 6171,
+      "sha256": "9044569b3ae5150b509b8b7504a7cadab23dd2095c312b47d9966f90f0a8edb2"
+    },
+    {
+      "path": "hardware-v2-05/production-module-before.sha256",
+      "bytes": 180,
+      "sha256": "220097be0980a536becf66ac203664f9448f6dea3c603bcac5dcb6ddd3c1de45"
+    },
+    {
+      "path": "hardware-v2-05/regulatory.txt",
+      "bytes": 651,
+      "sha256": "e0d66858cb20143580a383d99ca2af5a0af1ba6e35dd1d753778fe44014f0fb6"
+    },
+    {
+      "path": "hardware-v2-05/restored-status.jsonl",
+      "bytes": 13794,
+      "sha256": "a3f2003fc7406b15681d801cb6d20468ad38e1d103081b430f9195c12b5fb9d7"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/associated-link.txt",
+      "bytes": 268,
+      "sha256": "d8501984b8f1257da0447de25e147f6771bd1a8b6223c7ccae94242237bbbfbf"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/association-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/dhcp-lease.txt",
+      "bytes": 445,
+      "sha256": "b7e21beaf2bfa94328ee40125a25c0059fa15f70ff3ed8f19adbe90c02c24318"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/dhcp.log",
+      "bytes": 747,
+      "sha256": "2eddd7d6fbfabe121fe4c1bee77094dcba5503011392c6b828207911252345de"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/disconnected-link.txt",
+      "bytes": 15,
+      "sha256": "8355bd37192ada177b8da220dd619d77cc71759e0d525ea687b1d22a4ea769f4"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/final-status.txt",
+      "bytes": 333,
+      "sha256": "4eb0d1f5e6a160c0d025fcb5610b505400c8bb6ddadbbaca6a11572de8851585"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/mixed-ping-summary.json",
+      "bytes": 59,
+      "sha256": "90f14184cca7e424c7ab1603cb3629debca89e1b1deccaf071e64bcd9f307c63"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/mixed-result.json",
+      "bytes": 556,
+      "sha256": "7db664be3bd432efbb0b687c225c5c74a6ad39f8c08c5c1213f6920b948aa9a6"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/ping.txt",
+      "bytes": 36124,
+      "sha256": "1ca9531885c761bdd30819e60783aa7930fa43cf626982ba21eeadeee4bdd2c3"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/programs.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/protocol/attempts.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/protocol/events.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/protocol/transactions.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/reconnected-address.json",
+      "bytes": 409,
+      "sha256": "b13b7aa1d8a37d2ad80021597f0c9a70c40c4432b83f338218c068e5d50b21df"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/reconnected-ping.txt",
+      "bytes": 1403,
+      "sha256": "04356a1efc7010fb4d7b47b73438020ee84326c6e31fee98a6bfe83f73e02eb6"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/reconnected-route.json",
+      "bytes": 92,
+      "sha256": "9c6ec4eb1fe6885ae66c517ad90f5498efdf86b90d47ceca0d004431bd256828"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/reconnected-status.txt",
+      "bytes": 309,
+      "sha256": "e33df396be65c17e51c22ae18bd07f5fc0e2665b2228c9bd0137b835544b1a43"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/result.json",
+      "bytes": 1896,
+      "sha256": "50d98288feb69135d3e4a91837ddbe89acec400e901cc6fdb6c23a903d239cf1"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/supplicant-console.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/supplicant.log",
+      "bytes": 1509,
+      "sha256": "841595b37f38cc6f9fe83b08e7fb20da962b75a9829e0df627b3da93376fa023"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/after-link.txt",
+      "bytes": 442,
+      "sha256": "0882244a4137052435178773a9d91ac4a2c37294e2453283d6ee8fe9f376bd27"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/after-neighbors.txt",
+      "bytes": 157,
+      "sha256": "2d11888b08ed63dc493c0124db7845b945cd9bf68a1166dca24e93965735aec6"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/after-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/after-station.txt",
+      "bytes": 667,
+      "sha256": "efc49ceb8c6ed7132da93e67822e3fe644d5f3b8fe1623591b6ed94b1edd1e0a"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/before-link.txt",
+      "bytes": 442,
+      "sha256": "06cdd0692380aab16f7133860c38c7b3c277349a5a73515e07b80379a8adccbb"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/before-neighbors.txt",
+      "bytes": 82,
+      "sha256": "826f890121a2c40050bd33d82406bfe199590a98b1e7dc1029c596f9b25e3414"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/before-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/before-station.txt",
+      "bytes": 660,
+      "sha256": "0d297b05c97ad5f7d4d5a2327ac6096e98b826197ff874ea76cf9b26912d98a1"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/ping.txt",
+      "bytes": 1344,
+      "sha256": "ee451f653bdced4f1ed0bdac84684c097375212b73a25f6e069d1e4aeeafca30"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/burst/result.json",
+      "bytes": 408,
+      "sha256": "6fe09acf54c9142fd8db846020b73aa113cee55739662485d77be256b96fb39f"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/after-link.txt",
+      "bytes": 442,
+      "sha256": "1917fa3de6adc66308f36988d0735b6246519c8047fd1d2e4c9506a855f06422"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/after-neighbors.txt",
+      "bytes": 153,
+      "sha256": "dc0d68a37b8a305ce75bfe9a702906de8dbf6052efc9c709f607b34b78cdeacc"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/after-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/after-station.txt",
+      "bytes": 667,
+      "sha256": "4ca99b582d9829cebaa9de306284225de8dbf80135e1ae17f733d523f1ee3d90"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/after-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/before-link.txt",
+      "bytes": 442,
+      "sha256": "0882244a4137052435178773a9d91ac4a2c37294e2453283d6ee8fe9f376bd27"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/before-neighbors.txt",
+      "bytes": 157,
+      "sha256": "2d11888b08ed63dc493c0124db7845b945cd9bf68a1166dca24e93965735aec6"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/before-route.txt",
+      "bytes": 98,
+      "sha256": "061204c12a5a1cceed01e1c8462143438bd4cfa8b73fbf436aa25de1aa6b891b"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/before-station.txt",
+      "bytes": 667,
+      "sha256": "13a7c84463df5c04afb477608f7f75bd11b69053afa5affaef831eb6b26b87f3"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/before-tcp.txt",
+      "bytes": 64,
+      "sha256": "127f1066eb2b28a69f58e0cc3dd8e00729f5d53315a55b1c0e8832bf15af0f6e"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/ping.txt",
+      "bytes": 2646,
+      "sha256": "f3deafc293d83f2f52a215603152edb9e6f0057c663aeb6f8f53e363c75e9d75"
+    },
+    {
+      "path": "hardware-v2-05/stock-association/tcp/stock/paced/result.json",
+      "bytes": 405,
+      "sha256": "c360035e4bd46de87b11b9fc55098e859c9250bb6fa7007b404a5aaec951da80"
+    },
+    {
+      "path": "hardware-v2-05/stock-status.jsonl",
+      "bytes": 13822,
+      "sha256": "7c46399f9feba7bbb11f2a40825f134d9e95895e2e7139a2f28af8e78cae6c97"
+    },
+    {
+      "path": "hardware-v2-05/usbmon-statistics-after.txt",
+      "bytes": 37,
+      "sha256": "bf382b725346ef03d9845adbd76645520041e652046fb3f5272b87bef4c14720"
+    },
+    {
+      "path": "hardware-v2-05/usbmon-statistics-before.txt",
+      "bytes": 32,
+      "sha256": "50b570202d9d3d8d50d37c652fed33c46e56079d61166606aa8486f29c61d75a"
+    },
+    {
+      "path": "hardware-v2-05/usbmon.txt",
+      "bytes": 23103547,
+      "sha256": "f37b50758d6a5d562e2d932d5302229ab3f18d5a12700d3b54f2339430b6b549"
+    },
+    {
+      "path": "hardware_network_control.sh",
+      "bytes": 5741,
+      "sha256": "f96ec3799f7fd0a5a5791d4eecc15e2edd23f650158e9ac6223bf9163d82b09d"
+    },
+    {
+      "path": "hardware_unified.sh",
+      "bytes": 6768,
+      "sha256": "c817e483e673f65f643188660f8c83251eb214255b315402bb58337112c2b73a"
+    },
+    {
+      "path": "manifests/unified-v1.bin",
+      "bytes": 16278,
+      "sha256": "2ad92e3bf80cf586a63b3017853745254da443f8e56cdd7a29d69df401d452c3"
+    },
+    {
+      "path": "manifests/unified-v1.json",
+      "bytes": 1157,
+      "sha256": "d84f142184639499572d41236eb3bfcb4dcce1c4555fe3016bddba7c89025603"
+    },
+    {
+      "path": "manifests/unified-v2.bin",
+      "bytes": 16344,
+      "sha256": "edf34dfa20107fd48501f2cf7a937d85b7fef4e7ea6b325a5471f74851a75a42"
+    },
+    {
+      "path": "manifests/unified-v2.json",
+      "bytes": 1157,
+      "sha256": "18ecad3006a8ebe267737ddab8ca320d598de2838eb30cc75c5c38b0df99b55a"
+    },
+    {
+      "path": "network_control.py",
+      "bytes": 1889,
+      "sha256": "a44b7ac59cbc1f71e01b07a0f23a58cb0fbab9f52227692d4f17af9d053d12f8"
+    },
+    {
+      "path": "offline-verification.json",
+      "bytes": 22559,
+      "sha256": "53da23756bd81cbc5fa1b3598d9fc2a7c167404c76c3145296b07909087a8872"
+    },
+    {
+      "path": "powercycle-confirmed.json",
+      "bytes": 226,
+      "sha256": "5278cfae8908d91ed3d0d9c8fdbb892746a80a820acc907b414af366e66108ee"
+    },
+    {
+      "path": "preflight.json",
+      "bytes": 98,
+      "sha256": "65fa1510c89a1713a395885aa9b94b0d5c7510e7da9526c6744d18a7808587b3"
+    },
+    {
+      "path": "programs.py",
+      "bytes": 3321,
+      "sha256": "c1d62287e90df6fe4eaee6372111aac9f83ab260b72c12f51222b8318f1c2914"
+    },
+    {
+      "path": "research-memory.md",
+      "bytes": 5043,
+      "sha256": "279e867d8f4bb8eb2b5b3375e08d1010ca28a00a9ea79c2d01669a93f95b9704"
+    },
+    {
+      "path": "research-performance.md",
+      "bytes": 8789,
+      "sha256": "d6e6b72401e4f0e19f3b637b435acb90e04630d98686960bc83acdfac708602f"
+    },
+    {
+      "path": "run-throughput-sink.ps1",
+      "bytes": 2476,
+      "sha256": "b8af7d1ca1ba49a3ef51e80d81dd1ac7e68f87ed5af012f13e803bf7eea04b8c"
+    },
+    {
+      "path": "simulate.py",
+      "bytes": 4209,
+      "sha256": "c8a7dc263b2ede3334dbc9b97191bbe0f1cc604f06b07c2693de5d59931ea2d7"
+    },
+    {
+      "path": "submission_probe.py",
+      "bytes": 1443,
+      "sha256": "4361b8b220740a8b95284f3a4d2dab5fea28d8b9d3ee59b993610b53ac7862e5"
+    },
+    {
+      "path": "test_edimax_program.py",
+      "bytes": 2599,
+      "sha256": "a9d61f27bb1d8e0e691ff507ff815f5574368a561838f0ced455644ceb3ae6eb"
+    },
+    {
+      "path": "test_programs.py",
+      "bytes": 3679,
+      "sha256": "f8a1949e6d4a4ca541d67dc876b40d7311c5c967c381e757d6dfa2227a1534b7"
+    },
+    {
+      "path": "test_throughput_offline.py",
+      "bytes": 2219,
+      "sha256": "f0ce76a8da036beabe324cb6e1055786ad52d0bb0813ebc5522236974a4bdaec"
+    },
+    {
+      "path": "test_unified_client.py",
+      "bytes": 3541,
+      "sha256": "6f96e220c1fc5f9d2dc91c3274d32ac2e8b5088c8db912822b8e0e07601b170c"
+    },
+    {
+      "path": "throughput-host-475ccc0285114b2ea2610cf6a3a36c9c/cleanup.txt",
+      "bytes": 64,
+      "sha256": "86ffb0904008d644d90b2298c5eac59773582e5bcc0dca74b8f0a6075f0df02f"
+    },
+    {
+      "path": "throughput-host-475ccc0285114b2ea2610cf6a3a36c9c/host-error.txt",
+      "bytes": 19,
+      "sha256": "b14e3dd05100730d1a8361f06f713e77ebb0bfaa2acb2ff92411b147900c10fa"
+    },
+    {
+      "path": "throughput-host-475ccc0285114b2ea2610cf6a3a36c9c/server-ready.json",
+      "bytes": 172,
+      "sha256": "38cc361a3f6394cf7d064dc58f18baeb1a5b5e2aed1ea5b03220391096597a02"
+    },
+    {
+      "path": "throughput-host-475ccc0285114b2ea2610cf6a3a36c9c/server-transfers.jsonl",
+      "bytes": 620,
+      "sha256": "384f9b92b14061b2ab339dd902604433ed89ac6cb3b971a2bc17caffa3cb134f"
+    },
+    {
+      "path": "throughput-host-475ccc0285114b2ea2610cf6a3a36c9c/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "throughput-host-475ccc0285114b2ea2610cf6a3a36c9c/stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "throughput-host-51ec7c904d21438fa37bc244eefb1b2e/cleanup.txt",
+      "bytes": 64,
+      "sha256": "86ffb0904008d644d90b2298c5eac59773582e5bcc0dca74b8f0a6075f0df02f"
+    },
+    {
+      "path": "throughput-host-51ec7c904d21438fa37bc244eefb1b2e/host-error.txt",
+      "bytes": 19,
+      "sha256": "b14e3dd05100730d1a8361f06f713e77ebb0bfaa2acb2ff92411b147900c10fa"
+    },
+    {
+      "path": "throughput-host-51ec7c904d21438fa37bc244eefb1b2e/server-ready.json",
+      "bytes": 172,
+      "sha256": "38cc361a3f6394cf7d064dc58f18baeb1a5b5e2aed1ea5b03220391096597a02"
+    },
+    {
+      "path": "throughput-host-51ec7c904d21438fa37bc244eefb1b2e/server-transfers.jsonl",
+      "bytes": 312,
+      "sha256": "9beb5d603af6454962ba30a070fafeaf5ae2ccc4574106c3bf82255c187c2143"
+    },
+    {
+      "path": "throughput-host-51ec7c904d21438fa37bc244eefb1b2e/stderr.txt",
+      "bytes": 465,
+      "sha256": "4fa4e608edea7d01d3d4250e7ea3f32aed98a3062ebe6cad0bb0d318c554f088"
+    },
+    {
+      "path": "throughput-host-51ec7c904d21438fa37bc244eefb1b2e/stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "throughput-host-a1f7a96a783e4cd0b6fd0f5d23f046a1/cleanup.txt",
+      "bytes": 64,
+      "sha256": "86ffb0904008d644d90b2298c5eac59773582e5bcc0dca74b8f0a6075f0df02f"
+    },
+    {
+      "path": "throughput-host-a1f7a96a783e4cd0b6fd0f5d23f046a1/host-error.txt",
+      "bytes": 19,
+      "sha256": "b14e3dd05100730d1a8361f06f713e77ebb0bfaa2acb2ff92411b147900c10fa"
+    },
+    {
+      "path": "throughput-host-a1f7a96a783e4cd0b6fd0f5d23f046a1/server-ready.json",
+      "bytes": 172,
+      "sha256": "38cc361a3f6394cf7d064dc58f18baeb1a5b5e2aed1ea5b03220391096597a02"
+    },
+    {
+      "path": "throughput-host-a1f7a96a783e4cd0b6fd0f5d23f046a1/server-transfers.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "throughput-host-a1f7a96a783e4cd0b6fd0f5d23f046a1/stderr.txt",
+      "bytes": 465,
+      "sha256": "0606d87a8f1cb70c5b5b20cf16498159ee30a623fc9aab31e5966b9f7cf029ac"
+    },
+    {
+      "path": "throughput-host-a1f7a96a783e4cd0b6fd0f5d23f046a1/stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "throughput-host-a9ffaae8fe284e95ba9ab83d6443fcfd/cleanup.txt",
+      "bytes": 64,
+      "sha256": "86ffb0904008d644d90b2298c5eac59773582e5bcc0dca74b8f0a6075f0df02f"
+    },
+    {
+      "path": "throughput-host-a9ffaae8fe284e95ba9ab83d6443fcfd/host-error.txt",
+      "bytes": 19,
+      "sha256": "b14e3dd05100730d1a8361f06f713e77ebb0bfaa2acb2ff92411b147900c10fa"
+    },
+    {
+      "path": "throughput-host-a9ffaae8fe284e95ba9ab83d6443fcfd/server-ready.json",
+      "bytes": 172,
+      "sha256": "38cc361a3f6394cf7d064dc58f18baeb1a5b5e2aed1ea5b03220391096597a02"
+    },
+    {
+      "path": "throughput-host-a9ffaae8fe284e95ba9ab83d6443fcfd/server-transfers.jsonl",
+      "bytes": 310,
+      "sha256": "086d9510470aa5d490d0afeb772ce7ad23899472b2c7328b17bd2f4f046ff5a2"
+    },
+    {
+      "path": "throughput-host-a9ffaae8fe284e95ba9ab83d6443fcfd/stderr.txt",
+      "bytes": 465,
+      "sha256": "4fa4e608edea7d01d3d4250e7ea3f32aed98a3062ebe6cad0bb0d318c554f088"
+    },
+    {
+      "path": "throughput-host-a9ffaae8fe284e95ba9ab83d6443fcfd/stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "throughput_probe.py",
+      "bytes": 5639,
+      "sha256": "c2bc6763cf4442029ad23b7a79f71ef25182be39c7cca851b96a83946506abcf"
+    },
+    {
+      "path": "throughput_sink.py",
+      "bytes": 2729,
+      "sha256": "0e6a4a5ed8d64ef7c00d2d4cf2b3de6bd319dedfd44e0e49069b2c0909f73d05"
+    },
+    {
+      "path": "unified_client.py",
+      "bytes": 4740,
+      "sha256": "6239c704c1dfe9806ed854cb4e761b13ae02e38593f86ac4d7272964dddcafb3"
+    },
+    {
+      "path": "usbipd-final.txt",
+      "bytes": 621,
+      "sha256": "adff024d8b2d1429cc754d5916ad6853115e04a25d96c408ff01f99328166ebc"
+    },
+    {
+      "path": "verify_all.py",
+      "bytes": 3107,
+      "sha256": "be66df5fe609148cd7a9559283e21ed017696a04791ac7e0462177b176e815a5"
+    },
+    {
+      "path": "verify_hardware.py",
+      "bytes": 11515,
+      "sha256": "664edcd86bd28abfec073d8f4d660e17b4be19157597c162c44810bce606a5b2"
+    },
+    {
+      "path": "verify_network.py",
+      "bytes": 4682,
+      "sha256": "566915fa2cc8b38eef0a7e5ebf14a66b74ae8438e879491cdb52cd4a87c84c44"
+    },
+    {
+      "path": "windows-final.json",
+      "bytes": 866,
+      "sha256": "abfaffcfb439c94a8190592d0b7884d7406ec2c4fee1e914655dcdd8f6c64daf"
+    },
+    {
+      "path": "workload.py",
+      "bytes": 10371,
+      "sha256": "4de018980b42e776d4f16682415f617cfdc3d92f942486ceedb7927764ed274d"
+    }
+  ]
+}

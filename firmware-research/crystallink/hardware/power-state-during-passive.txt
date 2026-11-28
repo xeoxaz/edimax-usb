@@ -1,0 +1,5 @@
+2026-11-02T22:44:32-05:00
+Power save: off
+on
+active
+2000

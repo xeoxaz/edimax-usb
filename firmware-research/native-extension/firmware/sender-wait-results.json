@@ -1,0 +1,9 @@
+{
+  "stock": "832311223344556677882b859e6fc5ff",
+  "after_ack": "4f24d5120363556677882b859e6fc5ff",
+  "timeout_preserved": "832311223344556677882b859e6fc5ff",
+  "timeout_debug_bit": true,
+  "sequence_after_timeout": 37,
+  "hardware_evidence": false,
+  "limitations": "ROM read and delay stubs are approximations; no USB timing, MMIO side effects, or interrupts modeled"
+}

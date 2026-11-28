@@ -1,0 +1,19 @@
+{
+  "origin_sha256": "c083f2db36ef33d0ffffc979aba1d40f55fa9dc38dce50f26e0108a21c080286",
+  "patches": [
+    {
+      "code_address": "0x54dc",
+      "from": "5551",
+      "to": "7ede"
+    },
+    {
+      "code_address": "0x5137",
+      "from": "c6",
+      "to": "96"
+    }
+  ],
+  "append_start": "0x7ede",
+  "stock_sender_unchanged": true,
+  "simulator_ROM_stub_at": "0x29d9",
+  "hardware_ready": false
+}

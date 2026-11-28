@@ -1,0 +1,107 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "command": [
+        "/usr/sbin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/mnt/c/Lab/edimax-usb/firmware-research/native-extension",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_bad_original (test_build.BuilderTests.test_bad_original) ... ok\ntest_bounds (test_build.BuilderTests.test_bounds) ... ok\ntest_ihex_invalid (test_build.BuilderTests.test_ihex_invalid) ... ok\ntest_legacy_regression (test_build.BuilderTests.test_legacy_regression) ... ok\ntest_native_descriptor_preserves_stock_sender (test_build.BuilderTests.test_native_descriptor_preserves_stock_sender) ... ok\ntest_overlap_rejected (test_build.BuilderTests.test_overlap_rejected) ... ok\ntest_wrong_original_bytes (test_build.BuilderTests.test_wrong_original_bytes) ... ok\ntest_bad_custom_checksum_not_acked (test_native_client.NativeTests.test_bad_custom_checksum_not_acked) ... ok\ntest_bounded_reads_reject_before_usb (test_native_client.NativeTests.test_bounded_reads_reject_before_usb) ... ok\ntest_native_then_custom_order_and_two_reads (test_native_client.NativeTests.test_native_then_custom_order_and_two_reads) ... ok\ntest_torn_frame_not_acked (test_native_client.NativeTests.test_torn_frame_not_acked) ... ok\ntest_unknown_flag_not_acked (test_native_client.NativeTests.test_unknown_flag_not_acked) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.027s\n\nOK\n"
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/native-extension/regression.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS: 536 historical transactions, complete USB trace, restoration checks, 5 interpreter results; evidence not rewritten\n",
+      "stderr": "test_bad_original (test_build.BuilderTests.test_bad_original) ... ok\ntest_bounds (test_build.BuilderTests.test_bounds) ... ok\ntest_ihex_invalid (test_build.BuilderTests.test_ihex_invalid) ... ok\ntest_legacy_regression (test_build.BuilderTests.test_legacy_regression) ... ok\ntest_native_descriptor_preserves_stock_sender (test_build.BuilderTests.test_native_descriptor_preserves_stock_sender) ... ok\ntest_overlap_rejected (test_build.BuilderTests.test_overlap_rejected) ... ok\ntest_wrong_original_bytes (test_build.BuilderTests.test_wrong_original_bytes) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.025s\n\nOK\n"
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/native-extension/verify_native_evidence.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"transactions\": 215,\n  \"h2c_requests_matched\": 215,\n  \"h2c_slots\": {\n    \"0\": 54,\n    \"1\": 54,\n    \"2\": 54,\n    \"3\": 53\n  },\n  \"c2h_response_reads_matched\": 430,\n  \"c2h_acks\": 215,\n  \"host_c2h_payload_writes\": 0,\n  \"native_events_observed\": 0,\n  \"mixed_native_custom_hardware_coexistence_verified\": false,\n  \"stock_sender_bytes_unchanged\": true,\n  \"stock_restoration_verified\": true,\n  \"trace_records_lost\": 0\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/native-extension/verify_coexistence.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"custom_transactions\": 301,\n  \"native_events_stock\": 3,\n  \"native_events_patched\": 3,\n  \"sequence_gaps\": 0,\n  \"h2c_slots\": {\n    \"0\": 76,\n    \"1\": 75,\n    \"2\": 75,\n    \"3\": 75\n  },\n  \"double_read_frames_matched\": 307,\n  \"successful_acknowledgments_after_matching_reads\": 307,\n  \"host_c2h_payload_writes\": 0,\n  \"one_shot_tx_report_descriptors\": 6,\n  \"tx_descriptor_xor_valid\": true,\n  \"descriptor_bytes\": [\n    \"7e00208c2000c00000000800000013000830000053ff010000a00000ffe30000\",\n    \"7e00208c2000c0000000080000002c000830000053ff010000a00000c0e30000\",\n    \"7e00208c2000c00000000800000044000830000053ff010000a00000a8e30000\",\n    \"7e00208c2000c00000000800000014000830000053ff010000a00000f8e30000\",\n    \"7e00208c2000c00000000800000033000830000053ff010000a00000dfe30000\",\n    \"7e00208c2000c00000000800000051000830000053ff010000a00000bde30000\"\n  ],\n  \"native_frames\": [\n    \"831601060013000001c4\",\n    \"836700050010000001c4\",\n    \"83b9000e0010000001c4\"\n  ],\n  \"trace_records_lost\": 0,\n  \"stock_sender_unchanged\": true,\n  \"stock_restoration_verified\": true,\n  \"firmware_sha256\": \"2f7a74a9732c5a4c970b98cc804bcb192d6976dd863b80c62eb570d20f1f6326\",\n  \"scope\": \"One paired association run; bounded commands and three native reports per profile\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/native-extension/verify_performance.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"stock\": {\n    \"bytes\": 8388608,\n    \"sha256\": \"7d212b9c884f5c77896de960ae17cc341cda43b14d6a971f34ca29ebd4badf7f\",\n    \"server_receive_mbps\": 3.322839054613488,\n    \"end_to_end_mbps\": 3.2359519517934343,\n    \"association_seconds\": 1.771050811000002,\n    \"ping_sent\": 30,\n    \"ping_received\": 20,\n    \"ping_mean_ms\": 218.872,\n    \"client_cpu_seconds\": 1.711760828,\n    \"elapsed_seconds\": 28.935839497000003\n  },\n  \"native\": {\n    \"bytes\": 8388608,\n    \"sha256\": \"7d212b9c884f5c77896de960ae17cc341cda43b14d6a971f34ca29ebd4badf7f\",\n    \"server_receive_mbps\": 4.352217775251415,\n    \"end_to_end_mbps\": 4.310174049898153,\n    \"association_seconds\": 1.7744431710000015,\n    \"ping_sent\": 30,\n    \"ping_received\": 22,\n    \"ping_mean_ms\": 110.537,\n    \"client_cpu_seconds\": 1.734079716,\n    \"elapsed_seconds\": 24.76550704399999,\n    \"commands_during_transfer\": 200,\n    \"custom_commands\": 201,\n    \"median_command_ms\": 6.775815000011676,\n    \"maximum_command_ms\": 10.041716000003476\n  },\n  \"scope\": \"One 8 MiB upload per profile with packet capture and gateway ping; no statistical performance claim\",\n  \"stock_restoration_verified\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sdas8051",
+        "-los",
+        "native.asm"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sdld",
+        "-i",
+        "native.rel"
+      ],
+      "returncode": 0,
+      "stdout": "ASlink >> -i\nASlink >> native.rel\n",
+      "stderr": ""
+    },
+    {
+      "source_rebuild": "native",
+      "image_sha256": "f2fdb3272afa07c996115f398cc05639bb294e035cf9fcf33a873e4155123f12",
+      "exact_match": true
+    },
+    {
+      "command": [
+        "sdas8051",
+        "-los",
+        "native_wait.asm"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "sdld",
+        "-i",
+        "native_wait.rel"
+      ],
+      "returncode": 0,
+      "stdout": "ASlink >> -i\nASlink >> native_wait.rel\n",
+      "stderr": ""
+    },
+    {
+      "source_rebuild": "native-wait",
+      "image_sha256": "2f7a74a9732c5a4c970b98cc804bcb192d6976dd863b80c62eb570d20f1f6326",
+      "exact_match": true
+    }
+  ]
+}

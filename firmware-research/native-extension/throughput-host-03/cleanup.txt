@@ -1,0 +1,1 @@
+Temporary firewall rule removed; benchmark endpoint stopped.

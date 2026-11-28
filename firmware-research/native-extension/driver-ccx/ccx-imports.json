@@ -1,0 +1,548 @@
+{
+  "__const_udelay": {
+    "crc": "0xeae3dfd6",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/char/hw_random/intel-rng.ko"
+  },
+  "__fentry__": {
+    "crc": "0xbdfb6dbb",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kernel/msr.ko"
+  },
+  "__kmalloc_cache_noprof": {
+    "crc": "0xa49d6801",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "__kmalloc_large_noprof": {
+    "crc": "0x56554b97",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm.ko"
+  },
+  "__ref_stack_chk_guard": {
+    "crc": "0xdc50aae2",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kernel/msr.ko"
+  },
+  "__stack_chk_fail": {
+    "crc": "0xf0fdf6cb",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kernel/msr.ko"
+  },
+  "__warn_printk": {
+    "crc": "0x56470118",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "__x86_indirect_thunk_r8": {
+    "crc": "0xf90a1e85",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/crypto/xor.ko"
+  },
+  "__x86_indirect_thunk_r9": {
+    "crc": "0xe0112fc4",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm.ko"
+  },
+  "__x86_indirect_thunk_rax": {
+    "crc": "0x65487097",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "__x86_indirect_thunk_rcx": {
+    "crc": "0x66cca4f9",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm.ko"
+  },
+  "__x86_return_thunk": {
+    "crc": "0x5b8239ca",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kernel/msr.ko"
+  },
+  "_printk": {
+    "crc": "0x122c3a7e",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kernel/msr.ko"
+  },
+  "_raw_spin_lock_irqsave": {
+    "crc": "0x34db050b",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "_raw_spin_unlock_irqrestore": {
+    "crc": "0xd35cce70",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "_rtl92c_phy_bb8192c_config_parafile": {
+    "crc": "0xdb3ed200",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "_rtl92c_phy_fw_rf_serial_read": {
+    "crc": "0x0f1503bb",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "_rtl92c_phy_fw_rf_serial_write": {
+    "crc": "0x0eb65f53",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "_rtl92c_phy_init_bb_rf_register_definition": {
+    "crc": "0x6938c6d0",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "_rtl92c_phy_rf_serial_read": {
+    "crc": "0x84636e3f",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "_rtl92c_phy_rf_serial_write": {
+    "crc": "0x227b75f2",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "_rtl92c_phy_set_rf_sleep": {
+    "crc": "0xebd5918e",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "_rtl92c_store_pwrindex_diffrate_offset": {
+    "crc": "0x8021db84",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "consume_skb": {
+    "crc": "0x6f3e06ca",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/bluetooth/btusb.ko"
+  },
+  "dm_restorepowerindex": {
+    "crc": "0x5e7ab716",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "dm_writepowerindex": {
+    "crc": "0x95a1d7ed",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "efuse_read_1byte": {
+    "crc": "0xb3cd24d2",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "ieee80211_rx_napi": {
+    "crc": "0x50751ad9",
+    "provider": "kernel/net/mac80211/mac80211",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "jiffies": {
+    "crc": "0x15ba50a6",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm.ko"
+  },
+  "jiffies_to_msecs": {
+    "crc": "0x37befc70",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/block/bfq.ko"
+  },
+  "kfree": {
+    "crc": "0x037a0cba",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "kmalloc_caches": {
+    "crc": "0xd3a24593",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "kstrtobool": {
+    "crc": "0x124bad4d",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm.ko"
+  },
+  "mutex_lock": {
+    "crc": "0x4dfa8d4b",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "mutex_unlock": {
+    "crc": "0x3213f038",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "param_ops_bool": {
+    "crc": "0x2c42a271",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "param_ops_int": {
+    "crc": "0x94c9a1af",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-amd.ko"
+  },
+  "param_ops_ullong": {
+    "crc": "0x550bcc7c",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "queue_work_on": {
+    "crc": "0xc5b6f236",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm.ko"
+  },
+  "request_firmware_nowait": {
+    "crc": "0xa61ebb9a",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_dm_check_txpower_tracking": {
+    "crc": "0x02d7fdd9",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_dm_init": {
+    "crc": "0x5f107031",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_dm_init_edca_turbo": {
+    "crc": "0x725ecb36",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_dm_rf_saving": {
+    "crc": "0x86e2b0df",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_dm_watchdog": {
+    "crc": "0xd809a231",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_download_fw": {
+    "crc": "0xf3a194a3",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_fill_h2c_cmd": {
+    "crc": "0x37916fc8",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_phy_iq_calibrate": {
+    "crc": "0x2f093a45",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_phy_lc_calibrate": {
+    "crc": "0x5c231182",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_phy_query_bb_reg": {
+    "crc": "0x60fb23ef",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_phy_rf_config": {
+    "crc": "0x375b0d7b",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_phy_set_bb_reg": {
+    "crc": "0xfd7598b2",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_phy_set_bw_mode": {
+    "crc": "0xd36e22e3",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_phy_set_io_cmd": {
+    "crc": "0xc2a7d8e8",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_phy_set_rfpath_switch": {
+    "crc": "0x29b0977a",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_phy_set_txpower_level": {
+    "crc": "0x8f418d91",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_phy_sw_chnl": {
+    "crc": "0x3e057565",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_set_fw_joinbss_report_cmd": {
+    "crc": "0x38a65c78",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_set_fw_pwrmode_cmd": {
+    "crc": "0xbb38a569",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92c_set_fw_rsvdpagepkt": {
+    "crc": "0xff4bf9b8",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl92ce_phy_set_rf_on": {
+    "crc": "0xca52eb2f",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_addr_delay": {
+    "crc": "0x1b945315",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_cam_add_one_entry": {
+    "crc": "0x0611f26d",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_cam_del_entry": {
+    "crc": "0x51ffc830",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_cam_delete_one_entry": {
+    "crc": "0x4c4a496c",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_cam_empty_entry": {
+    "crc": "0x206bdd88",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_cam_get_free_entry": {
+    "crc": "0x6c1afb9f",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_cam_mark_invalid": {
+    "crc": "0x0f925f84",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_cam_reset_all_entry": {
+    "crc": "0x27bb6c3e",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_evm_db_to_percentage": {
+    "crc": "0xed7c8cf2",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_fw_cb": {
+    "crc": "0x8ea60059",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_get_hwinfo": {
+    "crc": "0xc81bb54a",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_get_tcb_desc": {
+    "crc": "0x3d9e8227",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_phy_scan_operation_backup": {
+    "crc": "0x11531239",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_process_phyinfo": {
+    "crc": "0x9a946662",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_ps_disable_nic": {
+    "crc": "0xc0779acb",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_ps_enable_nic": {
+    "crc": "0x80e5372b",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_query_rxpwrpercentage": {
+    "crc": "0x30a956d7",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_rfreg_delay": {
+    "crc": "0x52b565f5",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_signal_scale_mapping": {
+    "crc": "0x65cfe0c7",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_usb_disconnect": {
+    "crc": "0xb88a3b04",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl_usb",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtl_usb_probe": {
+    "crc": "0xcc0fa719",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtl_usb",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "rtlwifi_rate_mapping": {
+    "crc": "0x0caa337b",
+    "provider": "kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi",
+    "class": "EXPORT_SYMBOL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko"
+  },
+  "skb_dequeue": {
+    "crc": "0xe0f3610c",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/bluetooth/btusb.ko"
+  },
+  "skb_pull": {
+    "crc": "0x601e25d9",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/bluetooth/btintel.ko"
+  },
+  "skb_push": {
+    "crc": "0x284f9c9e",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/media/dvb-core/dvb-core.ko"
+  },
+  "sysfs_emit": {
+    "crc": "0xe783e261",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm-intel.ko"
+  },
+  "system_percpu_wq": {
+    "crc": "0xb6c4379f",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kvm/kvm.ko"
+  },
+  "usb_deregister": {
+    "crc": "0x6f005fb0",
+    "provider": "kernel/drivers/usb/core/usbcore",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/bluetooth/bcm203x.ko"
+  },
+  "usb_register_driver": {
+    "crc": "0x27578e2a",
+    "provider": "kernel/drivers/usb/core/usbcore",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/drivers/bluetooth/bcm203x.ko"
+  },
+  "module_layout": {
+    "crc": "0x1fa88b5b",
+    "provider": "vmlinux",
+    "class": "EXPORT_SYMBOL_GPL",
+    "sample_importer": "/lib/modules/6.18.54.1-microsoft-standard-WSL2/kernel/arch/x86/kernel/msr.ko"
+  }
+}

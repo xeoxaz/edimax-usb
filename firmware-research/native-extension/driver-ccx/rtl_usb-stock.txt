@@ -1,0 +1,74 @@
+struct rtl_usb {
+	struct usb_device *        udev;                 /*     0     8 */
+	struct usb_interface *     intf;                 /*     8     8 */
+	enum rtl_usb_state         state;                /*    16     4 */
+	u32                        reg_bcn_ctrl_val;     /*    20     4 */
+	u8                         disablehwsm;          /*    24     1 */
+
+	/* XXX 3 bytes hole, try to pack */
+
+	enum acm_method            acm_method;           /*    28     4 */
+	u32                        irq_mask[2];          /*    32     8 */
+	bool                       irq_enabled;          /*    40     1 */
+
+	/* XXX 7 bytes hole, try to pack */
+
+	u16                        (*usb_mq_to_hwq)(__le16, u16); /*    48     8 */
+	u8                         out_ep_nums;          /*    56     1 */
+	u8                         out_eps[4];           /*    57     4 */
+	u8                         out_queue_sel;        /*    61     1 */
+
+	/* XXX 2 bytes hole, try to pack */
+
+	/* --- cacheline 1 boundary (64 bytes) --- */
+	struct rtl_ep_map          ep_map;               /*    64    28 */
+	u32                        max_bulk_out_size;    /*    92     4 */
+	u32                        tx_submitted_urbs;    /*    96     4 */
+
+	/* XXX 4 bytes hole, try to pack */
+
+	struct sk_buff_head        tx_skb_queue[6];      /*   104   144 */
+	/* --- cacheline 3 boundary (192 bytes) was 56 bytes ago --- */
+	struct usb_anchor          tx_pending[6];        /*   248   336 */
+	/* --- cacheline 9 boundary (576 bytes) was 8 bytes ago --- */
+	struct usb_anchor          tx_submitted;         /*   584    56 */
+
+	/* XXX last struct has 4 bytes of padding, 31 bits of padding */
+
+	/* --- cacheline 10 boundary (640 bytes) --- */
+	struct sk_buff *           (*usb_tx_aggregate_hdl)(struct ieee80211_hw *, struct sk_buff_head *); /*   640     8 */
+	int                        (*usb_tx_post_hdl)(struct ieee80211_hw *, struct urb *, struct sk_buff *); /*   648     8 */
+	void                       (*usb_tx_cleanup)(struct ieee80211_hw *, struct sk_buff *); /*   656     8 */
+	u8                         in_ep_nums;           /*   664     1 */
+
+	/* XXX 3 bytes hole, try to pack */
+
+	u32                        in_ep;                /*   668     4 */
+	u32                        rx_max_size;          /*   672     4 */
+	u32                        rx_urb_num;           /*   676     4 */
+	struct usb_anchor          rx_submitted;         /*   680    56 */
+
+	/* XXX last struct has 4 bytes of padding, 31 bits of padding */
+
+	/* --- cacheline 11 boundary (704 bytes) was 32 bytes ago --- */
+	struct usb_anchor          rx_cleanup_urbs;      /*   736    56 */
+
+	/* XXX last struct has 4 bytes of padding, 31 bits of padding */
+
+	/* --- cacheline 12 boundary (768 bytes) was 24 bytes ago --- */
+	struct tasklet_struct      rx_work_tasklet;      /*   792    40 */
+
+	/* XXX last struct has 1 hole */
+
+	/* --- cacheline 13 boundary (832 bytes) --- */
+	struct sk_buff_head        rx_queue;             /*   832    24 */
+	void                       (*usb_rx_segregate_hdl)(struct ieee80211_hw *, struct sk_buff *, struct sk_buff_head *); /*   856     8 */
+	void                       (*usb_rx_hdl)(struct ieee80211_hw *, struct sk_buff *); /*   864     8 */
+
+	/* size: 872, cachelines: 14, members: 31 */
+	/* sum members: 853, holes: 5, sum holes: 19 */
+	/* member types with holes: 1, total: 1, bit paddings: 3, total: 93 bits */
+	/* paddings: 3, sum paddings: 12 */
+	/* last cacheline: 40 bytes */
+};
+

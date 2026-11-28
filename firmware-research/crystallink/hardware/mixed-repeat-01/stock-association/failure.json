@@ -1,0 +1,4 @@
+{
+  "error": "Stock baseline below 98% gateway delivery; refusing a firmware comparison",
+  "type": "RuntimeError"
+}

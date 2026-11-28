@@ -1,0 +1,25 @@
+# SRAM ownership and host-backed streaming research
+
+Read-only, offline analysis. No device operation or hardware write was performed in this investigation. The exact Microsoft WSL kernel source inspected is commit `d504d40ab83839cb61942a812a99d183c42227b9` at `/root/edimax-native-build/linux`.
+
+## Findings
+
+**No independently reserved, writable general-purpose RTL8188CUS SRAM buffer has been proven.** A fixed address is not safe merely because the current firmware image does not obviously use it or because a value survives one test. Firmware and ROM can use indirect pointers, interrupts, DMA, overlays, or aliases that a literal-address scan misses.
+
+* In `drivers/net/wireless/realtek/rtlwifi/rtl8192cu/hw.h`, the driver defines 256 TX LLT entries, `TX_TOTAL_PAGE_NUMBER=0xf8`, and `TX_PAGE_BOUNDARY=0xf9`. `rtl8192cu/mac.c:154–186` assigns pages `0x00–0xf8` to the TX list and `0xf9–0xff` to a beacon/local-loopback ring. `hw.c:480–538` programs queue pages and the beacon/management/loopback boundaries, 128-byte page size, and RX boundary `0x27ff`. Thus no TX page is currently excluded from both allocations.
+* Reducing the TX list and ring could in principle reserve a page, but proof would require coordinated LLT, RQPN and boundary changes plus documentation or full evidence covering firmware, ROM, beacon/loopback, DMA, suspend and reset use. Names for packet debug registers in other family drivers are not proof of a compatible RTL8192CU dual host/8051 access window. Do not write such a page until ownership and mapping are independently established.
+* The original firmware uses XDATA addresses including `0x8acc` and the H2C/C2H scratch area. They are active state, not allocation candidates. Relocating one is not safe unless all direct and indirect references, ROM interactions, aliases and concurrent contexts are covered. No complete map exists.
+* The earlier isolated experiment used four existing C2H mailbox payload registers as temporary storage while deliberately disabling stock C2H events. Those four bytes were **mailbox-backed storage**, not a verified independent SRAM allocation or proof that the mailbox can be repurposed while the normal sender remains active.
+* The firmware CODE image and the driver `0x4000`-byte complete-file limit provide space for bounded firmware code and host-initialized constants only as demonstrated by the relevant image tests. File headroom is not an allocation of writable XDATA or evidence of read/write RAM capacity.
+
+## Recommended bounded host-backed design
+
+Keep the program and any multi-byte state in a bounded host-owned buffer; stream a small request to the adapter for a single supported operation, wait for its matching C2H response, and retain any resulting state on the host. The existing exact-source H2C sender accepts 1–5 payload bytes, serializes use of its four boxes, and the demonstrated custom protocol uses a fixed five-byte envelope. C2H is a shared, single-slot event protocol; the collector must preserve/handle native events rather than claim sole ownership. This design is streaming or host-backed execution, **not a program stored in adapter SRAM**. It does not by itself provide an on-adapter heap, persistent local variables, or a RAM-capacity measurement.
+
+A defensible service should bound program length, instruction count, total session time, operands and outstanding commands. Use an explicit session ID, sequence/nonce, opcode and integrity check within the available transport envelope; if all fields cannot fit, use a documented fixed-size multi-message framing protocol rather than silently truncating them. Validate each response identity, status and integrity before advancing the host program counter. Use one in-flight operation and fail closed on mismatches, pump errors, disconnect or timeout.
+
+Neither the host helper returning from the H2C write nor a transport timeout proves whether firmware executed the operation. Avoid automatic retries of operations with side effects unless deduplication and its storage/lifetime are explicitly implemented and verified. The stock C2H sender waits a bounded number of polling iterations with firmware interrupts disabled; real wait duration and timeout margin are device-dependent. Preserve native event ordering and acknowledge only after stable reads and appropriate delivery/logging. Host buffering must define its own size and loss/restart behavior; a reconnect or power cycle invalidates device-side volatile state unless independently tested.
+
+## Next ownership milestone
+
+A genuine retained adapter buffer requires an authoritative or experimentally and statically corroborated memory map plus an exclusion mechanism for the selected region, including ROM, firmware, DMA, interrupts, network operation and recovery. Only then design bounded read/write and restoration tests, beginning with the smallest verified region. Until that gate is met, report verified host-buffer limits separately from any device RAM capacity, which remains unknown.

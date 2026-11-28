@@ -1,0 +1,1 @@
+Owned sink stopped and owned firewall rule removed if created.

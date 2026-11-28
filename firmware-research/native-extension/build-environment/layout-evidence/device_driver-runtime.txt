@@ -1,0 +1,31 @@
+struct device_driver {
+	const char  *              name;                 /*     0     8 */
+	const struct bus_type  *   bus;                  /*     8     8 */
+	struct module *            owner;                /*    16     8 */
+	const char  *              mod_name;             /*    24     8 */
+	bool                       suppress_bind_attrs;  /*    32     1 */
+
+	/* XXX 3 bytes hole, try to pack */
+
+	enum probe_type            probe_type;           /*    36     4 */
+	const struct of_device_id  * of_match_table;     /*    40     8 */
+	const struct acpi_device_id  * acpi_match_table; /*    48     8 */
+	int                        (*probe)(struct device *); /*    56     8 */
+	/* --- cacheline 1 boundary (64 bytes) --- */
+	void                       (*sync_state)(struct device *); /*    64     8 */
+	int                        (*remove)(struct device *); /*    72     8 */
+	void                       (*shutdown)(struct device *); /*    80     8 */
+	int                        (*suspend)(struct device *, pm_message_t); /*    88     8 */
+	int                        (*resume)(struct device *); /*    96     8 */
+	const struct attribute_group  * * groups;        /*   104     8 */
+	const struct attribute_group  * * dev_groups;    /*   112     8 */
+	const struct dev_pm_ops  * pm;                   /*   120     8 */
+	/* --- cacheline 2 boundary (128 bytes) --- */
+	void                       (*coredump)(struct device *); /*   128     8 */
+	struct driver_private *    p;                    /*   136     8 */
+
+	/* size: 144, cachelines: 3, members: 19 */
+	/* sum members: 141, holes: 1, sum holes: 3 */
+	/* last cacheline: 16 bytes */
+};
+

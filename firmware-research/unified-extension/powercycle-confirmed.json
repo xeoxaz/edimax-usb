@@ -1,0 +1,9 @@
+{
+  "Time": "2026-11-02T20:48:15.4022826-05:00",
+  "DeviceStatus": "OK",
+  "PhysicalCycle": "User confirmed reconnected",
+  "Driver": {
+    "DriverVersion": "1027.4.630.2015",
+    "InfName": "rtwlanu_oldic.inf"
+  }
+}

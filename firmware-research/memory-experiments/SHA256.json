@@ -1,0 +1,117 @@
+[
+  {
+    "file": "post-stack-evidence\\experiment-kernel.log",
+    "sha256": "a6251dd6f5f27121f9ba5059554749b6413de1fbbe28d6241e080872aa87750b",
+    "bytes": 50825
+  },
+  {
+    "file": "post-stack-evidence\\experiment-status.jsonl",
+    "sha256": "a377132de52691660bece578330926bcc404015c034b428fce1a9f0617b3cc89",
+    "bytes": 13815
+  },
+  {
+    "file": "post-stack-evidence\\experiment-usbmon.txt",
+    "sha256": "d23a3540c41cbcefee62a72b289faac4d36fdb62e93db8662f75a9e6f6fdccd3",
+    "bytes": 822503
+  },
+  {
+    "file": "post-stack-evidence\\restored-status.jsonl",
+    "sha256": "2e7c62daa05dbe0dd6e05525a59bfdbff4a1443059e5688416e382488000ba53",
+    "bytes": 13783
+  },
+  {
+    "file": "roundtrip-96-evidence\\experiment-kernel.log",
+    "sha256": "d58e48985eb533661e4d954ee67223571276823fa72b50e7ff4718505da68767",
+    "bytes": 48707
+  },
+  {
+    "file": "roundtrip-96-evidence\\experiment-status.jsonl",
+    "sha256": "6b2931b295c8172221c868f8ff10186c10d5e2b288d740cd12032cde3623dfef",
+    "bytes": 13794
+  },
+  {
+    "file": "roundtrip-96-evidence\\experiment-usbmon.txt",
+    "sha256": "21c9a2475fb6c7fce2484a948d6db38dc597149767799f80701499babf1be460",
+    "bytes": 812541
+  },
+  {
+    "file": "roundtrip-96-evidence\\restored-status.jsonl",
+    "sha256": "9a83226a08188721c034c1ed3e5a63b10a772f0714f50147f333a1ba1ccd07a1",
+    "bytes": 13814
+  },
+  {
+    "file": "roundtrip-c6-evidence\\experiment-kernel.log",
+    "sha256": "07f16fac045a774fc11c733c3270ffc891ba93a0d1a24f4d25c047b73e561e63",
+    "bytes": 46589
+  },
+  {
+    "file": "roundtrip-c6-evidence\\experiment-status.jsonl",
+    "sha256": "5159fef2db281294af939e9a1bfc1b46c1ffa0fcf8413176001462dcb49c27a8",
+    "bytes": 13797
+  },
+  {
+    "file": "roundtrip-c6-evidence\\experiment-usbmon.txt",
+    "sha256": "313ec6cf3461718744087669fdb9a335ea07b2b30ede4665abb042f6045cdde5",
+    "bytes": 808727
+  },
+  {
+    "file": "roundtrip-c6-evidence\\restored-status.jsonl",
+    "sha256": "9f67585a26f9a677ddb3890b385666666f5fd4200c3dba55f3087aab4d55b382",
+    "bytes": 13788
+  },
+  {
+    "file": "simulation-clobber-control.txt",
+    "sha256": "fdc3d83eb745481afaadae6f8e3330c24c5afd3cbd00a52415f59dd941467732",
+    "bytes": 1393
+  },
+  {
+    "file": "stack-evidence\\experiment-kernel.log",
+    "sha256": "d224800290290ad9122b8b207ff6c02fea23ca21f7b058627f746b725d4dea87",
+    "bytes": 44601
+  },
+  {
+    "file": "stack-evidence\\experiment-status.jsonl",
+    "sha256": "2f5d5d84ed178537ce2b769d8ba83fc667ce20a2ad5752cc3064a1dac503812b",
+    "bytes": 13792
+  },
+  {
+    "file": "stack-evidence\\experiment-usbmon.txt",
+    "sha256": "65f46d3d5cc1fed362a1379f2ca2efcf0201557f8ea82bbdfbc90162d09ff6d4",
+    "bytes": 849134
+  },
+  {
+    "file": "stack-evidence\\restored-status.jsonl",
+    "sha256": "b8e82f7922546d669d073c5474f19b792d921ed329fd45a2114349ae3919be13",
+    "bytes": 13800
+  },
+  {
+    "file": "stack-observer.bin",
+    "sha256": "701e2c7797f6353bfc91b41aa66d2a67d1b0fc138aa48418a57fc94a736d46a3",
+    "bytes": 16126
+  },
+  {
+    "file": "stack-observer.ihex",
+    "sha256": "1a2db027c069fad5f79948ec69f354a894222c7e925275bb440d9b28a31b32cc",
+    "bytes": 45279
+  },
+  {
+    "file": "stack-roundtrip-96.bin",
+    "sha256": "674b97c85977398c24481786f0edd6c9c41d4c22c2a5b50088608a1ec7b47b94",
+    "bytes": 16126
+  },
+  {
+    "file": "stack-roundtrip-96.ihex",
+    "sha256": "cf258c2e0a171ebe3038755495ac35520be7d2d5bf2f6809270a475db5b81195",
+    "bytes": 44272
+  },
+  {
+    "file": "stack-roundtrip-c6.bin",
+    "sha256": "a6b27daf59aa2c2ae8a70d44b77b05e4c8449175cbc487974e9ffde4b0578158",
+    "bytes": 16126
+  },
+  {
+    "file": "stack-roundtrip-c6.ihex",
+    "sha256": "95348578105b92cd6ab13b0a9f5b2516c25123ffa244dc76df1fc93e4e079d99",
+    "bytes": 44272
+  }
+]

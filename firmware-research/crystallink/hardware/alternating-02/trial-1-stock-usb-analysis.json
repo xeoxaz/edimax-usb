@@ -1,0 +1,177 @@
+{
+  "file": "hardware/alternating-02/trial-1-stock-usbmon.txt",
+  "sha256": "1ee3e0ec97f0f5c96fb7d2ae5758c4413be3a39c9a6d0f1fff96e9df49b108ee",
+  "bus": 1,
+  "device_address": 2,
+  "identity_source": "Caller selection; usbmon alone does not carry VID/PID on every record",
+  "records": 110398,
+  "ignored_other_device_records": 0,
+  "malformed_records": [],
+  "capture_duration_seconds": 135.132234,
+  "timestamp_wraps": 0,
+  "endpoints": {
+    "Bi:1:002:1": {
+      "submissions": 4512,
+      "completions": 4519,
+      "submission_errors": 0,
+      "successful_completion_bytes": 3912041,
+      "completion_statuses": {
+        "0": 4519
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 984
+        },
+        "measurement": {
+          "0": 3529
+        },
+        "after_measurement": {
+          "0": 6
+        }
+      }
+    },
+    "Ci:1:002:0": {
+      "submissions": 47846,
+      "completions": 47900,
+      "submission_errors": 0,
+      "successful_completion_bytes": 51955,
+      "completion_statuses": {
+        "0": 47900
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 4299
+        },
+        "measurement": {
+          "0": 43466
+        },
+        "after_measurement": {
+          "0": 135
+        }
+      }
+    },
+    "Co:1:002:0": {
+      "submissions": 2044,
+      "completions": 2193,
+      "submission_errors": 0,
+      "successful_completion_bytes": 6848,
+      "completion_statuses": {
+        "0": 2193
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 757
+        },
+        "measurement": {
+          "0": 1364
+        },
+        "after_measurement": {
+          "0": 72
+        }
+      }
+    },
+    "Bo:1:002:2": {
+      "submissions": 67,
+      "completions": 65,
+      "submission_errors": 0,
+      "successful_completion_bytes": 14650,
+      "completion_statuses": {
+        "0": 65
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 30
+        },
+        "measurement": {
+          "0": 34
+        },
+        "after_measurement": {
+          "0": 1
+        }
+      }
+    },
+    "Bo:1:002:3": {
+      "submissions": 626,
+      "completions": 626,
+      "submission_errors": 0,
+      "successful_completion_bytes": 98340,
+      "completion_statuses": {
+        "0": 626
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 11
+        },
+        "measurement": {
+          "0": 615
+        }
+      }
+    }
+  },
+  "control_submissions": {
+    "realtek_register_read": 47846,
+    "realtek_register_write": 2044
+  },
+  "negative_completions_or_submission_errors": [],
+  "negative_status_counts": {},
+  "measurement_negative_status_count": 0,
+  "unmatched_completions_or_errors": 232,
+  "submission_tags_reused_before_completion": 16,
+  "pending_at_capture_end": 8,
+  "window": {
+    "start_seconds": 435.5099346637726,
+    "end_seconds": 558.2517743110657,
+    "anchor_seconds": 435.513160975,
+    "trial_completed": true,
+    "epoch_minus_monotonic_seconds": 1793676800.2856166,
+    "anchor_offset_spread_seconds": 1.1920928955078125e-06,
+    "method": "Telemetry epoch/monotonic pairs; measurement boundaries mapped by median offset"
+  },
+  "limitations": [
+    "usbmon observes HCD requests/completions, not an external electrical bus analyzer",
+    "Unmatched records may result from capture boundaries; they are not automatically USB errors",
+    "Payloads may be truncated to 32 bytes; lengths are URB metadata, not captured-payload lengths",
+    "Successful USB completion does not prove over-the-air Wi-Fi delivery",
+    "Post-measurement cancellation statuses are separated, not silently discarded",
+    "No observed interrupt URB does not prove the descriptor endpoint is unusable"
+  ],
+  "capture_statistics": {
+    "available": true,
+    "before": {
+      "nreaders": 0,
+      "events": 34414,
+      "text_lost": 8788
+    },
+    "after": {
+      "nreaders": 0,
+      "events": 145414,
+      "text_lost": 9390
+    },
+    "delta": {
+      "events": 111000,
+      "text_lost": 602
+    },
+    "counter_reset_detected": false,
+    "text_loss_verified_zero": false,
+    "scope": "Bus-global text statistics; absence of loss is not hardware bus attestation"
+  },
+  "kernel": {
+    "available": true,
+    "aligned": true,
+    "method": "complete_prefix",
+    "new_lines": 18,
+    "diagnostic_lines": [
+      {
+        "line": "[  487.883205] wlu1: deauthenticated from 02:00:00:00:00:01 (Reason: 34=DISASSOC_LOW_ACK)",
+        "monotonic_seconds": 487.883205,
+        "phase": "measurement"
+      },
+      {
+        "line": "[  558.333292] wlu1: deauthenticating from 02:00:00:00:00:01 by local choice (Reason: 3=DEAUTH_LEAVING)",
+        "monotonic_seconds": 558.333292,
+        "phase": "after_measurement"
+      }
+    ],
+    "scope": "Kernel messages are diagnostics; deauthentication is not automatically a USB error"
+  }
+}

@@ -1,0 +1,44 @@
+PING 192.0.2.2 (192.0.2.2) from 192.0.2.3 wlu1: 56(84) bytes of data.
+64 bytes from 192.0.2.2: icmp_seq=1 ttl=64 time=2.77 ms
+64 bytes from 192.0.2.2: icmp_seq=2 ttl=64 time=11.6 ms
+64 bytes from 192.0.2.2: icmp_seq=4 ttl=64 time=108 ms
+64 bytes from 192.0.2.2: icmp_seq=5 ttl=64 time=116 ms
+64 bytes from 192.0.2.2: icmp_seq=6 ttl=64 time=7.35 ms
+64 bytes from 192.0.2.2: icmp_seq=7 ttl=64 time=12.8 ms
+64 bytes from 192.0.2.2: icmp_seq=8 ttl=64 time=49.0 ms
+64 bytes from 192.0.2.2: icmp_seq=9 ttl=64 time=141 ms
+64 bytes from 192.0.2.2: icmp_seq=10 ttl=64 time=3.28 ms
+64 bytes from 192.0.2.2: icmp_seq=11 ttl=64 time=16.2 ms
+64 bytes from 192.0.2.2: icmp_seq=12 ttl=64 time=23.7 ms
+64 bytes from 192.0.2.2: icmp_seq=14 ttl=64 time=2.24 ms
+64 bytes from 192.0.2.2: icmp_seq=15 ttl=64 time=4.03 ms
+64 bytes from 192.0.2.2: icmp_seq=16 ttl=64 time=63.1 ms
+64 bytes from 192.0.2.2: icmp_seq=18 ttl=64 time=71.0 ms
+64 bytes from 192.0.2.2: icmp_seq=19 ttl=64 time=112 ms
+64 bytes from 192.0.2.2: icmp_seq=20 ttl=64 time=203 ms
+64 bytes from 192.0.2.2: icmp_seq=21 ttl=64 time=52.0 ms
+64 bytes from 192.0.2.2: icmp_seq=23 ttl=64 time=20.0 ms
+64 bytes from 192.0.2.2: icmp_seq=24 ttl=64 time=120 ms
+64 bytes from 192.0.2.2: icmp_seq=25 ttl=64 time=53.7 ms
+64 bytes from 192.0.2.2: icmp_seq=26 ttl=64 time=149 ms
+64 bytes from 192.0.2.2: icmp_seq=27 ttl=64 time=54.0 ms
+64 bytes from 192.0.2.2: icmp_seq=28 ttl=64 time=4.65 ms
+64 bytes from 192.0.2.2: icmp_seq=29 ttl=64 time=75.0 ms
+64 bytes from 192.0.2.2: icmp_seq=30 ttl=64 time=129 ms
+64 bytes from 192.0.2.2: icmp_seq=31 ttl=64 time=112 ms
+64 bytes from 192.0.2.2: icmp_seq=32 ttl=64 time=4.45 ms
+64 bytes from 192.0.2.2: icmp_seq=33 ttl=64 time=62.0 ms
+64 bytes from 192.0.2.2: icmp_seq=34 ttl=64 time=114 ms
+64 bytes from 192.0.2.2: icmp_seq=35 ttl=64 time=58.4 ms
+64 bytes from 192.0.2.2: icmp_seq=36 ttl=64 time=4.14 ms
+64 bytes from 192.0.2.2: icmp_seq=37 ttl=64 time=33.1 ms
+64 bytes from 192.0.2.2: icmp_seq=38 ttl=64 time=117 ms
+64 bytes from 192.0.2.2: icmp_seq=39 ttl=64 time=51.6 ms
+64 bytes from 192.0.2.2: icmp_seq=40 ttl=64 time=2.20 ms
+64 bytes from 192.0.2.2: icmp_seq=41 ttl=64 time=27.7 ms
+64 bytes from 192.0.2.2: icmp_seq=42 ttl=64 time=69.4 ms
+64 bytes from 192.0.2.2: icmp_seq=44 ttl=64 time=104 ms
+
+--- 192.0.2.2 ping statistics ---
+44 packets transmitted, 39 received, 11.3636% packet loss, time 8639ms
+rtt min/avg/max/mdev = 2.199/60.570/202.812/51.181 ms

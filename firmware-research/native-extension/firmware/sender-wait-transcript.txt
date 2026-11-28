@@ -1,0 +1,283 @@
+> set memory iram 0x56 0x11 0x22 0x33 0x44 0x55 0x66 0x77 0x88
+set memory iram 0x56 0x11 0x22 0x33 0x44 0x55 0x66 0x77 0x88
+0x56                      11 22 33 44 55 66 77 88 ."3DUfw.
+0x5e                      e3                      .
+0READYXYZ
+> set memory xram 0x1af 0x0
+set memory xram 0x1af 0x0
+0x01af                      00 18 ..
+0READYXYZ
+> set memory xram 0x8b53 0x23
+set memory xram 0x8b53 0x23
+0x8b53                      23 2f #/
+0READYXYZ
+> set memory xram 0x1cb 0x0
+set memory xram 0x1cb 0x0
+0x01cb                      00 90 ..
+0READYXYZ
+> set memory xram 0x1c6 0x0
+set memory xram 0x1c6 0x0
+0x01c6                      00 1d ..
+0READYXYZ
+> set memory sfr 0x81 0xc3
+set memory sfr 0x81 0xc3
+0x81 SP:                  0b11000011 0xc3 '.' 195 (-61)
+0x82                      00    .
+0READYXYZ
+> set memory iram 0xc2 0x4e 0x51
+set memory iram 0xc2 0x4e 0x51
+0xc2                      4e 51 d9 NQ.
+0READYXYZ
+> set memory sfr 0xa8 0x80
+set memory sfr 0xa8 0x80
+0xa8 IE:                  0b10000000 0x80 '.' 128 (-128)
+0xa9                      00    .
+0READYXYZ
+> set memory sfr 0xd0 0x0
+set memory sfr 0xd0 0x0
+0xd0 PSW:                 0b00000000 0x00 '.'   0
+0xd1                      00    .
+0READYXYZ
+> run 0x5fa4 0x514e
+run 0x5fa4 0x514e
+Simulation started, PC=0x005fa4
+
+Stop at 0x00514e: (104) Breakpoint
+     R0 R1 R2 R3 R4 R5 R6 R7
+     00 a2 01 01 8b bc 01 00
+@R0 00 .  ACC= 0x80 128 .  B= 0x01
+@R1 de .  PSW= 0x80 CY=1 AC=0 OV=0 P=0
+SP 0xc1 -> 39 f7 a2 36 af e9 58 2f
+   DPTR= 0x01cb @DPTR= 0x80 128 .
+0x514e    e5 55    MOV    A,0x55                                     
+F 0x00514e
+0READYXYZ
+> dump xram 0x1a0 0x1af
+dump xram 0x1a0 0x1af
+0x01a0                      83 23 11 22 33 44 55 66 .#."3DUf
+0x01a8                      77 88 2b 85 9e 6f c5 ff w.+..o..
+0READYXYZ
+> set memory sfr 0x81 0xc3
+set memory sfr 0x81 0xc3
+0x81 SP:                  0b11000011 0xc3 '.' 195 (-61)
+0x82                      cb    .
+0READYXYZ
+> set memory iram 0xc2 0x4e 0x51
+set memory iram 0xc2 0x4e 0x51
+0xc2                      4e 51 80 NQ.
+0READYXYZ
+> set memory sfr 0xa8 0x80
+set memory sfr 0xa8 0x80
+0xa8 IE:                  0b10000000 0x80 '.' 128 (-128)
+0xa9                      00    .
+0READYXYZ
+> set memory sfr 0xd0 0x0
+set memory sfr 0xd0 0x0
+0xd0 PSW:                 0b00000000 0x00 '.'   0
+0xd1                      00    .
+0READYXYZ
+> set memory xram 0x1cc 0x1
+set memory xram 0x1cc 0x1
+0x01cc                      01 ad ..
+0READYXYZ
+> set memory xram 0x8b51 0x0
+set memory xram 0x8b51 0x0
+0x8b51                      00 cb ..
+0READYXYZ
+> set memory xram 0x1d0 0xfe 0x3 0x4 0xb3
+set memory xram 0x1d0 0xfe 0x3 0x4 0xb3
+0x01d0                      fe 03 04 b3 4f ....O
+0READYXYZ
+> set memory xram 0x88 0x1 0x12
+set memory xram 0x88 0x1 0x12
+0x0088                      01 12 ac ...
+0READYXYZ
+> run 0x5559 0x747d
+run 0x5559 0x747d
+Simulation started, PC=0x005559
+
+Stop at 0x00747d: (104) Breakpoint
+     R0 R1 R2 R3 R4 R5 R6 R7
+     00 d1 8a 01 01 12 00 0a
+@R0 00 .  ACC= 0x00   0 .  B= 0x01
+@R1 87 .  PSW= 0x00 CY=0 AC=0 OV=0 P=0
+SP 0xcb -> 5f 55 01 7f 6b 56 5f 80
+   DPTR= 0x8b4d @DPTR= 0x00   0 .
+0x747d    12 37 54 LCALL  0x3754                                     
+F 0x00747d
+0READYXYZ
+> dump xram 0x1a0 0x1af
+dump xram 0x1a0 0x1af
+0x01a0                      83 23 11 22 33 44 55 66 .#."3DUf
+0x01a8                      77 88 2b 85 9e 6f c5 ff w.+..o..
+0READYXYZ
+> step 1
+step 1
+
+Stop at 0x003754: (109) stepped 24 ticks
+     R0 R1 R2 R3 R4 R5 R6 R7
+     00 d1 8a 01 01 12 00 0a
+@R0 00 .  ACC= 0x00   0 .  B= 0x01
+@R1 87 .  PSW= 0x00 CY=0 AC=0 OV=0 P=0
+SP 0xcd -> 74 80 5f 55 01 7f 6b 56
+   DPTR= 0x8b4d @DPTR= 0x00   0 .
+0x3754    22       RET                                               
+F 0x003754
+0READYXYZ
+> step 1
+step 1
+
+Stop at 0x007480: (109) stepped 24 ticks
+     R0 R1 R2 R3 R4 R5 R6 R7
+     00 d1 8a 01 01 12 00 0a
+@R0 00 .  ACC= 0x00   0 .  B= 0x01
+@R1 87 .  PSW= 0x00 CY=0 AC=0 OV=0 P=0
+SP 0xcb -> 5f 55 01 7f 6b 56 5f 80
+   DPTR= 0x8b4d @DPTR= 0x00   0 .
+0x7480    80 c6    SJMP   0x7448                                     
+F 0x007480
+0READYXYZ
+> set memory xram 0x1af 0x0
+set memory xram 0x1af 0x0
+0x01af                      00 18 ..
+0READYXYZ
+> run 0x7480 0x514e
+run 0x7480 0x514e
+Simulation started, PC=0x007480
+
+Stop at 0x00514e: (104) Breakpoint
+     R0 R1 R2 R3 R4 R5 R6 R7
+     00 a2 01 01 01 00 00 00
+@R0 00 .  ACC= 0x00   0 .  B= 0x01
+@R1 de .  PSW= 0x80 CY=1 AC=0 OV=0 P=0
+SP 0xc1 -> 39 f7 a2 36 af e9 58 2f
+   DPTR= 0x8acf @DPTR= 0x00   0 .
+0x514e    e5 55    MOV    A,0x55                                     
+F 0x00514e
+0READYXYZ
+> dump xram 0x1a0 0x1af
+dump xram 0x1a0 0x1af
+0x01a0                      4f 24 d5 12 03 63 55 66 O$...cUf
+0x01a8                      77 88 2b 85 9e 6f c5 ff w.+..o..
+0READYXYZ
+> set memory iram 0x56 0x11 0x22 0x33 0x44 0x55 0x66 0x77 0x88
+set memory iram 0x56 0x11 0x22 0x33 0x44 0x55 0x66 0x77 0x88
+0x56                      11 22 33 44 55 66 77 88 ."3DUfw.
+0x5e                      e3                      .
+0READYXYZ
+> set memory xram 0x1af 0x0
+set memory xram 0x1af 0x0
+0x01af                      00 18 ..
+0READYXYZ
+> set memory xram 0x8b53 0x23
+set memory xram 0x8b53 0x23
+0x8b53                      23 2f #/
+0READYXYZ
+> set memory xram 0x1cb 0x0
+set memory xram 0x1cb 0x0
+0x01cb                      00 01 ..
+0READYXYZ
+> set memory xram 0x1c6 0x0
+set memory xram 0x1c6 0x0
+0x01c6                      00 1d ..
+0READYXYZ
+> set memory sfr 0x81 0xc3
+set memory sfr 0x81 0xc3
+0x81 SP:                  0b11000011 0xc3 '.' 195 (-61)
+0x82                      cf    .
+0READYXYZ
+> set memory iram 0xc2 0x4e 0x51
+set memory iram 0xc2 0x4e 0x51
+0xc2                      4e 51 80 NQ.
+0READYXYZ
+> set memory sfr 0xa8 0x80
+set memory sfr 0xa8 0x80
+0xa8 IE:                  0b10000000 0x80 '.' 128 (-128)
+0xa9                      00    .
+0READYXYZ
+> set memory sfr 0xd0 0x0
+set memory sfr 0xd0 0x0
+0xd0 PSW:                 0b00000000 0x00 '.'   0
+0xd1                      00    .
+0READYXYZ
+> run 0x5fa4 0x514e
+run 0x5fa4 0x514e
+Simulation started, PC=0x005fa4
+
+Stop at 0x00514e: (104) Breakpoint
+     R0 R1 R2 R3 R4 R5 R6 R7
+     00 a2 01 01 01 00 01 00
+@R0 00 .  ACC= 0x80 128 .  B= 0x01
+@R1 de .  PSW= 0x80 CY=1 AC=0 OV=0 P=0
+SP 0xc1 -> 39 f7 a2 36 af e9 58 2f
+   DPTR= 0x01cb @DPTR= 0x80 128 .
+0x514e    e5 55    MOV    A,0x55                                     
+F 0x00514e
+0READYXYZ
+> dump xram 0x1a0 0x1af
+dump xram 0x1a0 0x1af
+0x01a0                      83 23 11 22 33 44 55 66 .#."3DUf
+0x01a8                      77 88 2b 85 9e 6f c5 ff w.+..o..
+0READYXYZ
+> set memory sfr 0x81 0xc3
+set memory sfr 0x81 0xc3
+0x81 SP:                  0b11000011 0xc3 '.' 195 (-61)
+0x82                      cb    .
+0READYXYZ
+> set memory iram 0xc2 0x4e 0x51
+set memory iram 0xc2 0x4e 0x51
+0xc2                      4e 51 80 NQ.
+0READYXYZ
+> set memory sfr 0xa8 0x80
+set memory sfr 0xa8 0x80
+0xa8 IE:                  0b10000000 0x80 '.' 128 (-128)
+0xa9                      00    .
+0READYXYZ
+> set memory sfr 0xd0 0x0
+set memory sfr 0xd0 0x0
+0xd0 PSW:                 0b00000000 0x00 '.'   0
+0xd1                      00    .
+0READYXYZ
+> set memory xram 0x1cc 0x1
+set memory xram 0x1cc 0x1
+0x01cc                      01 ad ..
+0READYXYZ
+> set memory xram 0x8b51 0x0
+set memory xram 0x8b51 0x0
+0x8b51                      00 cb ..
+0READYXYZ
+> set memory xram 0x1d0 0xfe 0x3 0x4 0xb3
+set memory xram 0x1d0 0xfe 0x3 0x4 0xb3
+0x01d0                      fe 03 04 b3 4f ....O
+0READYXYZ
+> set memory xram 0x88 0x1 0x12
+set memory xram 0x88 0x1 0x12
+0x0088                      01 12 ac ...
+0READYXYZ
+> run 0x5559 0x514e
+run 0x5559 0x514e
+Simulation started, PC=0x005559
+
+Stop at 0x00514e: (104) Breakpoint
+     R0 R1 R2 R3 R4 R5 R6 R7
+     00 d1 8a 01 01 00 00 00
+@R0 00 .  ACC= 0x00   0 .  B= 0xe8
+@R1 87 .  PSW= 0x80 CY=1 AC=0 OV=0 P=0
+SP 0xc1 -> 39 f7 a2 36 af e9 58 2f
+   DPTR= 0x8acf @DPTR= 0x00   0 .
+0x514e    e5 55    MOV    A,0x55                                     
+F 0x00514e
+0READYXYZ
+> dump xram 0x1a0 0x1af
+dump xram 0x1a0 0x1af
+0x01a0                      83 23 11 22 33 44 55 66 .#."3DUf
+0x01a8                      77 88 2b 85 9e 6f c5 ff w.+..o..
+0READYXYZ
+> dump xram 0x1c6 0x1c6
+dump xram 0x1c6 0x1c6
+0x01c6                      10 .
+0READYXYZ
+> dump xram 0x8b53 0x8b53
+dump xram 0x8b53 0x8b53
+0x8b53                      25 %
+0READYXYZ

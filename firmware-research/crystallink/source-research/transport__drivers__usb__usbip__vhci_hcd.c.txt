@@ -1,0 +1,18 @@
+Source: drivers/usb/usbip/vhci_hcd.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+Whole source SHA256: a239d378b8c9d99fcc7592d94b107d7a7fc987ec7a249f1572fa803b7d316721
+Original license and attribution: see upstream source header
+
+677: 	spin_lock_irqsave(&vdev->priv_lock, flags);
+678: 
+679: 	priv->seqnum = (u32)atomic_inc_return(&vhci_hcd->seqnum);
+680: 	if (priv->seqnum == 0xffff)
+681: 		dev_info(&urb->dev->dev, "seqnum max\n");
+682: 
+683: 	priv->vdev = vdev;
+684: 	priv->urb = urb;
+685: 
+686: 	urb->hcpriv = (void *) priv;
+687: 
+688: 	list_add_tail(&priv->list, &vdev->priv_tx);
+

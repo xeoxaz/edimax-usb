@@ -1,0 +1,26 @@
+{
+  "profile": "stock",
+  "condition": {
+    "count": 600,
+    "interval_seconds": 0.2,
+    "telemetry_seconds": 2,
+    "settle_seconds": 5,
+    "collector": "original NativeClient",
+    "custom_commands": false,
+    "gateway": "192.0.2.2"
+  },
+  "started_epoch": 1793677041.9956408,
+  "association": false,
+  "error": {
+    "type": "RuntimeError",
+    "message": "Command failed: ['wpa_cli', '-i', 'wlu1', 'status']: Failed to connect to non-global ctrl_ifname: wlu1  error: No such file or directory\n"
+  },
+  "cleanup": {
+    "default_route_unchanged": true,
+    "dns_unchanged": true,
+    "remaining_ipv4": [],
+    "passed": true,
+    "errors": []
+  },
+  "completed": false
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "experiment": "hardware-01",
+    "transactions": 513,
+    "malformed_or_mismatched_responses": 0,
+    "timeouts": 0,
+    "verified_mailbox_storage_bytes": 4,
+    "verified_general_sram_bytes": 0,
+    "idle_seconds": 20.000154495239258,
+    "median_ms": 2.3169629999983954,
+    "max_ms": 3.044542999987243,
+    "sequence_wraps": 2,
+    "expected_rejections": 3,
+    "dynamic_program_execution": false,
+    "execution_kind": null,
+    "program_results": [],
+    "usb_out_frames_matched": 139,
+    "usb_in_frames_captured": 96,
+    "host_writes_to_storage": 0,
+    "unexpected_mailbox_writes": 0,
+    "stock_restoration_verified": true,
+    "usb_capture_complete": false,
+    "missing_request_records": 374,
+    "missing_response_records": 931,
+    "broken_urb_pairs": 31,
+    "firmware_download_writes_during_session": 0
+  },
+  {
+    "experiment": "hardware-02",
+    "transactions": 536,
+    "malformed_or_mismatched_responses": 0,
+    "timeouts": 0,
+    "verified_mailbox_storage_bytes": 4,
+    "verified_general_sram_bytes": 0,
+    "idle_seconds": 20.000112056732178,
+    "median_ms": 2.3444060000201716,
+    "max_ms": 3.2210429999395274,
+    "sequence_wraps": 2,
+    "expected_rejections": 5,
+    "dynamic_program_execution": true,
+    "execution_kind": "one ADD8 bytecode instruction; no native runtime code upload",
+    "program_results": [
+      {
+        "program": "01020300",
+        "result": "05000000"
+      },
+      {
+        "program": "01fa0c00",
+        "result": "06000000"
+      },
+      {
+        "program": "01ffff00",
+        "result": "fe000000"
+      },
+      {
+        "program": "017f8000",
+        "result": "ff000000"
+      },
+      {
+        "program": "011d49ff",
+        "result": "66000000"
+      }
+    ],
+    "usb_out_frames_matched": 536,
+    "usb_in_frames_captured": 1073,
+    "host_writes_to_storage": 0,
+    "unexpected_mailbox_writes": 0,
+    "stock_restoration_verified": true,
+    "usb_capture_complete": true,
+    "missing_request_records": 0,
+    "missing_response_records": 0,
+    "broken_urb_pairs": 0,
+    "firmware_download_writes_during_session": 0
+  }
+]

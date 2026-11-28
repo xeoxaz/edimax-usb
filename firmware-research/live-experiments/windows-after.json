@@ -1,0 +1,51 @@
+{
+  "Time": "2026-11-02T16:07:03.2392408-05:00",
+  "Network": [
+    {
+      "Name": "vEthernet (WSL (Hyper-V firewall))",
+      "Status": "Up",
+      "InterfaceDescription": "Hyper-V Virtual Ethernet Adapter #2"
+    },
+    {
+      "Name": "Ethernet",
+      "Status": "Up",
+      "InterfaceDescription": "Intel(R) I211 Gigabit Network Connection"
+    },
+    {
+      "Name": "Wi-Fi",
+      "Status": "Disconnected",
+      "InterfaceDescription": "150Mbps Wireless 802.11bgn Nano USB Adapter"
+    },
+    {
+      "Name": "vEthernet (network)",
+      "Status": "Up",
+      "InterfaceDescription": "Hyper-V Virtual Ethernet Adapter #3"
+    },
+    {
+      "Name": "vEthernet (Default Switch)",
+      "Status": "Up",
+      "InterfaceDescription": "Hyper-V Virtual Ethernet Adapter"
+    }
+  ],
+  "BackupFilesVerified": 17,
+  "Device": {
+    "Status": "OK",
+    "Class": "Net",
+    "FriendlyName": "150Mbps Wireless 802.11bgn Nano USB Adapter",
+    "InstanceId": "USB\\VID_7392&PID_7811\\REDACTED_SERIAL"
+  },
+  "Properties": [
+    {
+      "KeyName": "DEVPKEY_Device_ProblemCode",
+      "Data": 0
+    },
+    {
+      "KeyName": "DEVPKEY_Device_DriverVersion",
+      "Data": "1027.4.630.2015"
+    },
+    {
+      "KeyName": "DEVPKEY_Device_DriverInfPath",
+      "Data": "rtwlanu_oldic.inf"
+    }
+  ]
+}

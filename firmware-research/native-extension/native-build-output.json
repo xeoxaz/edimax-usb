@@ -1,0 +1,38 @@
+{
+  "profile": "native",
+  "original_sha256": "c083f2db36ef33d0ffffc979aba1d40f55fa9dc38dce50f26e0108a21c080286",
+  "image_sha256": "b6fd02341db8a5d657c865661a7eb9c63ea481f94dfc5e3a2549802c502ad0cf",
+  "image_bytes": 16276,
+  "patches": [
+    {
+      "code_address": "0x54dc",
+      "file_offset": "0x14fc",
+      "original": "5551",
+      "replacement": "7ede"
+    },
+    {
+      "code_address": "0x5137",
+      "file_offset": "0x1157",
+      "original": "c6",
+      "replacement": "96"
+    }
+  ],
+  "header_ramcodesize": {
+    "file_offset": "0xc",
+    "original": "de3e",
+    "replacement": "743f"
+  },
+  "append": {
+    "code_address": "0x7ede",
+    "file_offset": "0x3efe",
+    "code_bytes": 147,
+    "padding_bytes": 1,
+    "sha256": "8c91a616c1075c240d4cf0eec7fe68ef48a4ef39949fc7aece6e2756fe41f7eb"
+  },
+  "checksum": {
+    "file_offset": "0x3f92",
+    "little_endian": "fed5",
+    "xor16": 0
+  },
+  "hardware_approved": false
+}

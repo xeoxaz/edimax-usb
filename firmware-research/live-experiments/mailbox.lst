@@ -1,0 +1,154 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Intel 8051)          Page 1
+Hexadecimal [24-Bits]
+
+
+
+                                      1 .module mailbox
+                                      2 .area HOME (ABS,CODE)
+      007EDE                          3 .org 0x7ede
+      007EDE                          4 entry:
+                                      5  ; Distinct runtime heartbeat makes stock restoration independently observable.
+      007EDE 24 96            [12]    6  add a,#0x96
+      007EE0 90 01 C4         [24]    7  mov dptr,#0x01c4
+      007EE3 F0               [24]    8  movx @dptr,a
+      007EE4 74 50            [12]    9  mov a,#0x50
+      007EE6 A3               [24]   10  inc dptr
+      007EE7 F0               [24]   11  movx @dptr,a
+      007EE8 C0 D0            [24]   12  push 0xd0
+      007EEA C0 F0            [24]   13  push 0xf0
+      007EEC 90 01 AF         [24]   14  mov dptr,#0x01af
+      007EEF E0               [24]   15  movx a,@dptr
+      007EF0 70 0F            [24]   16  jnz nonzero
+      007EF2 90 01 A0         [24]   17  mov dptr,#0x01a0
+      007EF5 74 D5            [12]   18  mov a,#0xd5
+      007EF7 F0               [24]   19  movx @dptr,a
+      007EF8 90 01 AF         [24]   20  mov dptr,#0x01af
+      007EFB 74 FD            [12]   21  mov a,#0xfd
+      007EFD F0               [24]   22  movx @dptr,a
+      007EFE 02 7F A4         [24]   23  ljmp finish
+      007F01                         24 nonzero:
+      007F01 B4 FE 02         [24]   25  cjne a,#0xfe,no_request
+      007F04 80 03            [24]   26  sjmp request
+      007F06                         27 no_request:
+      007F06 02 7F A4         [24]   28  ljmp finish
+      007F09                         29 request:
+      007F09 90 01 A0         [24]   30  mov dptr,#0x01a0
+      007F0C E0               [24]   31  movx a,@dptr
+      007F0D B4 D5 70         [24]   32  cjne a,#0xd5,badframe
+      007F10 12 7F B0         [24]   33  lcall checksum
+      007F13 70 6B            [24]   34  jnz badframe
+      007F15 90 01 A7         [24]   35  mov dptr,#0x01a7
+      007F18 E0               [24]   36  movx a,@dptr
+      007F19 F5 F0            [12]   37  mov b,a
+      007F1B 15 82            [12]   38  dec dpl
+      007F1D E0               [24]   39  movx a,@dptr
+      007F1E B4 03 18         [24]   40  cjne a,#3,notwrite
+      007F21 E5 F0            [12]   41  mov a,b
+      007F23 B4 04 5A         [24]   42  cjne a,#4,badframe
+      007F26 90 01 A2         [24]   43  mov dptr,#0x01a2
+      007F29                         44 copyout:
+      007F29 E0               [24]   45  movx a,@dptr
+      007F2A 63 82 08         [24]   46  xrl dpl,#8
+      007F2D F0               [24]   47  movx @dptr,a
+      007F2E 63 82 08         [24]   48  xrl dpl,#8
+      007F31 A3               [24]   49  inc dptr
+      007F32 E5 82            [12]   50  mov a,dpl
+      007F34 B4 A6 F2         [24]   51  cjne a,#0xa6,copyout
+      007F37 80 4F            [24]   52  sjmp success
+      007F39                         53 notwrite:
+      007F39 E5 F0            [12]   54  mov a,b
+      007F3B 70 43            [24]   55  jnz badframe
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Intel 8051)          Page 2
+Hexadecimal [24-Bits]
+
+
+
+      007F3D E0               [24]   56  movx a,@dptr
+      007F3E B4 05 0D         [24]   57  cjne a,#5,notclear
+      007F41 90 01 AA         [24]   58  mov dptr,#0x01aa
+      007F44                         59 clearloop:
+      007F44 E4               [12]   60  clr a
+      007F45 F0               [24]   61  movx @dptr,a
+      007F46 A3               [24]   62  inc dptr
+      007F47 E5 82            [12]   63  mov a,dpl
+      007F49 B4 AE F8         [24]   64  cjne a,#0xae,clearloop
+      007F4C 80 3A            [24]   65  sjmp success
+      007F4E                         66 notclear:
+      007F4E B4 02 14         [24]   67  cjne a,#2,notinfo
+      007F51 90 01 A2         [24]   68  mov dptr,#0x01a2
+      007F54 74 01            [12]   69  mov a,#1
+      007F56 F0               [24]   70  movx @dptr,a
+      007F57 A3               [24]   71  inc dptr
+      007F58 74 04            [12]   72  mov a,#4
+      007F5A F0               [24]   73  movx @dptr,a
+      007F5B A3               [24]   74  inc dptr
+      007F5C 74 58            [12]   75  mov a,#88
+      007F5E F0               [24]   76  movx @dptr,a
+      007F5F A3               [24]   77  inc dptr
+      007F60 74 02            [12]   78  mov a,#2
+      007F62 F0               [24]   79  movx @dptr,a
+      007F63 80 23            [24]   80  sjmp success
+      007F65                         81 notinfo:
+      007F65 B4 01 02         [24]   82  cjne a,#1,notping
+      007F68 80 03            [24]   83  sjmp readout
+      007F6A                         84 notping:
+      007F6A B4 04 17         [24]   85  cjne a,#4,unsupported
+      007F6D                         86 readout:
+      007F6D 90 01 AA         [24]   87  mov dptr,#0x01aa
+      007F70                         88 copyin:
+      007F70 E0               [24]   89  movx a,@dptr
+      007F71 63 82 08         [24]   90  xrl dpl,#8
+      007F74 F0               [24]   91  movx @dptr,a
+      007F75 63 82 08         [24]   92  xrl dpl,#8
+      007F78 A3               [24]   93  inc dptr
+      007F79 E5 82            [12]   94  mov a,dpl
+      007F7B B4 AE F2         [24]   95  cjne a,#0xae,copyin
+      007F7E 80 08            [24]   96  sjmp success
+      007F80                         97 badframe:
+      007F80 74 01            [12]   98  mov a,#1
+      007F82 80 05            [24]   99  sjmp respond
+      007F84                        100 unsupported:
+      007F84 74 02            [12]  101  mov a,#2
+      007F86 80 01            [24]  102  sjmp respond
+      007F88                        103 success:
+      007F88 E4               [12]  104  clr a
+      007F89                        105 respond:
+      007F89 90 01 A8         [24]  106  mov dptr,#0x01a8
+      007F8C F0               [24]  107  movx @dptr,a
+      007F8D 15 82            [12]  108  dec dpl
+      007F8F 74 04            [12]  109  mov a,#4
+      007F91 F0               [24]  110  movx @dptr,a
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Intel 8051)          Page 3
+Hexadecimal [24-Bits]
+
+
+
+      007F92 90 01 A9         [24]  111  mov dptr,#0x01a9
+      007F95 E4               [12]  112  clr a
+      007F96 F0               [24]  113  movx @dptr,a
+      007F97 12 7F B0         [24]  114  lcall checksum
+      007F9A 90 01 A9         [24]  115  mov dptr,#0x01a9
+      007F9D F0               [24]  116  movx @dptr,a
+      007F9E 90 01 AF         [24]  117  mov dptr,#0x01af
+      007FA1 74 FF            [12]  118  mov a,#0xff
+      007FA3 F0               [24]  119  movx @dptr,a
+      007FA4                        120 finishjump:
+      007FA4                        121 finish:
+      007FA4 D0 F0            [24]  122  pop 0xf0
+      007FA6 D0 D0            [24]  123  pop 0xd0
+      007FA8 90 01 C5         [24]  124  mov dptr,#0x01c5
+      007FAB 74 50            [12]  125  mov a,#0x50
+      007FAD 02 51 40         [24]  126  ljmp 0x5140
+      007FB0                        127 checksum:
+      007FB0 90 01 A0         [24]  128  mov dptr,#0x01a0
+      007FB3 75 F0 A7         [24]  129  mov b,#0xa7
+      007FB6                        130 sumloop:
+      007FB6 E0               [24]  131  movx a,@dptr
+      007FB7 65 F0            [12]  132  xrl a,b
+      007FB9 F5 F0            [12]  133  mov b,a
+      007FBB A3               [24]  134  inc dptr
+      007FBC E5 82            [12]  135  mov a,dpl
+      007FBE B4 AA F5         [24]  136  cjne a,#0xaa,sumloop
+      007FC1 E5 F0            [12]  137  mov a,b
+      007FC3 22               [24]  138  ret
+                                    139 

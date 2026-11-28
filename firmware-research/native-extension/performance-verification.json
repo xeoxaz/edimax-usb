@@ -1,0 +1,32 @@
+{
+  "stock": {
+    "bytes": 8388608,
+    "sha256": "7d212b9c884f5c77896de960ae17cc341cda43b14d6a971f34ca29ebd4badf7f",
+    "server_receive_mbps": 3.322839054613488,
+    "end_to_end_mbps": 3.2359519517934343,
+    "association_seconds": 1.771050811000002,
+    "ping_sent": 30,
+    "ping_received": 20,
+    "ping_mean_ms": 218.872,
+    "client_cpu_seconds": 1.711760828,
+    "elapsed_seconds": 28.935839497000003
+  },
+  "native": {
+    "bytes": 8388608,
+    "sha256": "7d212b9c884f5c77896de960ae17cc341cda43b14d6a971f34ca29ebd4badf7f",
+    "server_receive_mbps": 4.352217775251415,
+    "end_to_end_mbps": 4.310174049898153,
+    "association_seconds": 1.7744431710000015,
+    "ping_sent": 30,
+    "ping_received": 22,
+    "ping_mean_ms": 110.537,
+    "client_cpu_seconds": 1.734079716,
+    "elapsed_seconds": 24.76550704399999,
+    "commands_during_transfer": 200,
+    "custom_commands": 201,
+    "median_command_ms": 6.775815000011676,
+    "maximum_command_ms": 10.041716000003476
+  },
+  "scope": "One 8 MiB upload per profile with packet capture and gateway ping; no statistical performance claim",
+  "stock_restoration_verified": true
+}

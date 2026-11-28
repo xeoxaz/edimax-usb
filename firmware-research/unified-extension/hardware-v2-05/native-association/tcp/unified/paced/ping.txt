@@ -1,0 +1,39 @@
+PING 192.0.2.2 (192.0.2.2) from 192.0.2.3 wlu1: 56(84) bytes of data.
+64 bytes from 192.0.2.2: icmp_seq=1 ttl=64 time=4.07 ms
+64 bytes from 192.0.2.2: icmp_seq=2 ttl=64 time=5.37 ms
+64 bytes from 192.0.2.2: icmp_seq=3 ttl=64 time=67.0 ms
+64 bytes from 192.0.2.2: icmp_seq=4 ttl=64 time=70.8 ms
+64 bytes from 192.0.2.2: icmp_seq=6 ttl=64 time=28.3 ms
+64 bytes from 192.0.2.2: icmp_seq=7 ttl=64 time=29.3 ms
+64 bytes from 192.0.2.2: icmp_seq=8 ttl=64 time=74.9 ms
+64 bytes from 192.0.2.2: icmp_seq=10 ttl=64 time=10.5 ms
+64 bytes from 192.0.2.2: icmp_seq=11 ttl=64 time=9.08 ms
+64 bytes from 192.0.2.2: icmp_seq=15 ttl=64 time=22.0 ms
+64 bytes from 192.0.2.2: icmp_seq=16 ttl=64 time=3.10 ms
+64 bytes from 192.0.2.2: icmp_seq=19 ttl=64 time=5.07 ms
+64 bytes from 192.0.2.2: icmp_seq=20 ttl=64 time=112 ms
+64 bytes from 192.0.2.2: icmp_seq=21 ttl=64 time=78.8 ms
+64 bytes from 192.0.2.2: icmp_seq=22 ttl=64 time=123 ms
+64 bytes from 192.0.2.2: icmp_seq=23 ttl=64 time=10.2 ms
+64 bytes from 192.0.2.2: icmp_seq=24 ttl=64 time=25.5 ms
+64 bytes from 192.0.2.2: icmp_seq=25 ttl=64 time=116 ms
+64 bytes from 192.0.2.2: icmp_seq=26 ttl=64 time=113 ms
+64 bytes from 192.0.2.2: icmp_seq=27 ttl=64 time=124 ms
+64 bytes from 192.0.2.2: icmp_seq=28 ttl=64 time=108 ms
+64 bytes from 192.0.2.2: icmp_seq=31 ttl=64 time=164 ms
+64 bytes from 192.0.2.2: icmp_seq=32 ttl=64 time=20.7 ms
+64 bytes from 192.0.2.2: icmp_seq=33 ttl=64 time=89.6 ms
+64 bytes from 192.0.2.2: icmp_seq=34 ttl=64 time=155 ms
+64 bytes from 192.0.2.2: icmp_seq=35 ttl=64 time=186 ms
+64 bytes from 192.0.2.2: icmp_seq=36 ttl=64 time=19.9 ms
+64 bytes from 192.0.2.2: icmp_seq=37 ttl=64 time=244 ms
+64 bytes from 192.0.2.2: icmp_seq=38 ttl=64 time=196 ms
+64 bytes from 192.0.2.2: icmp_seq=39 ttl=64 time=168 ms
+64 bytes from 192.0.2.2: icmp_seq=40 ttl=64 time=209 ms
+64 bytes from 192.0.2.2: icmp_seq=41 ttl=64 time=141 ms
+64 bytes from 192.0.2.2: icmp_seq=42 ttl=64 time=201 ms
+64 bytes from 192.0.2.2: icmp_seq=45 ttl=64 time=108 ms
+
+--- 192.0.2.2 ping statistics ---
+45 packets transmitted, 34 received, 24.4444% packet loss, time 8856ms
+rtt min/avg/max/mdev = 3.098/89.476/244.337/70.611 ms, pipe 2

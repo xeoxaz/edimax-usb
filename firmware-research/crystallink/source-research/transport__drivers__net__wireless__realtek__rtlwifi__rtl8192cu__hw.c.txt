@@ -1,0 +1,28 @@
+Source: drivers/net/wireless/realtek/rtlwifi/rtl8192cu/hw.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+Whole source SHA256: 056a8f838800201a1620b30d2b1ac2f19ea9f126946e512343fcf9b58702b893
+Original license and attribution: see upstream source header
+
+689: static void _rtl92cu_init_wmac_setting(struct ieee80211_hw *hw)
+690: {
+691: 	u16 value16;
+692: 	u32 value32;
+693: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+694: 
+695: 	value32 = (RCR_APM | RCR_AM | RCR_ADF | RCR_AB | RCR_APPFCS |
+696: 		   RCR_APP_ICV | RCR_AMF | RCR_HTC_LOC_CTRL |
+697: 		   RCR_APP_MIC | RCR_APP_PHYSTS | RCR_ACRC32);
+698: 	rtlpriv->cfg->ops->set_hw_reg(hw, HW_VAR_RCR, (u8 *)(&value32));
+699: 	/* Accept all multicast address */
+700: 	rtl_write_dword(rtlpriv,  REG_MAR, 0xFFFFFFFF);
+701: 	rtl_write_dword(rtlpriv,  REG_MAR + 4, 0xFFFFFFFF);
+702: 	/* Accept all management frames */
+703: 	value16 = 0xFFFF;
+704: 	rtlpriv->cfg->ops->set_hw_reg(hw, HW_VAR_MGT_FILTER,
+705: 				      (u8 *)(&value16));
+706: 	/* Reject all control frame - default value is 0 */
+707: 	value16 = 0x0;
+708: 	rtlpriv->cfg->ops->set_hw_reg(hw, HW_VAR_CTRL_FILTER,
+709: 				      (u8 *)(&value16));
+710: 	/* Accept all data frames */
+

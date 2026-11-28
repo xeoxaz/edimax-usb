@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "states_compared": 5,
+  "unchanged_descriptor_names": [
+    "device",
+    "configuration",
+    "languages",
+    "string_1",
+    "string_2",
+    "string_3",
+    "device_qualifier"
+  ],
+  "interfaces": [
+    {
+      "number": 0,
+      "alternate": 0,
+      "class": 255,
+      "subclass": 255,
+      "protocol": 255
+    }
+  ],
+  "endpoints": [
+    {
+      "address": 129,
+      "attributes": 2,
+      "max_packet": 512,
+      "interval": 0
+    },
+    {
+      "address": 2,
+      "attributes": 2,
+      "max_packet": 512,
+      "interval": 0
+    },
+    {
+      "address": 3,
+      "attributes": 2,
+      "max_packet": 512,
+      "interval": 0
+    },
+    {
+      "address": 132,
+      "attributes": 3,
+      "max_packet": 64,
+      "interval": 1
+    }
+  ],
+  "states": [
+    {
+      "capture": "01-driver-bound-down.json",
+      "status": "04000300",
+      "heartbeat": "eaea"
+    },
+    {
+      "capture": "02-driver-unbound-warm.json",
+      "status": "04000300",
+      "heartbeat": "eaea"
+    },
+    {
+      "capture": "03-stock-before-interface-up.json",
+      "status": "04000300",
+      "heartbeat": "eaea"
+    },
+    {
+      "capture": "04-stock-running.json",
+      "status": "c6000300",
+      "heartbeat": "c650"
+    },
+    {
+      "capture": "05-unified-running.json",
+      "status": "c6000300",
+      "heartbeat": "9750"
+    }
+  ],
+  "unbound_hid_queries_stalled_on_wire": true,
+  "bound_hid_queries": "libusb returned IO error; no matching submission identified in an incomplete trace. Cause unverified; not evidence of device STALL.",
+  "trace_limit": "Full descriptor bytes are libusb results; USBmon independently corroborates completion length and first 32 bytes.",
+  "cold_boot_test": false,
+  "descriptor_mutability_proven": false,
+  "hid_capability_proven": false
+}

@@ -1,0 +1,133 @@
+Source: drivers/net/wireless/realtek/rtlwifi/usb.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+Whole source SHA256: 8ac431730aeec575c351b10a836e4c83b2f5af883722b89e68a77c493440e54c
+Original license and attribution: see upstream source header
+
+409: }
+410: 
+411: static void _rtl_usb_rx_process_noagg(struct ieee80211_hw *hw,
+412: 				      struct sk_buff *skb)
+413: {
+414: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+415: 	u8 *rxdesc = skb->data;
+416: 	struct ieee80211_hdr *hdr;
+417: 	bool unicast = false;
+418: 	__le16 fc;
+419: 	struct ieee80211_rx_status rx_status = {0};
+420: 	struct rtl_stats stats = {
+421: 		.signal = 0,
+422: 		.rate = 0,
+423: 	};
+424: 
+425: 	skb_pull(skb, RTL_RX_DESC_SIZE);
+426: 	rtlpriv->cfg->ops->query_rx_desc(hw, &stats, &rx_status, rxdesc, skb);
+427: 	skb_pull(skb, (stats.rx_drvinfo_size + stats.rx_bufshift));
+428: 	hdr = rtl_get_hdr(skb);
+429: 	fc = hdr->frame_control;
+430: 	if (!stats.crc) {
+431: 		memcpy(IEEE80211_SKB_RXCB(skb), &rx_status, sizeof(rx_status));
+432: 
+433: 		if (is_broadcast_ether_addr(hdr->addr1)) {
+434: 			/*TODO*/;
+435: 		} else if (is_multicast_ether_addr(hdr->addr1)) {
+436: 			/*TODO*/
+437: 		} else {
+438: 			unicast = true;
+439: 			rtlpriv->stats.rxbytesunicast +=  skb->len;
+440: 		}
+441: 
+442: 		if (ieee80211_is_data(fc)) {
+443: 			rtlpriv->cfg->ops->led_control(hw, LED_CTL_RX);
+444: 
+445: 			if (unicast)
+446: 				rtlpriv->link_info.num_rx_inperiod++;
+447: 		}
+448: 
+449: 		/* static bcn for roaming */
+450: 		rtl_beacon_statistic(hw, skb);
+451: 
+452: 		if (likely(rtl_action_proc(hw, skb, false)))
+453: 			ieee80211_rx(hw, skb);
+454: 		else
+455: 			dev_kfree_skb_any(skb);
+456: 	} else {
+457: 		dev_kfree_skb_any(skb);
+458: 	}
+459: }
+
+478: #define __RX_SKB_MAX_QUEUED	64
+479: 
+480: static void _rtl_rx_work(struct tasklet_struct *t)
+481: {
+482: 	struct rtl_usb *rtlusb = from_tasklet(rtlusb, t, rx_work_tasklet);
+483: 	struct ieee80211_hw *hw = usb_get_intfdata(rtlusb->intf);
+484: 	struct sk_buff *skb;
+485: 
+486: 	while ((skb = skb_dequeue(&rtlusb->rx_queue))) {
+487: 		if (unlikely(IS_USB_STOP(rtlusb))) {
+488: 			dev_kfree_skb_any(skb);
+489: 			continue;
+490: 		}
+491: 
+492: 		if (likely(!rtlusb->usb_rx_segregate_hdl)) {
+493: 			_rtl_usb_rx_process_noagg(hw, skb);
+494: 		} else {
+495: 			/* TO DO */
+496: 			_rtl_rx_pre_process(hw, skb);
+497: 			pr_err("rx agg not supported\n");
+498: 		}
+499: 	}
+
+538: 
+539: static void _rtl_rx_completed(struct urb *_urb)
+540: {
+541: 	struct rtl_usb *rtlusb = (struct rtl_usb *)_urb->context;
+542: 	int err = 0;
+543: 
+544: 	if (unlikely(IS_USB_STOP(rtlusb)))
+545: 		goto free;
+546: 
+547: 	if (likely(0 == _urb->status)) {
+548: 		unsigned int padding;
+549: 		struct sk_buff *skb;
+550: 		unsigned int qlen;
+551: 		unsigned int size = _urb->actual_length;
+552: 		struct ieee80211_hdr *hdr;
+553: 
+554: 		if (size < RTL_RX_DESC_SIZE + sizeof(struct ieee80211_hdr)) {
+555: 			pr_err("Too short packet from bulk IN! (len: %d)\n",
+556: 			       size);
+557: 			goto resubmit;
+558: 		}
+559: 
+560: 		qlen = skb_queue_len(&rtlusb->rx_queue);
+561: 		if (qlen >= __RX_SKB_MAX_QUEUED) {
+562: 			pr_err("Pending RX skbuff queue full! (qlen: %d)\n",
+563: 			       qlen);
+564: 			goto resubmit;
+565: 		}
+566: 
+567: 		hdr = (void *)(_urb->transfer_buffer + RTL_RX_DESC_SIZE);
+568: 		padding = _rtl_rx_get_padding(hdr, size - RTL_RX_DESC_SIZE);
+569: 
+570: 		skb = dev_alloc_skb(size + __RADIO_TAP_SIZE_RSV + padding);
+571: 		if (!skb) {
+572: 			pr_err("Can't allocate skb for bulk IN!\n");
+573: 			goto resubmit;
+574: 		}
+575: 
+576: 		_rtl_install_trx_info(rtlusb, skb, rtlusb->in_ep);
+577: 
+578: 		/* Make sure the payload data is 4 byte aligned. */
+579: 		skb_reserve(skb, padding);
+580: 
+581: 		/* reserve some space for mac80211's radiotap */
+582: 		skb_reserve(skb, __RADIO_TAP_SIZE_RSV);
+583: 
+584: 		skb_put_data(skb, _urb->transfer_buffer, size);
+585: 
+586: 		skb_queue_tail(&rtlusb->rx_queue, skb);
+587: 		tasklet_schedule(&rtlusb->rx_work_tasklet);
+588: 
+589: 		goto resubmit;
+

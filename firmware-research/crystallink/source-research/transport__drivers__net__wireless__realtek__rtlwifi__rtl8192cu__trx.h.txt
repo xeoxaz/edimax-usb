@@ -1,0 +1,43 @@
+Source: drivers/net/wireless/realtek/rtlwifi/rtl8192cu/trx.h
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+Whole source SHA256: af054e94ab79d79ad4105b873c6d44fb64f8b89275b8b2501d9063ed7378a31d
+Original license and attribution: see upstream source header
+
+70: /* macros to read various fields in RX descriptor */
+71: 
+72: /* DWORD 0 */
+73: static inline u32 get_rx_desc_pkt_len(__le32 *__rxdesc)
+74: {
+75: 	return le32_get_bits(*__rxdesc, GENMASK(13, 0));
+76: }
+77: 
+78: static inline u32 get_rx_desc_crc32(__le32 *__rxdesc)
+79: {
+80: 	return le32_get_bits(*__rxdesc, BIT(14));
+81: }
+82: 
+83: static inline u32 get_rx_desc_icv(__le32 *__rxdesc)
+84: {
+85: 	return le32_get_bits(*__rxdesc, BIT(15));
+86: }
+87: 
+88: static inline u32 get_rx_desc_drvinfo_size(__le32 *__rxdesc)
+89: {
+90: 	return le32_get_bits(*__rxdesc, GENMASK(19, 16));
+91: }
+92: 
+93: static inline u32 get_rx_desc_shift(__le32 *__rxdesc)
+94: {
+95: 	return le32_get_bits(*__rxdesc, GENMASK(25, 24));
+96: }
+97: 
+98: static inline u32 get_rx_desc_phy_status(__le32 *__rxdesc)
+99: {
+100: 	return le32_get_bits(*__rxdesc, BIT(26));
+101: }
+102: 
+103: static inline u32 get_rx_desc_swdec(__le32 *__rxdesc)
+104: {
+105: 	return le32_get_bits(*__rxdesc, BIT(27));
+106: }
+

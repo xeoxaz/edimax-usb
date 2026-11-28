@@ -1,0 +1,395 @@
+{
+  "file": "hardware/descriptors-usbmon.txt",
+  "sha256": "7f976ab37aeffa667c2e5442aba1deeb6e1c72d2a5f3042f282ca47c08feadc0",
+  "bus": 1,
+  "device_address": 2,
+  "identity_source": "Caller selection; usbmon alone does not carry VID/PID on every record",
+  "records": 18826,
+  "ignored_other_device_records": 0,
+  "malformed_records": [],
+  "capture_duration_seconds": 29.528104,
+  "timestamp_wraps": 0,
+  "endpoints": {
+    "Ci:1:002:0": {
+      "submissions": 2125,
+      "completions": 3954,
+      "submission_errors": 0,
+      "successful_completion_bytes": 11860,
+      "completion_statuses": {
+        "0": 3951,
+        "-32": 3
+      },
+      "phase_completion_statuses": {
+        "unclassified_no_measurement_window": {
+          "0": 3951,
+          "-32": 3
+        }
+      }
+    },
+    "Co:1:002:0": {
+      "submissions": 1812,
+      "completions": 5439,
+      "submission_errors": 0,
+      "successful_completion_bytes": 56106,
+      "completion_statuses": {
+        "0": 5439
+      },
+      "phase_completion_statuses": {
+        "unclassified_no_measurement_window": {
+          "0": 5439
+        }
+      }
+    },
+    "Bi:1:002:1": {
+      "submissions": 2746,
+      "completions": 2750,
+      "submission_errors": 0,
+      "successful_completion_bytes": 3041466,
+      "completion_statuses": {
+        "0": 2730,
+        "-2": 20
+      },
+      "phase_completion_statuses": {
+        "unclassified_no_measurement_window": {
+          "0": 2730,
+          "-2": 20
+        }
+      }
+    }
+  },
+  "control_submissions": {
+    "standard_get_descriptor_type_01": 5,
+    "standard_get_descriptor_type_02": 10,
+    "standard_get_descriptor_type_03": 20,
+    "standard_get_descriptor_type_06": 6,
+    "standard_get_descriptor_type_07": 5,
+    "type_80_request_08": 5,
+    "realtek_register_read": 2069,
+    "type_81_request_0a": 1,
+    "standard_get_descriptor_type_21": 1,
+    "standard_get_descriptor_type_22": 1,
+    "realtek_register_write": 1812,
+    "standard_get_descriptor_type_0a": 1,
+    "type_80_request_00": 1
+  },
+  "negative_completions_or_submission_errors": [
+    {
+      "line": 48,
+      "timestamp_us": 143190541,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Ci:1:002:0",
+      "status": -32,
+      "errno": "EPIPE",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "HID_descriptor_probe_stall",
+      "setup": {
+        "request_type": 129,
+        "request": 6,
+        "value": 8448,
+        "index": 0,
+        "length": 255
+      }
+    },
+    {
+      "line": 50,
+      "timestamp_us": 143190939,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Ci:1:002:0",
+      "status": -32,
+      "errno": "EPIPE",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "HID_descriptor_probe_stall",
+      "setup": {
+        "request_type": 129,
+        "request": 6,
+        "value": 8704,
+        "index": 0,
+        "length": 1024
+      }
+    },
+    {
+      "line": 6254,
+      "timestamp_us": 152873954,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 6255,
+      "timestamp_us": 152874763,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 6257,
+      "timestamp_us": 152875624,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 6258,
+      "timestamp_us": 152876645,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 6260,
+      "timestamp_us": 152877459,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 6261,
+      "timestamp_us": 152878572,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 12351,
+      "timestamp_us": 162708511,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Ci:1:002:0",
+      "status": -32,
+      "errno": "EPIPE",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "transfer_error",
+      "setup": {
+        "request_type": 128,
+        "request": 6,
+        "value": 2560,
+        "index": 0,
+        "length": 4
+      }
+    },
+    {
+      "line": 12388,
+      "timestamp_us": 162758605,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 12389,
+      "timestamp_us": 162759699,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 12390,
+      "timestamp_us": 162760758,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 12391,
+      "timestamp_us": 162761902,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 12392,
+      "timestamp_us": 162763086,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 12394,
+      "timestamp_us": 162763960,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 12395,
+      "timestamp_us": 162765372,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 18747,
+      "timestamp_us": 172526083,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 18748,
+      "timestamp_us": 172527423,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 18749,
+      "timestamp_us": 172528482,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 18750,
+      "timestamp_us": 172529345,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 18751,
+      "timestamp_us": 172530349,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 18752,
+      "timestamp_us": 172531349,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 18754,
+      "timestamp_us": 172532430,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    }
+  ],
+  "negative_status_counts": {
+    "-32": 3,
+    "-2": 20
+  },
+  "measurement_negative_status_count": null,
+  "unmatched_completions_or_errors": 5756,
+  "submission_tags_reused_before_completion": 295,
+  "pending_at_capture_end": 1,
+  "window": null,
+  "limitations": [
+    "usbmon observes HCD requests/completions, not an external electrical bus analyzer",
+    "Unmatched records may result from capture boundaries; they are not automatically USB errors",
+    "Payloads may be truncated to 32 bytes; lengths are URB metadata, not captured-payload lengths",
+    "Successful USB completion does not prove over-the-air Wi-Fi delivery",
+    "Post-measurement cancellation statuses are separated, not silently discarded",
+    "No observed interrupt URB does not prove the descriptor endpoint is unusable"
+  ],
+  "capture_statistics": {
+    "available": false,
+    "text_loss_verified_zero": false
+  },
+  "kernel": {
+    "available": false
+  }
+}

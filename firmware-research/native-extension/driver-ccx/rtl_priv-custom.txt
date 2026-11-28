@@ -1,0 +1,172 @@
+struct rtl_priv {
+	struct ieee80211_hw *      hw;                   /*     0     8 */
+	struct completion          firmware_loading_complete; /*     8    32 */
+
+	/* XXX last struct has 1 hole */
+
+	struct rtl_priv *          buddy_priv;           /*    40     8 */
+	struct rtl_dmsp_ctl        dmsp_ctl;             /*    48    24 */
+
+	/* XXX last struct has 1 hole */
+
+	/* --- cacheline 1 boundary (64 bytes) was 8 bytes ago --- */
+	struct rtl_locks           locks;                /*    72   144 */
+
+	/* XXX last struct has 4 bytes of padding */
+
+	/* --- cacheline 3 boundary (192 bytes) was 24 bytes ago --- */
+	struct rtl_works           works;                /*   216   840 */
+	/* --- cacheline 16 boundary (1024 bytes) was 32 bytes ago --- */
+	struct rtl_mac             mac80211 __attribute__((__aligned__(8))); /*  1056  1120 */
+
+	/* XXX last struct has 6 holes */
+
+	/* --- cacheline 34 boundary (2176 bytes) --- */
+	struct rtl_hal             rtlhal;               /*  2176   240 */
+
+	/* XXX last struct has 5 bytes of padding, 3 holes */
+
+	/* --- cacheline 37 boundary (2368 bytes) was 48 bytes ago --- */
+	struct rtl_regulatory      regd;                 /*  2416    32 */
+
+	/* XXX last struct has 2 holes */
+
+	/* --- cacheline 38 boundary (2432 bytes) was 16 bytes ago --- */
+	struct rtl_rfkill          rfkill;               /*  2448     1 */
+
+	/* XXX 7 bytes hole, try to pack */
+
+	struct rtl_io              io;                   /*  2456   120 */
+	/* --- cacheline 40 boundary (2560 bytes) was 16 bytes ago --- */
+	struct rtl_phy             phy;                  /*  2576 40800 */
+
+	/* XXX last struct has 7 holes */
+
+	/* --- cacheline 677 boundary (43328 bytes) was 48 bytes ago --- */
+	struct rtl_dm              dm;                   /* 43376  1024 */
+
+	/* XXX last struct has 7 holes */
+
+	/* --- cacheline 693 boundary (44352 bytes) was 48 bytes ago --- */
+	struct rtl_security        sec;                  /* 44400   528 */
+
+	/* XXX last struct has 2 holes */
+
+	/* --- cacheline 702 boundary (44928 bytes) --- */
+	struct rtl_efuse           efuse;                /* 44928  3280 */
+
+	/* XXX last struct has 2 bytes of padding, 4 holes */
+
+	/* --- cacheline 753 boundary (48192 bytes) was 16 bytes ago --- */
+	struct rtl_led_ctl         ledctl;               /* 48208    12 */
+
+	/* XXX last struct has 1 hole */
+	/* XXX 4 bytes hole, try to pack */
+
+	struct rtl_tx_report       tx_report;            /* 48224    48 */
+
+	/* XXX last struct has 2 holes */
+
+	/* --- cacheline 754 boundary (48256 bytes) was 16 bytes ago --- */
+	struct rtl_scan_list       scan_list;            /* 48272    24 */
+
+	/* XXX last struct has 1 hole */
+
+	struct rtl_ps_ctl          psc;                  /* 48296   160 */
+
+	/* XXX last struct has 4 bytes of padding, 7 holes */
+
+	/* --- cacheline 757 boundary (48448 bytes) was 8 bytes ago --- */
+	struct rate_adaptive       ra;                   /* 48456    84 */
+
+	/* XXX last struct has 3 bytes of padding, 3 holes */
+
+	/* --- cacheline 758 boundary (48512 bytes) was 28 bytes ago --- */
+	struct dynamic_primary_cca primarycca;           /* 48540     7 */
+
+	/* XXX 5 bytes hole, try to pack */
+
+	struct wireless_stats      stats;                /* 48552  1000 */
+
+	/* XXX last struct has 4 bytes of padding, 1 hole */
+
+	/* --- cacheline 774 boundary (49536 bytes) was 16 bytes ago --- */
+	struct rt_link_detect      link_info;            /* 49552   248 */
+
+	/* XXX last struct has 3 bytes of padding, 1 hole */
+
+	/* --- cacheline 778 boundary (49792 bytes) was 8 bytes ago --- */
+	struct false_alarm_statistics falsealm_cnt;      /* 49800    56 */
+	/* --- cacheline 779 boundary (49856 bytes) --- */
+	struct rtl_rate_priv *     rate_priv;            /* 49856     8 */
+	struct list_head           entry_list;           /* 49864    16 */
+	struct sk_buff_head        c2hcmd_queue;         /* 49880    24 */
+	struct rtl_debug           dbg;                  /* 49904    32 */
+
+	/* XXX last struct has 4 bytes of padding */
+
+	/* --- cacheline 780 boundary (49920 bytes) was 16 bytes ago --- */
+	int                        max_fw_size;          /* 49936     4 */
+
+	/* XXX 4 bytes hole, try to pack */
+
+	const struct rtl_hal_cfg  * cfg;                 /* 49944     8 */
+	const struct rtl_intf_ops  * intf_ops;           /* 49952     8 */
+	long unsigned int          status;               /* 49960     8 */
+	struct dig_t               dm_digtable;          /* 49968   120 */
+
+	/* XXX last struct has 2 holes */
+
+	/* --- cacheline 782 boundary (50048 bytes) was 40 bytes ago --- */
+	struct ps_t                dm_pstable;           /* 50088    16 */
+
+	/* XXX last struct has 1 hole */
+
+	u32                        reg_874;              /* 50104     4 */
+	u32                        reg_c70;              /* 50108     4 */
+	/* --- cacheline 783 boundary (50112 bytes) --- */
+	u32                        reg_85c;              /* 50112     4 */
+	u32                        reg_a74;              /* 50116     4 */
+	bool                       reg_init;             /* 50120     1 */
+	bool                       bt_operation_on;      /* 50121     1 */
+
+	/* XXX 6 bytes hole, try to pack */
+
+	__le32 *                   usb_data;             /* 50128     8 */
+	int                        usb_data_index;       /* 50136     4 */
+	bool                       initialized;          /* 50140     1 */
+	bool                       enter_ps;             /* 50141     1 */
+	u8                         rate_mask[5];         /* 50142     5 */
+
+	/* XXX 5 bytes hole, try to pack */
+
+	struct proxim              proximity;            /* 50152    32 */
+
+	/* XXX last struct has 1 hole */
+
+	/* --- cacheline 784 boundary (50176 bytes) was 8 bytes ago --- */
+	struct bt_coexist_info     btcoexist;            /* 50184   120 */
+
+	/* XXX last struct has 7 bytes of padding, 2 holes */
+
+	/* --- cacheline 786 boundary (50304 bytes) --- */
+	bool                       use_new_trx_flow;     /* 50304     1 */
+
+	/* XXX 7 bytes hole, try to pack */
+
+	u32 *                      curveindex_2g;        /* 50312     8 */
+	u32 *                      curveindex_5g;        /* 50320     8 */
+	struct mutex *             mutex_for_power_on_off; /* 50328     8 */
+	struct mutex *             mutex_for_hw_init;    /* 50336     8 */
+	struct wiphy_wowlan_support wowlan;              /* 50344    32 */
+	/* --- cacheline 787 boundary (50368 bytes) was 8 bytes ago --- */
+	u8                         priv[] __attribute__((__aligned__(8))); /* 50376     0 */
+
+	/* size: 50376, cachelines: 788, members: 54 */
+	/* sum members: 50338, holes: 7, sum holes: 38 */
+	/* member types with holes: 20, total: 55 */
+	/* paddings: 9, sum paddings: 36 */
+	/* forced alignments: 2 */
+	/* last cacheline: 8 bytes */
+} __attribute__((__aligned__(8)));
+

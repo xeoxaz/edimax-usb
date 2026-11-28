@@ -1,0 +1,2 @@
+# The lock includes the complete tested dependency set.
+-r requirements.lock

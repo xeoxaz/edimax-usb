@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "exit_code": 0,
+  "output": "PASS: 512 length cases, invalid magic, FD/FF idle, adjacent canaries",
+  "scope": "uCsim 8051 simulation; no hardware. Does not assert backing storage unchanged for invalid lengths. Individual serial console exchanges were not logged by this run.",
+  "image_ihex_sha256": "e45e54b4c72672815d18f882ddb3cd714517e56d771928a30ecd5aca4969500f",
+  "image_bin_sha256": "c6c9b98270387c1fa0326470698148d3adb7c9a8f8f64d48dd2300205bd216e7",
+  "script_sha256": "38f8d5d8bf8257676857ef42a48cd30e515bcfb4ec2669acd70d5c76024d5aec",
+  "time_utc": "2026-11-02T21:02:46.387116+00:00"
+}

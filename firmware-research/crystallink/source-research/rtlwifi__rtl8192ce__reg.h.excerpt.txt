@@ -1,0 +1,69 @@
+Source: drivers/net/wireless/realtek/rtlwifi/rtl8192ce/reg.h
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+SHA256 whole source: b8b622184af2741af7f2f8732194b7d9b2eb0855d3c8ae227f1b21aebab63560
+SPDX: GPL-2.0 (original source headers retained in upstream tree)
+
+Lines 650-663
+650: #define	RCR_AAP					BIT(0)
+651: #define	RCR_MXDMA_OFFSET			8
+652: #define	RCR_FIFO_OFFSET				13
+653: 
+654: #define RSV_CTRL				0x001C
+655: #define RD_CTRL					0x0524
+656: 
+657: #define REG_USB_VID				0xFE60
+658: #define REG_USB_PID				0xFE62
+659: #define REG_USB_OPTIONAL			0xFE64
+660: #define REG_USB_CHIRP_K				0xFE65
+661: #define REG_USB_PHY				0xFE66
+662: #define REG_USB_MAC_ADDR			0xFE70
+663: #define REG_USB_HRPWM				0xFE58
+
+Lines 730-742
+730: #define _80M_SSC_DIS				BIT(7)
+731: #define _80M_SSC_EN_HO				BIT(8)
+732: #define PHY_SSC_RSTB				BIT(9)
+733: #define SEC_CLK_EN				BIT(10)
+734: #define MAC_CLK_EN				BIT(11)
+735: #define SYS_CLK_EN				BIT(12)
+736: #define RING_CLK_EN				BIT(13)
+737: 
+738: #define	BOOT_FROM_EEPROM			BIT(4)
+739: #define	EEPROM_EN				BIT(5)
+740: 
+741: #define AFE_BGEN				BIT(0)
+742: #define AFE_MBEN				BIT(1)
+
+Lines 1120-1150
+1120: #define RXERR_TYPE_HT_PPDU			8
+1121: #define RXERR_TYPE_HT_FALSE_ALARM		9
+1122: #define RXERR_TYPE_HT_MPDU_TOTAL		10
+1123: #define RXERR_TYPE_HT_MPDU_OK			11
+1124: #define RXERR_TYPE_HT_MPDU_FAIL			12
+1125: #define RXERR_TYPE_RX_FULL_DROP			15
+1126: 
+1127: #define RXERR_COUNTER_MASK			0xFFFFF
+1128: #define RXERR_RPT_RST				BIT(27)
+1129: #define _RXERR_RPT_SEL(type)			((type) << 28)
+1130: 
+1131: #define	SCR_TXUSEDK				BIT(0)
+1132: #define	SCR_RXUSEDK				BIT(1)
+1133: #define	SCR_TXENCENABLE				BIT(2)
+1134: #define	SCR_RXDECENABLE				BIT(3)
+1135: #define	SCR_SKBYA2				BIT(4)
+1136: #define	SCR_NOSKMC				BIT(5)
+1137: #define SCR_TXBCUSEDK				BIT(6)
+1138: #define SCR_RXBCUSEDK				BIT(7)
+1139: 
+1140: #define USB_IS_HIGH_SPEED			0
+1141: #define USB_IS_FULL_SPEED			1
+1142: #define USB_SPEED_MASK				BIT(5)
+1143: 
+1144: #define USB_NORMAL_SIE_EP_MASK			0xF
+1145: #define USB_NORMAL_SIE_EP_SHIFT			4
+1146: 
+1147: #define USB_TEST_EP_MASK			0x30
+1148: #define USB_TEST_EP_SHIFT			4
+1149: 
+1150: #define USB_AGG_EN				BIT(3)
+

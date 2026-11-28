@@ -1,0 +1,16 @@
+{
+  "default_routes": [
+    {
+      "dst": "default",
+      "gateway": "192.0.2.1",
+      "dev": "eth0",
+      "protocol": "kernel",
+      "flags": [
+        "onlink"
+      ]
+    }
+  ],
+  "dns_sha256": "6fe953d2825f9d8f6df4e913f99500c4e58b1392e5a38746ee551fd798208070",
+  "ipv6_accept_ra": "1\n",
+  "initial_addresses": []
+}

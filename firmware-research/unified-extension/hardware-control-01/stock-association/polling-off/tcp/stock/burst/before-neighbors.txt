@@ -1,0 +1,2 @@
+exit=0
+[{"dst":"192.0.2.2","lladdr":"02:00:00:00:00:0c","state":["REACHABLE"]}]

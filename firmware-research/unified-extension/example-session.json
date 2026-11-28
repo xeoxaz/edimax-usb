@@ -1,0 +1,9 @@
+{
+  "actions": [
+    {"action": "upload", "version": 2, "hex": "020300060000080000"},
+    {"action": "run"},
+    {"action": "host-memory"},
+    {"action": "upload", "version": 2, "hex": "070000080000"},
+    {"action": "run"}
+  ]
+}

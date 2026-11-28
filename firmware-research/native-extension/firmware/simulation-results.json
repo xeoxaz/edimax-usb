@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "case": "ping",
+      "pass": true,
+      "mailbox": "4f23d5120363556677880000000000ff"
+    },
+    {
+      "case": "info",
+      "pass": true,
+      "mailbox": "4f23d5125838556677880000000000ff"
+    },
+    {
+      "case": "add",
+      "pass": true,
+      "mailbox": "4f23d5120666556677880000000000ff"
+    },
+    {
+      "case": "bad_crc",
+      "pass": true,
+      "mailbox": "4f23d6120063556677880000000000ff"
+    },
+    {
+      "case": "bad_op",
+      "pass": true,
+      "mailbox": "4f23d7120062556677880000000000ff"
+    },
+    {
+      "case": "busy_native",
+      "pass": true,
+      "mailbox": "830011223344556677880000000000ff"
+    },
+    {
+      "case": "unknown_stock_id",
+      "pass": true,
+      "mailbox": "83001122334455667788000000000000"
+    },
+    {
+      "case": "unextended_custom",
+      "pass": true,
+      "mailbox": "83001122334455667788000000000000"
+    }
+  ],
+  "ROM_model": "29d9 generic XDATA read; not an actual ROM dump",
+  "W1C_modeled": false
+}

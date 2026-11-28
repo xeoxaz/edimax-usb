@@ -1,0 +1,20 @@
+PING 192.0.2.2 (192.0.2.2) from 192.0.2.3 wlu1: 56(84) bytes of data.
+64 bytes from 192.0.2.2: icmp_seq=55 ttl=64 time=3.09 ms
+64 bytes from 192.0.2.2: icmp_seq=56 ttl=64 time=29.9 ms
+64 bytes from 192.0.2.2: icmp_seq=57 ttl=64 time=4.98 ms
+64 bytes from 192.0.2.2: icmp_seq=58 ttl=64 time=8.63 ms
+64 bytes from 192.0.2.2: icmp_seq=59 ttl=64 time=3.41 ms
+64 bytes from 192.0.2.2: icmp_seq=60 ttl=64 time=4.16 ms
+64 bytes from 192.0.2.2: icmp_seq=61 ttl=64 time=16.0 ms
+64 bytes from 192.0.2.2: icmp_seq=62 ttl=64 time=12.6 ms
+64 bytes from 192.0.2.2: icmp_seq=63 ttl=64 time=7.92 ms
+64 bytes from 192.0.2.2: icmp_seq=64 ttl=64 time=19.4 ms
+64 bytes from 192.0.2.2: icmp_seq=65 ttl=64 time=20.5 ms
+64 bytes from 192.0.2.2: icmp_seq=66 ttl=64 time=23.5 ms
+64 bytes from 192.0.2.2: icmp_seq=67 ttl=64 time=2.27 ms
+64 bytes from 192.0.2.2: icmp_seq=68 ttl=64 time=7.41 ms
+64 bytes from 192.0.2.2: icmp_seq=69 ttl=64 time=19.5 ms
+
+--- 192.0.2.2 ping statistics ---
+69 packets transmitted, 15 received, 78.2609% packet loss, time 14909ms
+rtt min/avg/max/mdev = 2.273/12.210/29.939/8.399 ms

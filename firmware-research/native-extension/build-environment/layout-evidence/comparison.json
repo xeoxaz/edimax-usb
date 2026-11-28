@@ -1,0 +1,287 @@
+[
+  {
+    "type": "net_device",
+    "field": "state",
+    "runtime": [
+      [
+        168,
+        8,
+        "long unsigned int          state;                /*   168     8 */"
+      ]
+    ],
+    "compiled": [
+      [
+        168,
+        8,
+        "long unsigned int          state;                /*   168     8 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "net_device",
+    "field": "ieee80211_ptr",
+    "runtime": [
+      [
+        992,
+        8,
+        "struct wireless_dev *      ieee80211_ptr;        /*   992     8 */"
+      ]
+    ],
+    "compiled": [
+      [
+        992,
+        8,
+        "struct wireless_dev *      ieee80211_ptr;        /*   992     8 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "wireless_dev",
+    "field": "wiphy",
+    "runtime": [
+      [
+        0,
+        8,
+        "struct wiphy *             wiphy;                /*     0     8 */"
+      ]
+    ],
+    "compiled": [
+      [
+        0,
+        8,
+        "struct wiphy *             wiphy;                /*     0     8 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "wiphy",
+    "field": "dev",
+    "runtime": [
+      [
+        384,
+        760,
+        "struct device              dev;                  /*   384   760 */"
+      ]
+    ],
+    "compiled": [
+      [
+        384,
+        760,
+        "struct device              dev __attribute__((__aligned__(8))); /*   384   760 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "device",
+    "field": "parent",
+    "runtime": [
+      [
+        64,
+        8,
+        "struct device *            parent;               /*    64     8 */"
+      ]
+    ],
+    "compiled": [
+      [
+        64,
+        8,
+        "struct device *            parent;               /*    64     8 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "device",
+    "field": "type",
+    "runtime": [
+      [
+        88,
+        8,
+        "const struct device_type  * type;                /*    88     8 */"
+      ]
+    ],
+    "compiled": [
+      [
+        88,
+        8,
+        "const struct device_type  * type;                /*    88     8 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "device",
+    "field": "driver",
+    "runtime": [
+      [
+        104,
+        8,
+        "struct device_driver *     driver;               /*   104     8 */"
+      ]
+    ],
+    "compiled": [
+      [
+        104,
+        8,
+        "struct device_driver *     driver;               /*   104     8 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "device_type",
+    "field": "name",
+    "runtime": [
+      [
+        0,
+        8,
+        "const char  *              name;                 /*     0     8 */"
+      ]
+    ],
+    "compiled": [
+      [
+        0,
+        8,
+        "const char  *              name;                 /*     0     8 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "device_driver",
+    "field": "name",
+    "runtime": [
+      [
+        0,
+        8,
+        "const char  *              name;                 /*     0     8 */"
+      ]
+    ],
+    "compiled": [
+      [
+        0,
+        8,
+        "const char  *              name;                 /*     0     8 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "usb_interface",
+    "field": "dev",
+    "runtime": [
+      [
+        80,
+        760,
+        "struct device              dev;                  /*    80   760 */"
+      ]
+    ],
+    "compiled": [
+      [
+        80,
+        760,
+        "struct device              dev __attribute__((__aligned__(8))); /*    80   760 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "usb_device",
+    "field": "dev",
+    "runtime": [
+      [
+        176,
+        760,
+        "struct device              dev;                  /*   176   760 */"
+      ]
+    ],
+    "compiled": [
+      [
+        176,
+        760,
+        "struct device              dev __attribute__((__aligned__(8))); /*   176   760 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "usb_device",
+    "field": "descriptor",
+    "runtime": [
+      [
+        936,
+        18,
+        "struct usb_device_descriptor descriptor;         /*   936    18 */"
+      ]
+    ],
+    "compiled": [
+      [
+        936,
+        18,
+        "struct usb_device_descriptor descriptor;         /*   936    18 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "usb_device_descriptor",
+    "field": "idVendor",
+    "runtime": [
+      [
+        8,
+        2,
+        "__le16                     idVendor;             /*     8     2 */"
+      ]
+    ],
+    "compiled": [
+      [
+        8,
+        2,
+        "__le16                     idVendor;             /*     8     2 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "usb_device_descriptor",
+    "field": "idProduct",
+    "runtime": [
+      [
+        10,
+        2,
+        "__le16                     idProduct;            /*    10     2 */"
+      ]
+    ],
+    "compiled": [
+      [
+        10,
+        2,
+        "__le16                     idProduct;            /*    10     2 */"
+      ]
+    ],
+    "match": true
+  },
+  {
+    "type": "usb_device_descriptor",
+    "field": "bcdDevice",
+    "runtime": [
+      [
+        12,
+        2,
+        "__le16                     bcdDevice;            /*    12     2 */"
+      ]
+    ],
+    "compiled": [
+      [
+        12,
+        2,
+        "__le16                     bcdDevice;            /*    12     2 */"
+      ]
+    ],
+    "match": true
+  }
+]

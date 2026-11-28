@@ -1,0 +1,36 @@
+{
+  "transactions": 536,
+  "malformed_or_mismatched_responses": 0,
+  "timeouts": 0,
+  "verified_mailbox_storage_bytes": 4,
+  "verified_general_sram_bytes": 0,
+  "idle_seconds": 20.000112056732178,
+  "median_ms": 2.3444060000201716,
+  "max_ms": 3.2210429999395274,
+  "sequence_wraps": 2,
+  "expected_rejections": 5,
+  "dynamic_program_execution": true,
+  "execution_kind": "one ADD8 bytecode instruction; no native runtime code upload",
+  "program_results": [
+    {
+      "program": "01020300",
+      "result": "05000000"
+    },
+    {
+      "program": "01fa0c00",
+      "result": "06000000"
+    },
+    {
+      "program": "01ffff00",
+      "result": "fe000000"
+    },
+    {
+      "program": "017f8000",
+      "result": "ff000000"
+    },
+    {
+      "program": "011d49ff",
+      "result": "66000000"
+    }
+  ]
+}

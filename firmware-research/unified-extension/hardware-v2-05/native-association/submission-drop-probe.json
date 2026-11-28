@@ -1,0 +1,8 @@
+{
+  "suppression": "one request omitted on host; no device-side fault injected",
+  "dropped_request": "069f090730",
+  "result": 16,
+  "quarantined_nonce": 159,
+  "started": 1793671566.4220257,
+  "finished": 1793671568.6793797
+}

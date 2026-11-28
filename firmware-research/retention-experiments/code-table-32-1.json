@@ -1,0 +1,11 @@
+{
+  "name": "code-table-32-1",
+  "size": 32,
+  "seed": 1,
+  "entry": "0x7ede",
+  "table": "0x7f05",
+  "bytes": 16200,
+  "sha256": "4017f94078c6f6ad39770b74bbd78d28f881ff35f25aa5a42d0ba5d1c297688c",
+  "pattern": "78c10a539ce52e77c009529be42d76bf08519ae32c75be075099e22b74bd064f",
+  "scope": "Loader-initialized CODE constants; not runtime writable data RAM"
+}

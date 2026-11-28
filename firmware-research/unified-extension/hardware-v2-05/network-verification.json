@@ -1,0 +1,213 @@
+{
+  "stock": {
+    "association_seconds": 1.7672563769999954,
+    "mixed_seconds": 120.24847757699999,
+    "mixed_ping": {
+      "sent": 600,
+      "received": 600,
+      "loss_percent": 0.0,
+      "rtt_mean_ms": 12.321
+    },
+    "reconnect_wpa_seconds": 1.5761594639999998,
+    "reconnect_ipv4_seconds": 7.412716431999996,
+    "reconnected_ping": {
+      "sent": 20,
+      "received": 20,
+      "loss_percent": 0.0,
+      "rtt_mean_ms": 20.971
+    },
+    "cpu_seconds": 7.342296554,
+    "elapsed_seconds": 153.371933895,
+    "tcp": {
+      "burst": {
+        "receiver_mbps": 3.4122693595420164,
+        "client_elapsed": 5.194660607999992,
+        "bytes": 2097152,
+        "sha256": "91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938",
+        "program_callbacks": 0,
+        "ping": {
+          "sent": 26,
+          "received": 19,
+          "loss_percent": 26.9231,
+          "rtt_mean_ms": 92.988
+        },
+        "station_before": {
+          "tx packets": 37,
+          "rx packets": 192,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 3,
+          "beacon loss": 0,
+          "signal_dbm": -30
+        },
+        "station_after": {
+          "tx packets": 1535,
+          "rx packets": 568,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 37,
+          "beacon loss": 0,
+          "signal_dbm": -36
+        },
+        "station_delta": {
+          "tx packets": 1498,
+          "rx packets": 376,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 34,
+          "beacon loss": 0
+        }
+      },
+      "paced": {
+        "receiver_mbps": 1.979892098515231,
+        "client_elapsed": 8.562495070000011,
+        "bytes": 2097152,
+        "sha256": "91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938",
+        "program_callbacks": 0,
+        "ping": {
+          "sent": 43,
+          "received": 41,
+          "loss_percent": 4.65116,
+          "rtt_mean_ms": 60.379
+        },
+        "station_before": {
+          "tx packets": 1535,
+          "rx packets": 568,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 37,
+          "beacon loss": 0,
+          "signal_dbm": -36
+        },
+        "station_after": {
+          "tx packets": 3063,
+          "rx packets": 982,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 68,
+          "beacon loss": 0,
+          "signal_dbm": -29
+        },
+        "station_delta": {
+          "tx packets": 1528,
+          "rx packets": 414,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 31,
+          "beacon loss": 0
+        }
+      }
+    }
+  },
+  "native": {
+    "association_seconds": 4.045943302000012,
+    "mixed_seconds": 121.68620324400001,
+    "mixed_ping": {
+      "sent": 600,
+      "received": 550,
+      "loss_percent": 8.33333,
+      "rtt_mean_ms": 11.113
+    },
+    "reconnect_wpa_seconds": 1.5878065140000217,
+    "reconnect_ipv4_seconds": 7.67543394300003,
+    "reconnected_ping": {
+      "sent": 20,
+      "received": 20,
+      "loss_percent": 0.0,
+      "rtt_mean_ms": 21.141
+    },
+    "cpu_seconds": 8.728843427,
+    "elapsed_seconds": 158.900841272,
+    "tcp": {
+      "burst": {
+        "receiver_mbps": 3.813219516570896,
+        "client_elapsed": 4.741176983000003,
+        "bytes": 2097152,
+        "sha256": "91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938",
+        "program_callbacks": 44,
+        "ping": {
+          "sent": 25,
+          "received": 19,
+          "loss_percent": 24.0,
+          "rtt_mean_ms": 98.157
+        },
+        "station_before": {
+          "tx packets": 37,
+          "rx packets": 230,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 4,
+          "beacon loss": 0,
+          "signal_dbm": -31
+        },
+        "station_after": {
+          "tx packets": 1518,
+          "rx packets": 598,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 102,
+          "beacon loss": 0,
+          "signal_dbm": -29
+        },
+        "station_delta": {
+          "tx packets": 1481,
+          "rx packets": 368,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 98,
+          "beacon loss": 0
+        }
+      },
+      "paced": {
+        "receiver_mbps": 1.923762095901738,
+        "client_elapsed": 8.96617944999997,
+        "bytes": 2097152,
+        "sha256": "91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938",
+        "program_callbacks": 83,
+        "ping": {
+          "sent": 45,
+          "received": 34,
+          "loss_percent": 24.4444,
+          "rtt_mean_ms": 89.476
+        },
+        "station_before": {
+          "tx packets": 1518,
+          "rx packets": 598,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 102,
+          "beacon loss": 0,
+          "signal_dbm": -29
+        },
+        "station_after": {
+          "tx packets": 3043,
+          "rx packets": 1133,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 231,
+          "beacon loss": 0,
+          "signal_dbm": -29
+        },
+        "station_delta": {
+          "tx packets": 1525,
+          "rx packets": 535,
+          "tx retries": 0,
+          "tx failed": 0,
+          "rx drop misc": 129,
+          "beacon loss": 0
+        }
+      }
+    },
+    "transactions": 882,
+    "program_replacements": 347,
+    "median_command_ms": 7.56438899998102,
+    "maximum_command_ms": 11.201735000014423,
+    "host_retention_idle_seconds": 20,
+    "host_memory_bytes": 16,
+    "adapter_sram_bytes": 0
+  },
+  "scope": "One paired two-minute mixed workload, reconnection and four 2MiB uploads; no causal or production-stability claim",
+  "tx_counter_limit": "This rtlwifi USB completion path sets ACK status; zero retries/failures do not prove RF cleanliness",
+  "server_directory": "throughput-host-475ccc0285114b2ea2610cf6a3a36c9c",
+  "supervisor_exit_observation": "Supervisor reported an unavailable/blank ExitCode; four receiver records, payload hashes, empty stderr and endpoint cleanup verified separately"
+}

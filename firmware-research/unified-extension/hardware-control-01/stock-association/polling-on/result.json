@@ -1,0 +1,7 @@
+{
+  "polling": true,
+  "time": 1793670307.8567483,
+  "idle_ping_exit": 1,
+  "error": "No DHCP router for wlu1",
+  "error_type": "RuntimeError"
+}

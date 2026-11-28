@@ -1,0 +1,48 @@
+--- a/rtl8192cu/trx.c
++++ b/rtl8192cu/trx.c
+@@ -14,6 +14,26 @@
+ #include "trx.h"
+ #include "../rtl8192c/fw_common.h"
+ 
++/* Explicitly armed, single descriptor-only CCX experiment. */
++static atomic_t edimax_report_armed = ATOMIC_INIT(0);
++static int edimax_report_set(const char *value, const struct kernel_param *kp)
++{
++ bool arm;
++ int ret = kstrtobool(value, &arm);
++ if (ret) return ret;
++ atomic_set(&edimax_report_armed, arm);
++ return 0;
++}
++static int edimax_report_get(char *buffer, const struct kernel_param *kp)
++{
++ return sysfs_emit(buffer, "%d\n", atomic_read(&edimax_report_armed));
++}
++static const struct kernel_param_ops edimax_report_ops = {
++ .set = edimax_report_set, .get = edimax_report_get,
++};
++module_param_cb(edimax_report_once, &edimax_report_ops, NULL, 0600);
++MODULE_PARM_DESC(edimax_report_once, "Arm a single Edimax unicast data CCX report");
++
+ static int configvertoutep(struct ieee80211_hw *hw)
+ {
+ 	u8 ep_cfg, txqsele;
+@@ -605,6 +625,18 @@
+ 	if (is_multicast_ether_addr(ieee80211_get_DA(hdr)) ||
+ 	    is_broadcast_ether_addr(ieee80211_get_DA(hdr)))
+ 		set_tx_desc_bmc(txdesc, 1);
++	/* Require the exact USB device and a data-frame unicast destination. */
++	if (atomic_read(&edimax_report_armed) && ieee80211_is_data(fc) &&
++	    !is_multicast_ether_addr(ieee80211_get_DA(hdr))) {
++		struct usb_device *udev = rtl_usbdev(rtl_usbpriv(hw))->udev;
++		if (udev && le16_to_cpu(udev->descriptor.idVendor) == 0x7392 &&
++		    le16_to_cpu(udev->descriptor.idProduct) == 0x7811 &&
++		    le16_to_cpu(udev->descriptor.bcdDevice) == 0x0200 &&
++		    atomic_cmpxchg(&edimax_report_armed, 1, 0) == 1) {
++			txdesc[2] |= cpu_to_le32(BIT(19));
++			pr_info("rtl8192cu: Edimax one-shot CCX requested\n");
++		}
++	}
+ 	_rtl_fill_usb_tx_desc(txdesc);
+ 	_rtl_tx_desc_checksum(txdesc);
+ 	rtl_dbg(rtlpriv, COMP_SEND, DBG_TRACE, "==>\n");

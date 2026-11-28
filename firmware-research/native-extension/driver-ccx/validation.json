@@ -1,0 +1,55 @@
+{
+  "rtl_priv": {
+    "stock_members": 54,
+    "custom_members": 54,
+    "match": true
+  },
+  "rtl_hal": {
+    "stock_members": 71,
+    "custom_members": 71,
+    "match": true
+  },
+  "rtl_usb": {
+    "stock_members": 31,
+    "custom_members": 31,
+    "match": true
+  },
+  "rtl_usb_priv": {
+    "stock_members": 2,
+    "custom_members": 2,
+    "match": true
+  },
+  "sk_buff": {
+    "stock_members": 176,
+    "custom_members": 176,
+    "match": true
+  },
+  "usb_device": {
+    "stock_members": 65,
+    "custom_members": 65,
+    "match": true
+  },
+  "usb_device_descriptor": {
+    "stock_members": 14,
+    "custom_members": 14,
+    "match": true
+  },
+  "modversions": {
+    "count": 91,
+    "mismatches": {}
+  },
+  "stock_modversions": {
+    "count": 89,
+    "mismatches": {},
+    "additional": {
+      "sysfs_emit": "0xe783e261",
+      "kstrtobool": "0x124bad4d"
+    }
+  },
+  "descriptor_checksum": {
+    "synthetic_cases": 1000,
+    "delta": "0x0008",
+    "status": "pass"
+  },
+  "sha256": "2855d4fffea3ee53769cef7054115845fa3ba35f3f49a5ce9c7c145e7f687b56"
+}

@@ -1,0 +1,1078 @@
+{
+  "analysis_schema_version": 1,
+  "analyzer_sha256": "786d9fbfbc127ec97db60b8242a7e215fa237c626630092616f0ce9c10ac8bb4",
+  "file": "hardware/mixed-repeat-01/usbmon.txt",
+  "sha256": "596a6a45310e667281296f1740e7e58cb92bff4d5720f78c537bdb6ff53d582a",
+  "bus": 1,
+  "device_address": 2,
+  "identity_source": "Caller selection; usbmon alone does not carry VID/PID on every record",
+  "records": 127046,
+  "ignored_other_device_records": 0,
+  "malformed_records": [],
+  "capture_duration_seconds": 153.999975,
+  "timestamp_wraps": 0,
+  "endpoints": {
+    "Ci:1:002:0": {
+      "submissions": 51074,
+      "completions": 51074,
+      "submission_errors": 0,
+      "successful_completion_bytes": 60020,
+      "completion_statuses": {
+        "0": 51074
+      },
+      "phase_completion_statuses": {
+        "unclassified_no_measurement_window": {
+          "0": 51074
+        }
+      }
+    },
+    "Co:1:002:0": {
+      "submissions": 5486,
+      "completions": 5486,
+      "submission_errors": 0,
+      "successful_completion_bytes": 46451,
+      "completion_statuses": {
+        "0": 5486
+      },
+      "phase_completion_statuses": {
+        "unclassified_no_measurement_window": {
+          "0": 5486
+        }
+      }
+    },
+    "Bi:1:002:1": {
+      "submissions": 6308,
+      "completions": 6308,
+      "submission_errors": 0,
+      "successful_completion_bytes": 5798104,
+      "completion_statuses": {
+        "0": 6293,
+        "-2": 15
+      },
+      "phase_completion_statuses": {
+        "unclassified_no_measurement_window": {
+          "0": 6293,
+          "-2": 15
+        }
+      }
+    },
+    "Bo:1:002:2": {
+      "submissions": 34,
+      "completions": 34,
+      "submission_errors": 0,
+      "successful_completion_bytes": 7575,
+      "completion_statuses": {
+        "0": 34
+      },
+      "phase_completion_statuses": {
+        "unclassified_no_measurement_window": {
+          "0": 34
+        }
+      }
+    },
+    "Bo:1:002:3": {
+      "submissions": 621,
+      "completions": 621,
+      "submission_errors": 0,
+      "successful_completion_bytes": 97478,
+      "completion_statuses": {
+        "0": 621
+      },
+      "phase_completion_statuses": {
+        "unclassified_no_measurement_window": {
+          "0": 621
+        }
+      }
+    }
+  },
+  "control_submissions": {
+    "realtek_register_read": 51074,
+    "realtek_register_write": 5486
+  },
+  "negative_completions_or_submission_errors": [
+    {
+      "line": 118341,
+      "timestamp_us": 1446273910,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 118342,
+      "timestamp_us": 1446274644,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 118343,
+      "timestamp_us": 1446275413,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 118344,
+      "timestamp_us": 1446276323,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 118345,
+      "timestamp_us": 1446277127,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 118346,
+      "timestamp_us": 1446277715,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 118347,
+      "timestamp_us": 1446278571,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 118348,
+      "timestamp_us": 1446279625,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 126967,
+      "timestamp_us": 1455910384,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 126968,
+      "timestamp_us": 1455911137,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 126969,
+      "timestamp_us": 1455911892,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 126970,
+      "timestamp_us": 1455912580,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 126971,
+      "timestamp_us": 1455913405,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 126972,
+      "timestamp_us": 1455914175,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    },
+    {
+      "line": 126974,
+      "timestamp_us": 1455915065,
+      "monotonic_seconds": null,
+      "event": "C",
+      "pipe": "Bi:1:002:1",
+      "status": -2,
+      "errno": "ENOENT",
+      "phase": "unclassified_no_measurement_window",
+      "classification": "cancellation_status_not_excluded",
+      "setup": null
+    }
+  ],
+  "negative_status_counts": {
+    "-2": 15
+  },
+  "measurement_negative_status_count": null,
+  "unmatched_completions_or_errors": 0,
+  "submission_tags_reused_before_completion": 0,
+  "pending_at_capture_end": 0,
+  "receive_configuration_observations": [
+    {
+      "line": 3458,
+      "timestamp_us": 1304907288,
+      "phase": "unclassified_no_measurement_window",
+      "access": "write",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 5891,
+      "timestamp_us": 1305896931,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f0002a0e",
+      "accept_crc_error_bit8": false,
+      "accept_icv_error_bit9": true
+    },
+    {
+      "line": 5927,
+      "timestamp_us": 1305901186,
+      "phase": "unclassified_no_measurement_window",
+      "access": "write",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 6926,
+      "timestamp_us": 1307920438,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 7820,
+      "timestamp_us": 1309940674,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 9063,
+      "timestamp_us": 1311956542,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 11806,
+      "timestamp_us": 1313336658,
+      "phase": "unclassified_no_measurement_window",
+      "access": "write",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 12532,
+      "timestamp_us": 1313968536,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 14268,
+      "timestamp_us": 1315988488,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 16002,
+      "timestamp_us": 1318000352,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 17758,
+      "timestamp_us": 1320016653,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 19556,
+      "timestamp_us": 1322032741,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 21359,
+      "timestamp_us": 1324048944,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 23098,
+      "timestamp_us": 1326064838,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 24861,
+      "timestamp_us": 1328080997,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 26663,
+      "timestamp_us": 1330096606,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 28498,
+      "timestamp_us": 1332112385,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 30372,
+      "timestamp_us": 1334128490,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 32242,
+      "timestamp_us": 1336144353,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 34120,
+      "timestamp_us": 1338160521,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 35756,
+      "timestamp_us": 1340176536,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 37430,
+      "timestamp_us": 1342192776,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 39067,
+      "timestamp_us": 1344208756,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 40736,
+      "timestamp_us": 1346224462,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 42393,
+      "timestamp_us": 1348240602,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 44114,
+      "timestamp_us": 1350256441,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 45722,
+      "timestamp_us": 1352272534,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 47372,
+      "timestamp_us": 1354288627,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 48980,
+      "timestamp_us": 1356304495,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 50605,
+      "timestamp_us": 1358320608,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 52204,
+      "timestamp_us": 1360336591,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 53824,
+      "timestamp_us": 1362352424,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 55342,
+      "timestamp_us": 1364368769,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 56892,
+      "timestamp_us": 1366384537,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 58396,
+      "timestamp_us": 1368400676,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 60017,
+      "timestamp_us": 1370416648,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 61606,
+      "timestamp_us": 1372432740,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 63206,
+      "timestamp_us": 1374448687,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 64757,
+      "timestamp_us": 1376464755,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 66272,
+      "timestamp_us": 1378480471,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 67796,
+      "timestamp_us": 1380496452,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 69442,
+      "timestamp_us": 1382512536,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 71030,
+      "timestamp_us": 1384528485,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 72647,
+      "timestamp_us": 1386544639,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 74154,
+      "timestamp_us": 1388560815,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 75680,
+      "timestamp_us": 1390576667,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 77226,
+      "timestamp_us": 1392592752,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 78820,
+      "timestamp_us": 1394608649,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 80430,
+      "timestamp_us": 1396624483,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 82058,
+      "timestamp_us": 1398640575,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 83610,
+      "timestamp_us": 1400656401,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 85148,
+      "timestamp_us": 1402672424,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 86648,
+      "timestamp_us": 1404688922,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 88236,
+      "timestamp_us": 1406704635,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 89728,
+      "timestamp_us": 1408720854,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 91235,
+      "timestamp_us": 1410736660,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 92748,
+      "timestamp_us": 1412752529,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 94258,
+      "timestamp_us": 1414768489,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 95774,
+      "timestamp_us": 1416784667,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 97296,
+      "timestamp_us": 1418800620,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 98776,
+      "timestamp_us": 1420816504,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 100287,
+      "timestamp_us": 1422832684,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 101798,
+      "timestamp_us": 1424848577,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 103292,
+      "timestamp_us": 1426864411,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 104789,
+      "timestamp_us": 1428884533,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 106296,
+      "timestamp_us": 1430896640,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 107810,
+      "timestamp_us": 1432912528,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 109301,
+      "timestamp_us": 1434928573,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 110788,
+      "timestamp_us": 1436944522,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 112302,
+      "timestamp_us": 1438960579,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 113816,
+      "timestamp_us": 1440976524,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 115478,
+      "timestamp_us": 1442992683,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 117140,
+      "timestamp_us": 1445008492,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 118050,
+      "timestamp_us": 1446062036,
+      "phase": "unclassified_no_measurement_window",
+      "access": "write",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 118338,
+      "timestamp_us": 1446272774,
+      "phase": "unclassified_no_measurement_window",
+      "access": "write",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 121878,
+      "timestamp_us": 1449333894,
+      "phase": "unclassified_no_measurement_window",
+      "access": "write",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 124311,
+      "timestamp_us": 1450321663,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f0002a0e",
+      "accept_crc_error_bit8": false,
+      "accept_icv_error_bit9": true
+    },
+    {
+      "line": 124347,
+      "timestamp_us": 1450325952,
+      "phase": "unclassified_no_measurement_window",
+      "access": "write",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 125396,
+      "timestamp_us": 1452340546,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 126306,
+      "timestamp_us": 1454352846,
+      "phase": "unclassified_no_measurement_window",
+      "access": "read",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 126964,
+      "timestamp_us": 1455908971,
+      "phase": "unclassified_no_measurement_window",
+      "access": "write",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    }
+  ],
+  "rx_first_descriptor": {
+    "counts": {
+      "successful_bulk81_completions": 6293,
+      "first_descriptor_decoded": 6293,
+      "layout_consistent_first_descriptors": 6293,
+      "crc_flag_set": 4064,
+      "icv_flag_set": 0,
+      "crc_and_icv_set": 0,
+      "neither_flag_set": 2229,
+      "trailing_urb_bytes_present": 8
+    },
+    "by_phase": {
+      "unclassified_no_measurement_window": {
+        "layout_consistent_first_descriptors": 6293,
+        "crc_flag_set": 4064,
+        "icv_flag_set": 0,
+        "crc_and_icv_set": 0,
+        "neither_flag_set": 2229,
+        "trailing_urb_bytes_present": 8
+      }
+    },
+    "source": "Exact WSL kernel rtl8192cu/trx.h:71-100; usb.h RTL_RX_DESC_SIZE=24; usb.c noagg path",
+    "scope": "Successful bulk81 URB first descriptor only, length-consistency checked; no frame payload retained",
+    "limits": [
+      "CRC flag means hardware reported a receive FCS error; it is not a USB CRC failure",
+      "ICV is the descriptor integrity-check flag; it does not identify authentication root cause",
+      "No AP, destination, gateway or ping identity is inferred from truncated payload",
+      "Counts omit missing capture records, earlier hardware drops and any later aggregate frames",
+      "Counts are not total radio frame loss or a direct measure of ping loss"
+    ]
+  },
+  "window": null,
+  "limitations": [
+    "usbmon observes HCD requests/completions, not an external electrical bus analyzer",
+    "Unmatched records may result from capture boundaries; they are not automatically USB errors",
+    "Payloads may be truncated to 32 bytes; lengths are URB metadata, not captured-payload lengths",
+    "Successful USB completion does not prove over-the-air Wi-Fi delivery",
+    "Post-measurement cancellation statuses are separated, not silently discarded",
+    "No observed interrupt URB does not prove the descriptor endpoint is unusable"
+  ],
+  "capture_statistics": {
+    "available": true,
+    "before": {
+      "nreaders": 0,
+      "events": 696972,
+      "text_lost": 12164
+    },
+    "after": {
+      "nreaders": 1,
+      "events": 824018,
+      "text_lost": 12164
+    },
+    "delta": {
+      "events": 127046,
+      "text_lost": 0
+    },
+    "counter_reset_detected": false,
+    "text_loss_verified_zero": true,
+    "scope": "Bus-global text statistics; absence of loss is not hardware bus attestation"
+  },
+  "kernel": {
+    "available": false
+  },
+  "radio_correlations": {
+    "available": false
+  }
+}

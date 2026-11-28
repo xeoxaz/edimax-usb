@@ -1,0 +1,141 @@
+Source: drivers/net/wireless/realtek/rtlwifi/rtl8192c/fw_common.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+SHA256 whole source: 4f4b3e1402b3cd3449a8c753d5282efc4a44f56001287bf5b2c290fef59f42c0
+SPDX: GPL-2.0 (original source headers retained in upstream tree)
+
+Lines 14-26
+14: static void _rtl92c_enable_fw_download(struct ieee80211_hw *hw, bool enable)
+15: {
+16: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+17: 	struct rtl_hal *rtlhal = rtl_hal(rtl_priv(hw));
+18: 
+19: 	if (rtlhal->hw_type == HARDWARE_TYPE_RTL8192CU) {
+20: 		u32 value32 = rtl_read_dword(rtlpriv, REG_MCUFWDL);
+21: 
+22: 		if (enable)
+23: 			value32 |= MCUFWDL_EN;
+24: 		else
+25: 			value32 &= ~MCUFWDL_EN;
+26: 		rtl_write_dword(rtlpriv, REG_MCUFWDL, value32);
+
+Lines 49-167
+49: static void _rtl92c_write_fw(struct ieee80211_hw *hw,
+50: 			     enum version_8192c version, u8 *buffer, u32 size)
+51: {
+52: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+53: 	struct rtl_hal *rtlhal = rtl_hal(rtl_priv(hw));
+54: 	bool is_version_b;
+55: 	u8 *bufferptr = (u8 *)buffer;
+56: 
+57: 	rtl_dbg(rtlpriv, COMP_FW, DBG_TRACE, "FW size is %d bytes,\n", size);
+58: 	is_version_b = IS_NORMAL_CHIP(version);
+59: 	if (is_version_b) {
+60: 		u32 pagenums, remainsize;
+61: 		u32 page, offset;
+62: 
+63: 		if (rtlhal->hw_type == HARDWARE_TYPE_RTL8192CE)
+64: 			rtl_fill_dummy(bufferptr, &size);
+65: 
+66: 		pagenums = size / FW_8192C_PAGE_SIZE;
+67: 		remainsize = size % FW_8192C_PAGE_SIZE;
+68: 
+69: 		if (pagenums > 4)
+70: 			pr_err("Page numbers should not greater then 4\n");
+71: 
+72: 		for (page = 0; page < pagenums; page++) {
+73: 			offset = page * FW_8192C_PAGE_SIZE;
+74: 			rtl_fw_page_write(hw, page, (bufferptr + offset),
+75: 					  FW_8192C_PAGE_SIZE);
+76: 		}
+77: 
+78: 		if (remainsize) {
+79: 			offset = pagenums * FW_8192C_PAGE_SIZE;
+80: 			page = pagenums;
+81: 			rtl_fw_page_write(hw, page, (bufferptr + offset),
+82: 					  remainsize);
+83: 		}
+84: 	} else {
+85: 		rtl_fw_block_write(hw, buffer, size);
+86: 	}
+87: }
+88: 
+89: static int _rtl92c_fw_free_to_go(struct ieee80211_hw *hw)
+90: {
+91: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+92: 	int err = -EIO;
+93: 	u32 counter = 0;
+94: 	u32 value32;
+95: 
+96: 	do {
+97: 		value32 = rtl_read_dword(rtlpriv, REG_MCUFWDL);
+98: 	} while ((counter++ < FW_8192C_POLLING_TIMEOUT_COUNT) &&
+99: 		 (!(value32 & FWDL_CHKSUM_RPT)));
+100: 
+101: 	if (counter >= FW_8192C_POLLING_TIMEOUT_COUNT) {
+102: 		pr_err("chksum report fail! REG_MCUFWDL:0x%08x .\n",
+103: 		       value32);
+104: 		goto exit;
+105: 	}
+106: 	value32 = rtl_read_dword(rtlpriv, REG_MCUFWDL);
+107: 	value32 |= MCUFWDL_RDY;
+108: 	value32 &= ~WINTINI_RDY;
+109: 	rtl_write_dword(rtlpriv, REG_MCUFWDL, value32);
+110: 
+111: 	counter = 0;
+112: 
+113: 	do {
+114: 		value32 = rtl_read_dword(rtlpriv, REG_MCUFWDL);
+115: 		if (value32 & WINTINI_RDY)
+116: 			return 0;
+117: 
+118: 		mdelay(FW_8192C_POLLING_DELAY);
+119: 
+120: 	} while (counter++ < FW_8192C_POLLING_TIMEOUT_COUNT);
+121: 
+122: 	pr_err("Polling FW ready fail! REG_MCUFWDL:0x%08x.\n",
+123: 	       value32);
+124: 
+125: exit:
+126: 	return err;
+127: }
+128: 
+129: int rtl92c_download_fw(struct ieee80211_hw *hw)
+130: {
+131: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+132: 	struct rtl_hal *rtlhal = rtl_hal(rtl_priv(hw));
+133: 	struct rtlwifi_firmware_header *pfwheader;
+134: 	u8 *pfwdata;
+135: 	u32 fwsize;
+136: 	int err;
+137: 	enum version_8192c version = rtlhal->version;
+138: 
+139: 	if (!rtlhal->pfirmware)
+140: 		return 1;
+141: 
+142: 	pfwheader = (struct rtlwifi_firmware_header *)rtlhal->pfirmware;
+143: 	pfwdata = (u8 *)rtlhal->pfirmware;
+144: 	fwsize = rtlhal->fwsize;
+145: 	if (IS_FW_HEADER_EXIST(pfwheader)) {
+146: 		rtl_dbg(rtlpriv, COMP_FW, DBG_DMESG,
+147: 			"Firmware Version(%d), Signature(%#x),Size(%d)\n",
+148: 			pfwheader->version, pfwheader->signature,
+149: 			(int)sizeof(struct rtlwifi_firmware_header));
+150: 
+151: 		rtlhal->fw_version = le16_to_cpu(pfwheader->version);
+152: 		rtlhal->fw_subversion = pfwheader->subversion;
+153: 		pfwdata = pfwdata + sizeof(struct rtlwifi_firmware_header);
+154: 		fwsize = fwsize - sizeof(struct rtlwifi_firmware_header);
+155: 	}
+156: 
+157: 	_rtl92c_enable_fw_download(hw, true);
+158: 	_rtl92c_write_fw(hw, version, pfwdata, fwsize);
+159: 	_rtl92c_enable_fw_download(hw, false);
+160: 
+161: 	err = _rtl92c_fw_free_to_go(hw);
+162: 	if (err)
+163: 		pr_err("Firmware is not ready to run!\n");
+164: 
+165: 	return 0;
+166: }
+167: EXPORT_SYMBOL(rtl92c_download_fw);
+

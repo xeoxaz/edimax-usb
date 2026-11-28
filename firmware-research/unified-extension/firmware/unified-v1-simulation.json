@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "case": "ping",
+      "passed": true,
+      "response": "4f23d5120464"
+    },
+    {
+      "case": "info",
+      "passed": true,
+      "response": "4f23d5125838"
+    },
+    {
+      "case": "legacy_add_0_0",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "legacy_add_255_1",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "legacy_add_250_12",
+      "passed": true,
+      "response": "4f23d5120666"
+    },
+    {
+      "case": "legacy_add_255_255",
+      "passed": true,
+      "response": "4f23d512fe9e"
+    },
+    {
+      "case": "legacy_add_37_99",
+      "passed": true,
+      "response": "4f23d51288e8"
+    },
+    {
+      "case": "legacy_add_128_128",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "badcrc",
+      "passed": true,
+      "response": "4f23d6120063"
+    },
+    {
+      "case": "badop",
+      "passed": true,
+      "response": "4f23d7120062"
+    }
+  ],
+  "hardware_evidence": false,
+  "limitations": "ROM read/delay modeled; USB timing, W1C and full asynchronous interrupts not modeled"
+}

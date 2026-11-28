@@ -1,0 +1,175 @@
+struct wiphy {
+	struct mutex               mtx;                  /*     0    32 */
+	u8                         perm_addr[6];         /*    32     6 */
+	u8                         addr_mask[6];         /*    38     6 */
+
+	/* XXX 4 bytes hole, try to pack */
+
+	struct mac_address *       addresses;            /*    48     8 */
+	const struct ieee80211_txrx_stypes  * mgmt_stypes; /*    56     8 */
+	/* --- cacheline 1 boundary (64 bytes) --- */
+	const struct ieee80211_iface_combination  * iface_combinations; /*    64     8 */
+	int                        n_iface_combinations; /*    72     4 */
+	u16                        software_iftypes;     /*    76     2 */
+	u16                        n_addresses;          /*    78     2 */
+	u16                        interface_modes;      /*    80     2 */
+	u16                        max_acl_mac_addrs;    /*    82     2 */
+	u32                        flags;                /*    84     4 */
+	u32                        regulatory_flags;     /*    88     4 */
+	u32                        features;             /*    92     4 */
+	u8                         ext_features[9];      /*    96     9 */
+
+	/* XXX 3 bytes hole, try to pack */
+
+	u32                        ap_sme_capa;          /*   108     4 */
+	enum cfg80211_signal_type  signal_type;          /*   112     4 */
+	int                        bss_priv_size;        /*   116     4 */
+	u8                         max_scan_ssids;       /*   120     1 */
+	u8                         max_sched_scan_reqs;  /*   121     1 */
+	u8                         max_sched_scan_ssids; /*   122     1 */
+	u8                         max_match_sets;       /*   123     1 */
+	u16                        max_scan_ie_len;      /*   124     2 */
+	u16                        max_sched_scan_ie_len; /*   126     2 */
+	/* --- cacheline 2 boundary (128 bytes) --- */
+	u32                        max_sched_scan_plans; /*   128     4 */
+	u32                        max_sched_scan_plan_interval; /*   132     4 */
+	u32                        max_sched_scan_plan_iterations; /*   136     4 */
+	int                        n_cipher_suites;      /*   140     4 */
+	const u32  *               cipher_suites;        /*   144     8 */
+	int                        n_akm_suites;         /*   152     4 */
+
+	/* XXX 4 bytes hole, try to pack */
+
+	const u32  *               akm_suites;           /*   160     8 */
+	const struct wiphy_iftype_akm_suites  * iftype_akm_suites; /*   168     8 */
+	unsigned int               num_iftype_akm_suites; /*   176     4 */
+	u8                         retry_short;          /*   180     1 */
+	u8                         retry_long;           /*   181     1 */
+
+	/* XXX 2 bytes hole, try to pack */
+
+	u32                        frag_threshold;       /*   184     4 */
+	u32                        rts_threshold;        /*   188     4 */
+	/* --- cacheline 3 boundary (192 bytes) --- */
+	u8                         coverage_class;       /*   192     1 */
+	char                       fw_version[32];       /*   193    32 */
+
+	/* XXX 3 bytes hole, try to pack */
+
+	u32                        hw_version;           /*   228     4 */
+	const struct wiphy_wowlan_support  * wowlan;     /*   232     8 */
+	struct cfg80211_wowlan *   wowlan_config;        /*   240     8 */
+	u16                        max_remain_on_channel_duration; /*   248     2 */
+	u8                         max_num_pmkids;       /*   250     1 */
+
+	/* XXX 1 byte hole, try to pack */
+
+	u32                        available_antennas_tx; /*   252     4 */
+	/* --- cacheline 4 boundary (256 bytes) --- */
+	u32                        available_antennas_rx; /*   256     4 */
+	u32                        probe_resp_offload;   /*   260     4 */
+	const u8  *                extended_capabilities; /*   264     8 */
+	const u8  *                extended_capabilities_mask; /*   272     8 */
+	u8                         extended_capabilities_len; /*   280     1 */
+
+	/* XXX 7 bytes hole, try to pack */
+
+	const struct wiphy_iftype_ext_capab  * iftype_ext_capab; /*   288     8 */
+	unsigned int               num_iftype_ext_capab; /*   296     4 */
+
+	/* XXX 4 bytes hole, try to pack */
+
+	const void  *              privid;               /*   304     8 */
+	struct ieee80211_supported_band * bands[6];      /*   312    48 */
+	/* --- cacheline 5 boundary (320 bytes) was 40 bytes ago --- */
+	void                       (*reg_notifier)(struct wiphy *, struct regulatory_request *); /*   360     8 */
+	struct wiphy_radio_cfg *   radio_cfg;            /*   368     8 */
+	const struct ieee80211_regdomain  * regd;        /*   376     8 */
+	/* --- cacheline 6 boundary (384 bytes) --- */
+	struct device              dev __attribute__((__aligned__(8))); /*   384   760 */
+
+	/* XXX last struct has 1 hole, 1 bit hole */
+
+	/* --- cacheline 17 boundary (1088 bytes) was 56 bytes ago --- */
+	bool                       registered;           /*  1144     1 */
+
+	/* XXX 7 bytes hole, try to pack */
+
+	/* --- cacheline 18 boundary (1152 bytes) --- */
+	struct dentry *            debugfsdir;           /*  1152     8 */
+	const struct ieee80211_ht_cap  * ht_capa_mod_mask; /*  1160     8 */
+	const struct ieee80211_vht_cap  * vht_capa_mod_mask; /*  1168     8 */
+	struct list_head           wdev_list;            /*  1176    16 */
+	possible_net_t             _net;                 /*  1192     8 */
+	const struct iw_handler_def  * wext;             /*  1200     8 */
+	const struct wiphy_coalesce_support  * coalesce; /*  1208     8 */
+	/* --- cacheline 19 boundary (1216 bytes) --- */
+	const struct wiphy_vendor_command  * vendor_commands; /*  1216     8 */
+	const struct nl80211_vendor_cmd_info  * vendor_events; /*  1224     8 */
+	int                        n_vendor_commands;    /*  1232     4 */
+	int                        n_vendor_events;      /*  1236     4 */
+	u16                        max_ap_assoc_sta;     /*  1240     2 */
+	u8                         max_num_csa_counters; /*  1242     1 */
+
+	/* XXX 1 byte hole, try to pack */
+
+	u32                        bss_param_support;    /*  1244     4 */
+	u32                        bss_select_support;   /*  1248     4 */
+	u8                         nan_supported_bands;  /*  1252     1 */
+
+	/* XXX 3 bytes hole, try to pack */
+
+	struct wiphy_nan_capa      nan_capa;             /*  1256    12 */
+
+	/* XXX last struct has 3 bytes of padding */
+
+	u32                        txq_limit;            /*  1268     4 */
+	u32                        txq_memory_limit;     /*  1272     4 */
+	u32                        txq_quantum;          /*  1276     4 */
+	/* --- cacheline 20 boundary (1280 bytes) --- */
+	long unsigned int          tx_queue_len;         /*  1280     8 */
+	u8                         support_mbssid:1;     /*  1288: 0  1 */
+	u8                         support_only_he_mbssid:1; /*  1288: 1  1 */
+
+	/* XXX 6 bits hole, try to pack */
+	/* XXX 7 bytes hole, try to pack */
+
+	const struct cfg80211_pmsr_capabilities  * pmsr_capa; /*  1296     8 */
+	struct {
+		u64                peer;                 /*  1304     8 */
+		u64                vif;                  /*  1312     8 */
+		u8                 max_retry;            /*  1320     1 */
+	} tid_config_support;                            /*  1304    24 */
+
+	/* XXX last struct has 7 bytes of padding */
+
+	u8                         max_data_retry_count; /*  1328     1 */
+
+	/* XXX 7 bytes hole, try to pack */
+
+	const struct cfg80211_sar_capa  * sar_capa;      /*  1336     8 */
+	/* --- cacheline 21 boundary (1344 bytes) --- */
+	struct rfkill *            rfkill;               /*  1344     8 */
+	u8                         mbssid_max_interfaces; /*  1352     1 */
+	u8                         ema_max_profile_periodicity; /*  1353     1 */
+	u16                        max_num_akm_suites;   /*  1354     2 */
+	u16                        hw_timestamp_max_peers; /*  1356     2 */
+
+	/* XXX 2 bytes hole, try to pack */
+
+	int                        n_radio;              /*  1360     4 */
+
+	/* XXX 4 bytes hole, try to pack */
+
+	const struct wiphy_radio  * radio;               /*  1368     8 */
+	char                       priv[] __attribute__((__aligned__(32))); /*  1376     0 */
+
+	/* size: 1376, cachelines: 22, members: 94 */
+	/* sum members: 1316, holes: 15, sum holes: 59 */
+	/* sum bitfield members: 2 bits, bit holes: 1, sum bit holes: 6 bits */
+	/* member types with holes: 1, total: 1, bit holes: 1, total: 1 */
+	/* paddings: 2, sum paddings: 10 */
+	/* forced alignments: 2 */
+	/* last cacheline: 32 bytes */
+} __attribute__((__aligned__(32)));
+

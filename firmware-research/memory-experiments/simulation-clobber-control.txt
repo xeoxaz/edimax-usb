@@ -1,0 +1,40 @@
+uCsim, Copyright (C) 1997 Daniel Drotos.
+uCsim comes with ABSOLUTELY NO WARRANTY; for details type `show w'.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type `show c' for details.
+set memory sfr 0x81 0xc1
+set memory sfr 0xe0 1
+pc 0x5136
+step 3
+set memory sfr 0xe0 0
+step 2
+dump x0x81 SP:                  0b11000001 0xc1 '.' 193 (-63)
+0x82                      00    .
+0xe0 ACC:                 0b00000001 0x01 '.'   1
+0xe1                      00    .
+0x5136    24 c6    ADD    A,#0xc6                                    
+
+Stop at 0x00513d: (109) stepped 60 ticks
+     R0 R1 R2 R3 R4 R5 R6 R7
+     41 58 fc c9 8b bc 95 6b
+@R0 76 v  ACC= 0xc7 199 .  B= 0x00
+@R1 73 s  PSW= 0x01 CY=0 AC=0 OV=0 P=1
+SP 0xc2 -> c7 39 f7 a2 36 af e9 58
+   DPTR= 0x01c5 @DPTR= 0xfe 254 .
+0x513d    d0 e0    POP    0xe0 <ACC>                                 
+F 0x00513d
+0xe0 ACC:                 0b00000000 0x00 '.'   0
+0xe1                      00    .
+
+Stop at 0x005140: (109) stepped 48 ticks
+     R0 R1 R2 R3 R4 R5 R6 R7
+     41 58 fc c9 8b bc 95 6b
+@R0 76 v  ACC= 0xc7 199 .  B= 0x00
+@R1 73 s  PSW= 0x01 CY=0 AC=0 OV=0 P=1
+SP 0xc1 -> 39 f7 a2 36 af e9 58 2f
+   DPTR= 0x01c5 @DPTR= 0xc7 199 .
+0x5140    e5 55    MOV    A,0x55                                     
+F 0x005140
+ram 0x1c5 0x1c5
+quit
+0x01c5                      c7 .

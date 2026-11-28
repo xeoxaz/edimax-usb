@@ -1,0 +1,449 @@
+{
+  "file": "/mnt/c/Lab/edimax-usb/firmware-research/crystallink/hardware/alternating-02/trial-1-stock-usbmon.txt",
+  "sha256": "1ee3e0ec97f0f5c96fb7d2ae5758c4413be3a39c9a6d0f1fff96e9df49b108ee",
+  "bus": 1,
+  "device_address": 2,
+  "identity_source": "Caller selection; usbmon alone does not carry VID/PID on every record",
+  "records": 110398,
+  "ignored_other_device_records": 0,
+  "malformed_records": [],
+  "capture_duration_seconds": 135.132234,
+  "timestamp_wraps": 0,
+  "endpoints": {
+    "Bi:1:002:1": {
+      "submissions": 4512,
+      "completions": 4519,
+      "submission_errors": 0,
+      "successful_completion_bytes": 3912041,
+      "completion_statuses": {
+        "0": 4519
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 984
+        },
+        "measurement": {
+          "0": 3529
+        },
+        "after_measurement": {
+          "0": 6
+        }
+      }
+    },
+    "Ci:1:002:0": {
+      "submissions": 47846,
+      "completions": 47900,
+      "submission_errors": 0,
+      "successful_completion_bytes": 51955,
+      "completion_statuses": {
+        "0": 47900
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 4299
+        },
+        "measurement": {
+          "0": 43466
+        },
+        "after_measurement": {
+          "0": 135
+        }
+      }
+    },
+    "Co:1:002:0": {
+      "submissions": 2044,
+      "completions": 2193,
+      "submission_errors": 0,
+      "successful_completion_bytes": 6848,
+      "completion_statuses": {
+        "0": 2193
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 757
+        },
+        "measurement": {
+          "0": 1364
+        },
+        "after_measurement": {
+          "0": 72
+        }
+      }
+    },
+    "Bo:1:002:2": {
+      "submissions": 67,
+      "completions": 65,
+      "submission_errors": 0,
+      "successful_completion_bytes": 14650,
+      "completion_statuses": {
+        "0": 65
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 30
+        },
+        "measurement": {
+          "0": 34
+        },
+        "after_measurement": {
+          "0": 1
+        }
+      }
+    },
+    "Bo:1:002:3": {
+      "submissions": 626,
+      "completions": 626,
+      "submission_errors": 0,
+      "successful_completion_bytes": 98340,
+      "completion_statuses": {
+        "0": 626
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 11
+        },
+        "measurement": {
+          "0": 615
+        }
+      }
+    }
+  },
+  "control_submissions": {
+    "realtek_register_read": 47846,
+    "realtek_register_write": 2044
+  },
+  "negative_completions_or_submission_errors": [],
+  "negative_status_counts": {},
+  "measurement_negative_status_count": 0,
+  "unmatched_completions_or_errors": 232,
+  "submission_tags_reused_before_completion": 16,
+  "pending_at_capture_end": 8,
+  "rx_first_descriptor": {
+    "counts": {
+      "successful_bulk81_completions": 4519,
+      "first_descriptor_decoded": 4519,
+      "layout_consistent_first_descriptors": 4519,
+      "crc_flag_set": 2640,
+      "icv_flag_set": 0,
+      "crc_and_icv_set": 0,
+      "neither_flag_set": 1879,
+      "trailing_urb_bytes_present": 3
+    },
+    "by_phase": {
+      "before_measurement": {
+        "layout_consistent_first_descriptors": 984,
+        "crc_flag_set": 860,
+        "icv_flag_set": 0,
+        "crc_and_icv_set": 0,
+        "neither_flag_set": 124,
+        "trailing_urb_bytes_present": 0
+      },
+      "measurement": {
+        "layout_consistent_first_descriptors": 3529,
+        "crc_flag_set": 1780,
+        "icv_flag_set": 0,
+        "crc_and_icv_set": 0,
+        "neither_flag_set": 1749,
+        "trailing_urb_bytes_present": 3
+      },
+      "after_measurement": {
+        "layout_consistent_first_descriptors": 6,
+        "crc_flag_set": 0,
+        "icv_flag_set": 0,
+        "crc_and_icv_set": 0,
+        "neither_flag_set": 6,
+        "trailing_urb_bytes_present": 0
+      }
+    },
+    "source": "Exact WSL kernel rtl8192cu/trx.h:71-100; usb.h RTL_RX_DESC_SIZE=24; usb.c noagg path",
+    "scope": "Successful bulk81 URB first descriptor only, length-consistency checked; no frame payload retained",
+    "limits": [
+      "CRC flag means hardware reported a receive FCS error; it is not a USB CRC failure",
+      "ICV is the descriptor integrity-check flag; it does not identify authentication root cause",
+      "No AP, destination, gateway or ping identity is inferred from truncated payload",
+      "Counts omit missing capture records, earlier hardware drops and any later aggregate frames",
+      "Counts are not total radio frame loss or a direct measure of ping loss"
+    ]
+  },
+  "window": {
+    "start_seconds": 435.5099346637726,
+    "end_seconds": 558.2517743110657,
+    "anchor_seconds": 435.513160975,
+    "trial_completed": true,
+    "epoch_minus_monotonic_seconds": 1793676800.2856166,
+    "anchor_offset_spread_seconds": 1.1920928955078125e-06,
+    "method": "Telemetry epoch/monotonic pairs; measurement boundaries mapped by median offset"
+  },
+  "limitations": [
+    "usbmon observes HCD requests/completions, not an external electrical bus analyzer",
+    "Unmatched records may result from capture boundaries; they are not automatically USB errors",
+    "Payloads may be truncated to 32 bytes; lengths are URB metadata, not captured-payload lengths",
+    "Successful USB completion does not prove over-the-air Wi-Fi delivery",
+    "Post-measurement cancellation statuses are separated, not silently discarded",
+    "No observed interrupt URB does not prove the descriptor endpoint is unusable"
+  ],
+  "capture_statistics": {
+    "available": true,
+    "before": {
+      "nreaders": 0,
+      "events": 34414,
+      "text_lost": 8788
+    },
+    "after": {
+      "nreaders": 0,
+      "events": 145414,
+      "text_lost": 9390
+    },
+    "delta": {
+      "events": 111000,
+      "text_lost": 602
+    },
+    "counter_reset_detected": false,
+    "text_loss_verified_zero": false,
+    "scope": "Bus-global text statistics; absence of loss is not hardware bus attestation"
+  },
+  "kernel": {
+    "available": true,
+    "aligned": true,
+    "method": "complete_prefix",
+    "new_lines": 18,
+    "diagnostic_lines": [
+      {
+        "line": "[  487.883205] wlu1: deauthenticated from 02:00:00:00:00:01 (Reason: 34=DISASSOC_LOW_ACK)",
+        "monotonic_seconds": 487.883205,
+        "phase": "measurement"
+      },
+      {
+        "line": "[  558.333292] wlu1: deauthenticating from 02:00:00:00:00:01 by local choice (Reason: 3=DEAUTH_LEAVING)",
+        "monotonic_seconds": 558.333292,
+        "phase": "after_measurement"
+      }
+    ],
+    "scope": "Kernel messages are diagnostics; deauthentication is not automatically a USB error"
+  },
+  "radio_correlations": {
+    "available": true,
+    "recorded_replies": 379,
+    "distinct_reply_sequences": 379,
+    "missing_sequence_count": 221,
+    "missing_sequence_ranges": [
+      {
+        "first_seq": 48,
+        "last_seq": 180,
+        "missing_count": 133,
+        "preceding_reply": {
+          "epoch": 1793677245.046645,
+          "seq": 47,
+          "rtt_ms": 8.77
+        },
+        "following_reply": {
+          "epoch": 1793677272.729098,
+          "seq": 181,
+          "rtt_ms": 207.0
+        },
+        "reply_bracket_seconds": 27.682453155517578
+      },
+      {
+        "first_seq": 202,
+        "last_seq": 289,
+        "missing_count": 88,
+        "preceding_reply": {
+          "epoch": 1793677276.544747,
+          "seq": 201,
+          "rtt_ms": 3.12
+        },
+        "following_reply": {
+          "epoch": 1793677295.855076,
+          "seq": 290,
+          "rtt_ms": 9.31
+        },
+        "reply_bracket_seconds": 19.3103289604187
+      }
+    ],
+    "noncompleted_sample_spans": [
+      {
+        "first_noncompleted_sample": {
+          "epoch": 1793677289.7978427,
+          "state": "4WAY_HANDSHAKE"
+        },
+        "last_noncompleted_sample": {
+          "epoch": 1793677289.7978427,
+          "state": "4WAY_HANDSHAKE"
+        },
+        "previous_completed_sample": {
+          "epoch": 1793677287.8338706,
+          "state": "COMPLETED"
+        },
+        "next_completed_sample": {
+          "epoch": 1793677291.82224,
+          "state": "COMPLETED"
+        }
+      }
+    ],
+    "sample_state_counts": {
+      "COMPLETED": 61,
+      "4WAY_HANDSHAKE": 1
+    },
+    "station_counter_observations": {
+      "tx retries": {
+        "samples": 62,
+        "first": {
+          "epoch": 1793677235.7987769,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677357.828066,
+          "value": 0
+        },
+        "sum_observed_nondecreasing_increments": 0,
+        "decreases_or_resets": []
+      },
+      "tx failed": {
+        "samples": 62,
+        "first": {
+          "epoch": 1793677235.7987769,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677357.828066,
+          "value": 0
+        },
+        "sum_observed_nondecreasing_increments": 0,
+        "decreases_or_resets": []
+      },
+      "rx drop misc": {
+        "samples": 62,
+        "first": {
+          "epoch": 1793677235.7987769,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677357.828066,
+          "value": 125
+        },
+        "sum_observed_nondecreasing_increments": 208,
+        "decreases_or_resets": [
+          {
+            "before": {
+              "epoch": 1793677287.8338706,
+              "value": 83
+            },
+            "after": {
+              "epoch": 1793677289.7978427,
+              "value": 0
+            }
+          }
+        ]
+      },
+      "beacon loss": {
+        "samples": 62,
+        "first": {
+          "epoch": 1793677235.7987769,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677357.828066,
+          "value": 0
+        },
+        "sum_observed_nondecreasing_increments": 0,
+        "decreases_or_resets": []
+      },
+      "tx packets": {
+        "samples": 62,
+        "first": {
+          "epoch": 1793677235.7987769,
+          "value": 16
+        },
+        "last": {
+          "epoch": 1793677357.828066,
+          "value": 361
+        },
+        "sum_observed_nondecreasing_increments": 619,
+        "decreases_or_resets": [
+          {
+            "before": {
+              "epoch": 1793677287.8338706,
+              "value": 276
+            },
+            "after": {
+              "epoch": 1793677289.7978427,
+              "value": 2
+            }
+          }
+        ]
+      },
+      "rx packets": {
+        "samples": 62,
+        "first": {
+          "epoch": 1793677235.7987769,
+          "value": 170
+        },
+        "last": {
+          "epoch": 1793677357.828066,
+          "value": 1562
+        },
+        "sum_observed_nondecreasing_increments": 2532,
+        "decreases_or_resets": [
+          {
+            "before": {
+              "epoch": 1793677287.8338706,
+              "value": 1149
+            },
+            "after": {
+              "epoch": 1793677289.7978427,
+              "value": 9
+            }
+          }
+        ]
+      }
+    },
+    "measurement_deauthentication_events": [
+      {
+        "kernel_line": "[  487.883205] wlu1: deauthenticated from 02:00:00:00:00:01 (Reason: 34=DISASSOC_LOW_ACK)",
+        "monotonic_seconds": 487.883205,
+        "mapped_epoch": 1793677288.1688216,
+        "seconds_after_measurement_start": 52.37327033622739,
+        "reason": 34,
+        "local_choice": false,
+        "next_kernel_associated_seconds": 489.622372,
+        "until_next_kernel_associated_seconds": 1.739167000000009,
+        "last_reply_before": {
+          "epoch": 1793677276.544747,
+          "seq": 201,
+          "rtt_ms": 3.12
+        },
+        "first_reply_after": {
+          "epoch": 1793677295.855076,
+          "seq": 290,
+          "rtt_ms": 9.31
+        },
+        "missing_sequence_ranges_bracketing_event": [
+          {
+            "first_seq": 202,
+            "last_seq": 289,
+            "missing_count": 88,
+            "preceding_reply": {
+              "epoch": 1793677276.544747,
+              "seq": 201,
+              "rtt_ms": 3.12
+            },
+            "following_reply": {
+              "epoch": 1793677295.855076,
+              "seq": 290,
+              "rtt_ms": 9.31
+            },
+            "reply_bracket_seconds": 19.3103289604187
+          }
+        ]
+      }
+    ],
+    "limits": [
+      "Reply timestamps bound gaps; individual missing request transmission times were not captured",
+      "Two-second telemetry can miss short disconnections; kernel events supplement it",
+      "Counter decreases indicate resets/wrap/reassociation; positive increments are observations, not a complete loss count",
+      "rtl8192cu reported TX ACK/retry counters are not reliable proof of RF delivery",
+      "Correlation with AP low-ack deauthentication does not identify its underlying cause",
+      "USB/IP, mailbox polling, filesystem tracing, scheduling and RF conditions remain possible confounders"
+    ]
+  }
+}

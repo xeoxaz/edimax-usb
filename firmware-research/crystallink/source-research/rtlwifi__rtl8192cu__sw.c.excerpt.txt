@@ -1,0 +1,91 @@
+Source: drivers/net/wireless/realtek/rtlwifi/rtl8192cu/sw.c
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+SHA256 whole source: e7baea46422c1b02a8640619cfb179d57112c07942b42c84e45f62b34bf57688
+SPDX: GPL-2.0 (original source headers retained in upstream tree)
+
+Lines 27-62
+27: MODULE_FIRMWARE("rtlwifi/rtl8192cufw_A.bin");
+28: MODULE_FIRMWARE("rtlwifi/rtl8192cufw_B.bin");
+29: MODULE_FIRMWARE("rtlwifi/rtl8192cufw_TMSC.bin");
+30: 
+31: static int rtl92cu_init_sw_vars(struct ieee80211_hw *hw)
+32: {
+33: 	struct rtl_priv *rtlpriv = rtl_priv(hw);
+34: 	int err;
+35: 	char *fw_name;
+36: 
+37: 	rtlpriv->dm.dm_initialgain_enable = true;
+38: 	rtlpriv->dm.dm_flag = 0;
+39: 	rtlpriv->dm.disable_framebursting = false;
+40: 	rtlpriv->dm.thermalvalue = 0;
+41: 
+42: 	/* for firmware buf */
+43: 	rtlpriv->rtlhal.pfirmware = kmalloc(0x4000, GFP_KERNEL);
+44: 	if (!rtlpriv->rtlhal.pfirmware) {
+45: 		pr_err("Can't alloc buffer for fw\n");
+46: 		return 1;
+47: 	}
+48: 	if (IS_VENDOR_UMC_A_CUT(rtlpriv->rtlhal.version) &&
+49: 	    !IS_92C_SERIAL(rtlpriv->rtlhal.version)) {
+50: 		fw_name = "rtlwifi/rtl8192cufw_A.bin";
+51: 	} else if (IS_81XXC_VENDOR_UMC_B_CUT(rtlpriv->rtlhal.version)) {
+52: 		fw_name = "rtlwifi/rtl8192cufw_B.bin";
+53: 	} else {
+54: 		fw_name = "rtlwifi/rtl8192cufw_TMSC.bin";
+55: 	}
+56: 	pr_info("Loading firmware %s\n", fw_name);
+57: 	rtlpriv->max_fw_size = 0x4000;
+58: 	err = request_firmware_nowait(THIS_MODULE, 1,
+59: 				      fw_name, rtlpriv->io.dev,
+60: 				      GFP_KERNEL, hw, rtl_fw_cb);
+61: 	if (err) {
+62: 		kfree(rtlpriv->rtlhal.pfirmware);
+
+Lines 77-122
+77: 
+78: /* get bt coexist status */
+79: static bool rtl92cu_get_btc_status(void)
+80: {
+81: 	return false;
+82: }
+83: 
+84: static const struct rtl_hal_ops rtl8192cu_hal_ops = {
+85: 	.init_sw_vars = rtl92cu_init_sw_vars,
+86: 	.deinit_sw_vars = rtl92cu_deinit_sw_vars,
+87: 	.read_chip_version = rtl92c_read_chip_version,
+88: 	.read_eeprom_info = rtl92cu_read_eeprom_info,
+89: 	.enable_interrupt = rtl92c_enable_interrupt,
+90: 	.disable_interrupt = rtl92c_disable_interrupt,
+91: 	.hw_init = rtl92cu_hw_init,
+92: 	.hw_disable = rtl92cu_card_disable,
+93: 	.set_network_type = rtl92cu_set_network_type,
+94: 	.set_chk_bssid = rtl92cu_set_check_bssid,
+95: 	.set_qos = rtl92c_set_qos,
+96: 	.set_bcn_reg = rtl92cu_set_beacon_related_registers,
+97: 	.set_bcn_intv = rtl92cu_set_beacon_interval,
+98: 	.update_interrupt_mask = rtl92cu_update_interrupt_mask,
+99: 	.get_hw_reg = rtl92cu_get_hw_reg,
+100: 	.set_hw_reg = rtl92cu_set_hw_reg,
+101: 	.update_rate_tbl = rtl92cu_update_hal_rate_tbl,
+102: 	.fill_tx_desc = rtl92cu_tx_fill_desc,
+103: 	.fill_tx_cmddesc = rtl92cu_tx_fill_cmddesc,
+104: 	.query_rx_desc = rtl92cu_rx_query_desc,
+105: 	.set_channel_access = rtl92cu_update_channel_access_setting,
+106: 	.radio_onoff_checking = rtl92cu_gpio_radio_on_off_checking,
+107: 	.set_bw_mode = rtl92c_phy_set_bw_mode,
+108: 	.switch_channel = rtl92c_phy_sw_chnl,
+109: 	.dm_watchdog = rtl92c_dm_watchdog,
+110: 	.scan_operation_backup = rtl_phy_scan_operation_backup,
+111: 	.set_rf_power_state = rtl92cu_phy_set_rf_power_state,
+112: 	.led_control = rtl92cu_led_control,
+113: 	.enable_hw_sec = rtl92cu_enable_hw_security_config,
+114: 	.set_key = rtl92c_set_key,
+115: 	.get_bbreg = rtl92c_phy_query_bb_reg,
+116: 	.set_bbreg = rtl92c_phy_set_bb_reg,
+117: 	.get_rfreg = rtl92cu_phy_query_rf_reg,
+118: 	.set_rfreg = rtl92cu_phy_set_rf_reg,
+119: 	.phy_rf6052_config = rtl92cu_phy_rf6052_config,
+120: 	.phy_rf6052_set_cck_txpower = rtl92cu_phy_rf6052_set_cck_txpower,
+121: 	.phy_rf6052_set_ofdm_txpower = rtl92cu_phy_rf6052_set_ofdm_txpower,
+122: 	.config_bb_with_headerfile = _rtl92cu_phy_config_bb_with_headerfile,
+

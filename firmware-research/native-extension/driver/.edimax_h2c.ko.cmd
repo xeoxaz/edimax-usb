@@ -1,0 +1,1 @@
+savedcmd_edimax_h2c.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /root/edimax-native-build/linux/scripts/module.lds -o edimax_h2c.ko edimax_h2c.o edimax_h2c.mod.o .module-common.o

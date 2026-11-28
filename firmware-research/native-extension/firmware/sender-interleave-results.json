@@ -1,0 +1,7 @@
+{
+  "stock": "832311223344556677882b859e6fc5ff",
+  "busy": "832311223344556677882b859e6fc5ff",
+  "response": "4f24d5120363556677882b859e6fc5ff",
+  "model": "29d9 generic IRAM/XDATA read approximate; no USB, interrupts, MMIO side effects or W1C modeled",
+  "hardware_evidence": false
+}

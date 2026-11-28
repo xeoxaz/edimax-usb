@@ -1,0 +1,39 @@
+Source: drivers/net/wireless/realtek/rtlwifi/rtl8192ce/reg.h
+Commit: d504d40ab83839cb61942a812a99d183c42227b9
+Whole source SHA256: b8b622184af2741af7f2f8732194b7d9b2eb0855d3c8ae227f1b21aebab63560
+Original license and attribution: see upstream source header
+
+620: #define	STOPMGT					BIT(4)
+621: #define	STOPVO					BIT(3)
+622: #define	STOPVI					BIT(2)
+623: #define	STOPBE					BIT(1)
+624: #define	STOPBK					BIT(0)
+625: 
+626: #define	RCR_APPFCS				BIT(31)
+627: #define	RCR_APP_FCS				BIT(31)
+628: #define	RCR_APP_MIC				BIT(30)
+629: #define	RCR_APP_ICV				BIT(29)
+630: #define	RCR_APP_PHYSTS				BIT(28)
+631: #define	RCR_APP_PHYST_RXFF			BIT(28)
+632: #define	RCR_APP_BA_SSN				BIT(27)
+633: #define	RCR_ENMBID				BIT(24)
+634: #define	RCR_LSIGEN				BIT(23)
+635: #define	RCR_MFBEN				BIT(22)
+636: #define	RCR_HTC_LOC_CTRL			BIT(14)
+637: #define	RCR_AMF					BIT(13)
+638: #define	RCR_ACF					BIT(12)
+639: #define	RCR_ADF					BIT(11)
+640: #define	RCR_AICV				BIT(9)
+641: #define	RCR_ACRC32				BIT(8)
+642: #define	RCR_CBSSID_BCN				BIT(7)
+643: #define	RCR_CBSSID_DATA				BIT(6)
+644: #define	RCR_CBSSID				RCR_CBSSID_DATA
+645: #define	RCR_APWRMGT				BIT(5)
+646: #define	RCR_ADD3				BIT(4)
+647: #define	RCR_AB					BIT(3)
+648: #define	RCR_AM					BIT(2)
+649: #define	RCR_APM					BIT(1)
+650: #define	RCR_AAP					BIT(0)
+
+REG_RCR definition
+236: #define REG_RCR					0x0608

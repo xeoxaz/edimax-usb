@@ -1,0 +1,194 @@
+struct wireless_dev {
+	struct wiphy *             wiphy;                /*     0     8 */
+	enum nl80211_iftype        iftype;               /*     8     4 */
+
+	/* XXX 4 bytes hole, try to pack */
+
+	struct list_head           list;                 /*    16    16 */
+	struct net_device *        netdev;               /*    32     8 */
+	u32                        identifier;           /*    40     4 */
+
+	/* XXX 4 bytes hole, try to pack */
+
+	struct list_head           mgmt_registrations;   /*    48    16 */
+	/* --- cacheline 1 boundary (64 bytes) --- */
+	u8                         mgmt_registrations_need_update:1; /*    64: 0  1 */
+
+	/* XXX 7 bits hole, try to pack */
+
+	bool                       use_4addr;            /*    65     1 */
+	bool                       is_running;           /*    66     1 */
+	bool                       registered;           /*    67     1 */
+	bool                       registering;          /*    68     1 */
+
+	/* XXX 1 byte hole, try to pack */
+
+	u8                         address[6] __attribute__((__aligned__(2))); /*    70     6 */
+
+	/* XXX 4 bytes hole, try to pack */
+
+	struct cfg80211_conn *     conn;                 /*    80     8 */
+	struct cfg80211_cached_keys * connect_keys;      /*    88     8 */
+	enum ieee80211_bss_type    conn_bss_type;        /*    96     4 */
+	u32                        conn_owner_nlportid;  /*   100     4 */
+	struct work_struct         disconnect_wk;        /*   104    32 */
+	/* --- cacheline 2 boundary (128 bytes) was 8 bytes ago --- */
+	u8                         disconnect_bssid[6];  /*   136     6 */
+
+	/* XXX 2 bytes hole, try to pack */
+
+	struct list_head           event_list;           /*   144    16 */
+	spinlock_t                 event_lock;           /*   160     4 */
+	u8                         connected:1;          /*   164: 0  1 */
+
+	/* XXX 7 bits hole, try to pack */
+
+	bool                       ps;                   /*   165     1 */
+
+	/* XXX 2 bytes hole, try to pack */
+
+	int                        ps_timeout;           /*   168     4 */
+	u32                        ap_unexpected_nlportid; /*   172     4 */
+	u32                        owner_nlportid;       /*   176     4 */
+	bool                       nl_owner_dead;        /*   180     1 */
+
+	/* XXX 3 bytes hole, try to pack */
+
+	struct {
+		struct cfg80211_ibss_params ibss;        /*   184   176 */
+
+		/* XXX last struct has 4 bytes of padding, 2 holes */
+
+		/* --- cacheline 5 boundary (320 bytes) was 40 bytes ago --- */
+		struct cfg80211_connect_params connect;  /*   360   384 */
+
+		/* XXX last struct has 4 bytes of padding, 6 holes */
+
+		/* --- cacheline 11 boundary (704 bytes) was 40 bytes ago --- */
+		struct cfg80211_cached_keys * keys;      /*   744     8 */
+		const u8  *        ie;                   /*   752     8 */
+		size_t             ie_len;               /*   760     8 */
+		/* --- cacheline 12 boundary (768 bytes) --- */
+		u8                 bssid[6];             /*   768     6 */
+		u8                 prev_bssid[6];        /*   774     6 */
+		u8                 ssid[32];             /*   780    32 */
+		s8                 default_key;          /*   812     1 */
+		s8                 default_mgmt_key;     /*   813     1 */
+		bool               prev_bssid_valid;     /*   814     1 */
+	} wext;                                          /*   184   632 */
+
+	/* XXX last struct has 1 byte of padding */
+
+	struct wiphy_work          cqm_rssi_work;        /*   816    24 */
+	/* --- cacheline 13 boundary (832 bytes) was 8 bytes ago --- */
+	struct cfg80211_cqm_config * cqm_config;         /*   840     8 */
+	struct list_head           pmsr_list;            /*   848    16 */
+	spinlock_t                 pmsr_lock;            /*   864     4 */
+
+	/* XXX 4 bytes hole, try to pack */
+
+	struct wiphy_work          pmsr_free_wk;         /*   872    24 */
+	/* --- cacheline 14 boundary (896 bytes) --- */
+	long unsigned int          unprot_beacon_reported; /*   896     8 */
+	union {
+		struct {
+			u8         connected_addr[6] __attribute__((__aligned__(2))); /*   904     6 */
+			u8         ssid[32];             /*   910    32 */
+			u8         ssid_len;             /*   942     1 */
+		} __attribute__((__aligned__(2))) client __attribute__((__aligned__(2))); /*   904    40 */
+		struct {
+			int        beacon_interval;      /*   904     4 */
+
+			/* XXX 4 bytes hole, try to pack */
+
+			struct cfg80211_chan_def preset_chandef; /*   912    40 */
+
+			/* XXX last struct has 7 bytes of padding */
+
+			struct cfg80211_chan_def chandef; /*   952    40 */
+
+			/* XXX last struct has 7 bytes of padding */
+
+			/* --- cacheline 15 boundary (960 bytes) was 32 bytes ago --- */
+			u8         id[32];               /*   992    32 */
+			/* --- cacheline 16 boundary (1024 bytes) --- */
+			u8         id_len;               /*  1024     1 */
+			u8         id_up_len;            /*  1025     1 */
+		} mesh;                                  /*   904   128 */
+		struct {
+			struct cfg80211_chan_def preset_chandef; /*   904    40 */
+
+			/* XXX last struct has 7 bytes of padding */
+
+			u8         ssid[32];             /*   944    32 */
+			/* --- cacheline 15 boundary (960 bytes) was 16 bytes ago --- */
+			u8         ssid_len;             /*   976     1 */
+		} ap;                                    /*   904    80 */
+		struct {
+			struct cfg80211_internal_bss * current_bss; /*   904     8 */
+			struct cfg80211_chan_def chandef; /*   912    40 */
+
+			/* XXX last struct has 7 bytes of padding */
+
+			int        beacon_interval;      /*   952     4 */
+			u8         ssid[32];             /*   956    32 */
+			/* --- cacheline 15 boundary (960 bytes) was 28 bytes ago --- */
+			u8         ssid_len;             /*   988     1 */
+		} ibss;                                  /*   904    88 */
+		struct {
+			struct cfg80211_chan_def chandef; /*   904    40 */
+
+			/* XXX last struct has 7 bytes of padding */
+		} ocb;                                   /*   904    40 */
+		struct {
+			u8         cluster_id[6] __attribute__((__aligned__(2))); /*   904     6 */
+			u8         n_channels;           /*   910     1 */
+
+			/* XXX 1 byte hole, try to pack */
+
+			struct cfg80211_chan_def * chandefs; /*   912     8 */
+			bool       sched_update_pending; /*   920     1 */
+		} __attribute__((__aligned__(8))) nan __attribute__((__aligned__(8)));   /*   904    24 */
+	} u __attribute__((__aligned__(8)));             /*   904   128 */
+	/* --- cacheline 16 boundary (1024 bytes) was 8 bytes ago --- */
+	struct {
+		u8                 addr[6] __attribute__((__aligned__(2))); /*  1032     6 */
+
+		/* XXX 2 bytes hole, try to pack */
+
+		union {
+			struct {
+				unsigned int beacon_interval; /*  1040     4 */
+
+				/* XXX 4 bytes hole, try to pack */
+
+				struct cfg80211_chan_def chandef; /*  1048    40 */
+
+				/* XXX last struct has 7 bytes of padding */
+			} ap;                            /*  1040    48 */
+			struct {
+				struct cfg80211_internal_bss * current_bss; /*  1040     8 */
+			} client;                        /*  1040     8 */
+		};                                       /*  1040    48 */
+		/* --- cacheline 17 boundary (1088 bytes) --- */
+		bool               cac_started;          /*  1088     1 */
+
+		/* XXX 7 bytes hole, try to pack */
+
+		long unsigned int  cac_start_time;       /*  1096     8 */
+		unsigned int       cac_time_ms;          /*  1104     4 */
+	} links __attribute__((__aligned__(8)))[15] __attribute__((__aligned__(8))); /*  1032  1200 */
+	/* --- cacheline 34 boundary (2176 bytes) was 56 bytes ago --- */
+	u16                        valid_links;          /*  2232     2 */
+
+	/* XXX 2 bytes hole, try to pack */
+
+	u32                        radio_mask;           /*  2236     4 */
+
+	/* size: 2240, cachelines: 35, members: 37 */
+	/* sum members: 2212, holes: 9, sum holes: 26 */
+	/* sum bitfield members: 2 bits, bit holes: 2, sum bit holes: 14 bits */
+	/* paddings: 1, sum paddings: 1 */
+	/* forced alignments: 3, forced holes: 1, sum forced holes: 1 */
+} __attribute__((__aligned__(8)));
+

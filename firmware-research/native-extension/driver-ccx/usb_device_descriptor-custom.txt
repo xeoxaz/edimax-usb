@@ -1,0 +1,20 @@
+struct usb_device_descriptor {
+	__u8                       bLength;              /*     0     1 */
+	__u8                       bDescriptorType;      /*     1     1 */
+	__le16                     bcdUSB;               /*     2     2 */
+	__u8                       bDeviceClass;         /*     4     1 */
+	__u8                       bDeviceSubClass;      /*     5     1 */
+	__u8                       bDeviceProtocol;      /*     6     1 */
+	__u8                       bMaxPacketSize0;      /*     7     1 */
+	__le16                     idVendor;             /*     8     2 */
+	__le16                     idProduct;            /*    10     2 */
+	__le16                     bcdDevice;            /*    12     2 */
+	__u8                       iManufacturer;        /*    14     1 */
+	__u8                       iProduct;             /*    15     1 */
+	__u8                       iSerialNumber;        /*    16     1 */
+	__u8                       bNumConfigurations;   /*    17     1 */
+
+	/* size: 18, cachelines: 1, members: 14 */
+	/* last cacheline: 18 bytes */
+};
+

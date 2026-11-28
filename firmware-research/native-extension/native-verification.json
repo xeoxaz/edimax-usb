@@ -1,0 +1,18 @@
+{
+  "transactions": 215,
+  "h2c_requests_matched": 215,
+  "h2c_slots": {
+    "0": 54,
+    "1": 54,
+    "2": 54,
+    "3": 53
+  },
+  "c2h_response_reads_matched": 430,
+  "c2h_acks": 215,
+  "host_c2h_payload_writes": 0,
+  "native_events_observed": 0,
+  "mixed_native_custom_hardware_coexistence_verified": false,
+  "stock_sender_bytes_unchanged": true,
+  "stock_restoration_verified": true,
+  "trace_records_lost": 0
+}

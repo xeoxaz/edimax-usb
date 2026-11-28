@@ -1,0 +1,957 @@
+{
+  "analysis_schema_version": 1,
+  "analyzer_sha256": "786d9fbfbc127ec97db60b8242a7e215fa237c626630092616f0ce9c10ac8bb4",
+  "file": "/mnt/c/Lab/edimax-usb/firmware-research/crystallink/hardware/alternating-02/trial-4-patched-usbmon.txt",
+  "sha256": "486fffb6118da9359a0638c32c39440ab95a45cb6c794c2a17792dd9ab8454ba",
+  "bus": 1,
+  "device_address": 2,
+  "identity_source": "Caller selection; usbmon alone does not carry VID/PID on every record",
+  "records": 107925,
+  "ignored_other_device_records": 0,
+  "malformed_records": [],
+  "capture_duration_seconds": 134.697576,
+  "timestamp_wraps": 0,
+  "endpoints": {
+    "Bi:1:002:1": {
+      "submissions": 4780,
+      "completions": 4784,
+      "submission_errors": 0,
+      "successful_completion_bytes": 3949113,
+      "completion_statuses": {
+        "0": 4784
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 1055
+        },
+        "measurement": {
+          "0": 3723
+        },
+        "after_measurement": {
+          "0": 6
+        }
+      }
+    },
+    "Ci:1:002:0": {
+      "submissions": 47080,
+      "completions": 47093,
+      "submission_errors": 0,
+      "successful_completion_bytes": 50760,
+      "completion_statuses": {
+        "0": 47093
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 4879
+        },
+        "measurement": {
+          "0": 42097
+        },
+        "after_measurement": {
+          "0": 117
+        }
+      }
+    },
+    "Co:1:002:0": {
+      "submissions": 1404,
+      "completions": 1478,
+      "submission_errors": 0,
+      "successful_completion_bytes": 4683,
+      "completion_statuses": {
+        "0": 1478
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 763
+        },
+        "measurement": {
+          "0": 648
+        },
+        "after_measurement": {
+          "0": 67
+        }
+      }
+    },
+    "Bo:1:002:2": {
+      "submissions": 34,
+      "completions": 34,
+      "submission_errors": 0,
+      "successful_completion_bytes": 7575,
+      "completion_statuses": {
+        "0": 34
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 31
+        },
+        "measurement": {
+          "0": 2
+        },
+        "after_measurement": {
+          "0": 1
+        }
+      }
+    },
+    "Bo:1:002:3": {
+      "submissions": 619,
+      "completions": 619,
+      "submission_errors": 0,
+      "successful_completion_bytes": 97274,
+      "completion_statuses": {
+        "0": 619
+      },
+      "phase_completion_statuses": {
+        "before_measurement": {
+          "0": 12
+        },
+        "measurement": {
+          "0": 607
+        }
+      }
+    }
+  },
+  "control_submissions": {
+    "realtek_register_read": 47080,
+    "realtek_register_write": 1404
+  },
+  "negative_completions_or_submission_errors": [],
+  "negative_status_counts": {},
+  "measurement_negative_status_count": 0,
+  "unmatched_completions_or_errors": 118,
+  "submission_tags_reused_before_completion": 18,
+  "pending_at_capture_end": 9,
+  "receive_configuration_observations": [
+    {
+      "line": 533,
+      "timestamp_us": 861744455,
+      "phase": "before_measurement",
+      "access": "read",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 3183,
+      "timestamp_us": 863177712,
+      "phase": "before_measurement",
+      "access": "write",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 3817,
+      "timestamp_us": 863764607,
+      "phase": "before_measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 5579,
+      "timestamp_us": 865776524,
+      "phase": "before_measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 7299,
+      "timestamp_us": 867792432,
+      "phase": "before_measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 8943,
+      "timestamp_us": 869808503,
+      "phase": "before_measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 10594,
+      "timestamp_us": 871824757,
+      "phase": "before_measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 12319,
+      "timestamp_us": 873840807,
+      "phase": "before_measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 14050,
+      "timestamp_us": 875857006,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 15747,
+      "timestamp_us": 877872612,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 17531,
+      "timestamp_us": 879892378,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 19255,
+      "timestamp_us": 881904672,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 21073,
+      "timestamp_us": 883920611,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 22756,
+      "timestamp_us": 885940936,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 24491,
+      "timestamp_us": 887952615,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 26123,
+      "timestamp_us": 889968624,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 27749,
+      "timestamp_us": 891988497,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 29394,
+      "timestamp_us": 894000811,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 31015,
+      "timestamp_us": 896016809,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 32607,
+      "timestamp_us": 898033120,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 34195,
+      "timestamp_us": 900052565,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 35709,
+      "timestamp_us": 902064511,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 37267,
+      "timestamp_us": 904080533,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 38734,
+      "timestamp_us": 906097287,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 40265,
+      "timestamp_us": 908112858,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 41847,
+      "timestamp_us": 910128520,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 43363,
+      "timestamp_us": 912144661,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 44855,
+      "timestamp_us": 914164705,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 46350,
+      "timestamp_us": 916176674,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 47890,
+      "timestamp_us": 918192719,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 49489,
+      "timestamp_us": 920208427,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 51037,
+      "timestamp_us": 922228820,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 52444,
+      "timestamp_us": 924240766,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 53953,
+      "timestamp_us": 926260704,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 55457,
+      "timestamp_us": 928272619,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 57025,
+      "timestamp_us": 930288680,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 58581,
+      "timestamp_us": 932304491,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 60145,
+      "timestamp_us": 934320554,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 61645,
+      "timestamp_us": 936340618,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 63133,
+      "timestamp_us": 938356860,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 64659,
+      "timestamp_us": 940372929,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 66199,
+      "timestamp_us": 942384691,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 67769,
+      "timestamp_us": 944400670,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 69406,
+      "timestamp_us": 946416663,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 70971,
+      "timestamp_us": 948432374,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 72551,
+      "timestamp_us": 950448545,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 74123,
+      "timestamp_us": 952464370,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 75631,
+      "timestamp_us": 954484534,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 77254,
+      "timestamp_us": 956496601,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 78889,
+      "timestamp_us": 958512478,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 80481,
+      "timestamp_us": 960528448,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 82045,
+      "timestamp_us": 962544710,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 83603,
+      "timestamp_us": 964560778,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 85219,
+      "timestamp_us": 966576581,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 86910,
+      "timestamp_us": 968596815,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 88559,
+      "timestamp_us": 970608541,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 90092,
+      "timestamp_us": 972624750,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 91599,
+      "timestamp_us": 974644669,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 93086,
+      "timestamp_us": 976657025,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 94623,
+      "timestamp_us": 978676593,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 96155,
+      "timestamp_us": 980688679,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 97723,
+      "timestamp_us": 982704558,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 99235,
+      "timestamp_us": 984724509,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 100713,
+      "timestamp_us": 986736677,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 102207,
+      "timestamp_us": 988752588,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 103757,
+      "timestamp_us": 990768758,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 105349,
+      "timestamp_us": 992784606,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 106882,
+      "timestamp_us": 994804774,
+      "phase": "measurement",
+      "access": "read",
+      "value_hex": "f00069ce",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    },
+    {
+      "line": 107712,
+      "timestamp_us": 995851106,
+      "phase": "after_measurement",
+      "access": "write",
+      "value_hex": "f000690e",
+      "accept_crc_error_bit8": true,
+      "accept_icv_error_bit9": false
+    }
+  ],
+  "rx_first_descriptor": {
+    "counts": {
+      "successful_bulk81_completions": 4784,
+      "first_descriptor_decoded": 4784,
+      "layout_consistent_first_descriptors": 4784,
+      "crc_flag_set": 2598,
+      "icv_flag_set": 0,
+      "crc_and_icv_set": 0,
+      "neither_flag_set": 2186,
+      "trailing_urb_bytes_present": 2
+    },
+    "by_phase": {
+      "before_measurement": {
+        "layout_consistent_first_descriptors": 1055,
+        "crc_flag_set": 945,
+        "icv_flag_set": 0,
+        "crc_and_icv_set": 0,
+        "neither_flag_set": 110,
+        "trailing_urb_bytes_present": 1
+      },
+      "measurement": {
+        "layout_consistent_first_descriptors": 3723,
+        "crc_flag_set": 1653,
+        "icv_flag_set": 0,
+        "crc_and_icv_set": 0,
+        "neither_flag_set": 2070,
+        "trailing_urb_bytes_present": 1
+      },
+      "after_measurement": {
+        "layout_consistent_first_descriptors": 6,
+        "crc_flag_set": 0,
+        "icv_flag_set": 0,
+        "crc_and_icv_set": 0,
+        "neither_flag_set": 6,
+        "trailing_urb_bytes_present": 0
+      }
+    },
+    "source": "Exact WSL kernel rtl8192cu/trx.h:71-100; usb.h RTL_RX_DESC_SIZE=24; usb.c noagg path",
+    "scope": "Successful bulk81 URB first descriptor only, length-consistency checked; no frame payload retained",
+    "limits": [
+      "CRC flag means hardware reported a receive FCS error; it is not a USB CRC failure",
+      "ICV is the descriptor integrity-check flag; it does not identify authentication root cause",
+      "No AP, destination, gateway or ping identity is inferred from truncated payload",
+      "Counts omit missing capture records, earlier hardware drops and any later aggregate frames",
+      "Counts are not total radio frame loss or a direct measure of ping loss"
+    ]
+  },
+  "window": {
+    "start_seconds": 875.0775766372681,
+    "end_seconds": 995.66632604599,
+    "anchor_seconds": 875.080176528,
+    "trial_completed": true,
+    "epoch_minus_monotonic_seconds": 1793676800.2856166,
+    "anchor_offset_spread_seconds": 1.9073486328125e-06,
+    "method": "Telemetry epoch/monotonic pairs; measurement boundaries mapped by median offset"
+  },
+  "limitations": [
+    "usbmon observes HCD requests/completions, not an external electrical bus analyzer",
+    "Unmatched records may result from capture boundaries; they are not automatically USB errors",
+    "Payloads may be truncated to 32 bytes; lengths are URB metadata, not captured-payload lengths",
+    "Successful USB completion does not prove over-the-air Wi-Fi delivery",
+    "Post-measurement cancellation statuses are separated, not silently discarded",
+    "No observed interrupt URB does not prove the descriptor endpoint is unusable"
+  ],
+  "capture_statistics": {
+    "available": true,
+    "before": {
+      "nreaders": 0,
+      "events": 375752,
+      "text_lost": 11168
+    },
+    "after": {
+      "nreaders": 0,
+      "events": 484012,
+      "text_lost": 11503
+    },
+    "delta": {
+      "events": 108260,
+      "text_lost": 335
+    },
+    "counter_reset_detected": false,
+    "text_loss_verified_zero": false,
+    "scope": "Bus-global text statistics; absence of loss is not hardware bus attestation"
+  },
+  "kernel": {
+    "available": true,
+    "aligned": true,
+    "method": "complete_prefix",
+    "new_lines": 8,
+    "diagnostic_lines": [
+      {
+        "line": "[  995.716744] wlu1: deauthenticating from 02:00:00:00:00:01 by local choice (Reason: 3=DEAUTH_LEAVING)",
+        "monotonic_seconds": 995.716744,
+        "phase": "after_measurement"
+      }
+    ],
+    "scope": "Kernel messages are diagnostics; deauthentication is not automatically a USB error"
+  },
+  "radio_correlations": {
+    "available": true,
+    "recorded_replies": 599,
+    "distinct_reply_sequences": 599,
+    "missing_sequence_count": 1,
+    "missing_sequence_ranges": [
+      {
+        "first_seq": 1,
+        "last_seq": 1,
+        "missing_count": 1,
+        "preceding_reply": null,
+        "following_reply": {
+          "epoch": 1793677675.70263,
+          "seq": 2,
+          "rtt_ms": 133.0
+        },
+        "reply_bracket_seconds": null
+      }
+    ],
+    "noncompleted_sample_spans": [],
+    "sample_state_counts": {
+      "COMPLETED": 61
+    },
+    "station_counter_observations": {
+      "tx retries": {
+        "samples": 61,
+        "first": {
+          "epoch": 1793677675.3657916,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677795.39067,
+          "value": 0
+        },
+        "sum_observed_nondecreasing_increments": 0,
+        "decreases_or_resets": []
+      },
+      "tx failed": {
+        "samples": 61,
+        "first": {
+          "epoch": 1793677675.3657916,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677795.39067,
+          "value": 0
+        },
+        "sum_observed_nondecreasing_increments": 0,
+        "decreases_or_resets": []
+      },
+      "rx drop misc": {
+        "samples": 61,
+        "first": {
+          "epoch": 1793677675.3657916,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677795.39067,
+          "value": 331
+        },
+        "sum_observed_nondecreasing_increments": 331,
+        "decreases_or_resets": []
+      },
+      "beacon loss": {
+        "samples": 61,
+        "first": {
+          "epoch": 1793677675.3657916,
+          "value": 0
+        },
+        "last": {
+          "epoch": 1793677795.39067,
+          "value": 0
+        },
+        "sum_observed_nondecreasing_increments": 0,
+        "decreases_or_resets": []
+      },
+      "tx packets": {
+        "samples": 61,
+        "first": {
+          "epoch": 1793677675.3657916,
+          "value": 18
+        },
+        "last": {
+          "epoch": 1793677795.39067,
+          "value": 624
+        },
+        "sum_observed_nondecreasing_increments": 606,
+        "decreases_or_resets": []
+      },
+      "rx packets": {
+        "samples": 61,
+        "first": {
+          "epoch": 1793677675.3657916,
+          "value": 153
+        },
+        "last": {
+          "epoch": 1793677795.39067,
+          "value": 2952
+        },
+        "sum_observed_nondecreasing_increments": 2799,
+        "decreases_or_resets": []
+      }
+    },
+    "measurement_deauthentication_events": [],
+    "limits": [
+      "Reply timestamps bound gaps; individual missing request transmission times were not captured",
+      "Two-second telemetry can miss short disconnections; kernel events supplement it",
+      "Counter decreases indicate resets/wrap/reassociation; positive increments are observations, not a complete loss count",
+      "rtl8192cu reported TX ACK/retry counters are not reliable proof of RF delivery",
+      "Correlation with AP low-ack deauthentication does not identify its underlying cause",
+      "USB/IP, mailbox polling, filesystem tracing, scheduling and RF conditions remain possible confounders"
+    ]
+  }
+}

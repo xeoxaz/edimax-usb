@@ -1,0 +1,521 @@
+{
+  "cases": [
+    {
+      "case": "ping",
+      "passed": true,
+      "response": "4f23d5120565"
+    },
+    {
+      "case": "info",
+      "passed": true,
+      "response": "4f23d5125838"
+    },
+    {
+      "case": "legacy_add_0_0",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "legacy_add_255_1",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "legacy_add_250_12",
+      "passed": true,
+      "response": "4f23d5120666"
+    },
+    {
+      "case": "legacy_add_255_255",
+      "passed": true,
+      "response": "4f23d512fe9e"
+    },
+    {
+      "case": "legacy_add_37_99",
+      "passed": true,
+      "response": "4f23d51288e8"
+    },
+    {
+      "case": "legacy_add_128_128",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "badcrc",
+      "passed": true,
+      "response": "4f23d6120063"
+    },
+    {
+      "case": "badop",
+      "passed": true,
+      "response": "4f23d7120062"
+    },
+    {
+      "case": "add_0_0",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "sub_0_0",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "cmp_0_0",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "add_0_1",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "sub_0_1",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "cmp_0_1",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "add_0_127",
+      "passed": true,
+      "response": "4f23d5127f1f"
+    },
+    {
+      "case": "sub_0_127",
+      "passed": true,
+      "response": "4f23d51281e1"
+    },
+    {
+      "case": "cmp_0_127",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "add_0_128",
+      "passed": true,
+      "response": "4f23d51280e0"
+    },
+    {
+      "case": "sub_0_128",
+      "passed": true,
+      "response": "4f23d51280e0"
+    },
+    {
+      "case": "cmp_0_128",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "add_0_255",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "sub_0_255",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "cmp_0_255",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "add_1_0",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "sub_1_0",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "cmp_1_0",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "add_1_1",
+      "passed": true,
+      "response": "4f23d5120262"
+    },
+    {
+      "case": "sub_1_1",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "cmp_1_1",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "add_1_127",
+      "passed": true,
+      "response": "4f23d51280e0"
+    },
+    {
+      "case": "sub_1_127",
+      "passed": true,
+      "response": "4f23d51282e2"
+    },
+    {
+      "case": "cmp_1_127",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "add_1_128",
+      "passed": true,
+      "response": "4f23d51281e1"
+    },
+    {
+      "case": "sub_1_128",
+      "passed": true,
+      "response": "4f23d51281e1"
+    },
+    {
+      "case": "cmp_1_128",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "add_1_255",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "sub_1_255",
+      "passed": true,
+      "response": "4f23d5120262"
+    },
+    {
+      "case": "cmp_1_255",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "add_127_0",
+      "passed": true,
+      "response": "4f23d5127f1f"
+    },
+    {
+      "case": "sub_127_0",
+      "passed": true,
+      "response": "4f23d5127f1f"
+    },
+    {
+      "case": "cmp_127_0",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "add_127_1",
+      "passed": true,
+      "response": "4f23d51280e0"
+    },
+    {
+      "case": "sub_127_1",
+      "passed": true,
+      "response": "4f23d5127e1e"
+    },
+    {
+      "case": "cmp_127_1",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "add_127_127",
+      "passed": true,
+      "response": "4f23d512fe9e"
+    },
+    {
+      "case": "sub_127_127",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "cmp_127_127",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "add_127_128",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "sub_127_128",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "cmp_127_128",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "add_127_255",
+      "passed": true,
+      "response": "4f23d5127e1e"
+    },
+    {
+      "case": "sub_127_255",
+      "passed": true,
+      "response": "4f23d51280e0"
+    },
+    {
+      "case": "cmp_127_255",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "add_128_0",
+      "passed": true,
+      "response": "4f23d51280e0"
+    },
+    {
+      "case": "sub_128_0",
+      "passed": true,
+      "response": "4f23d51280e0"
+    },
+    {
+      "case": "cmp_128_0",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "add_128_1",
+      "passed": true,
+      "response": "4f23d51281e1"
+    },
+    {
+      "case": "sub_128_1",
+      "passed": true,
+      "response": "4f23d5127f1f"
+    },
+    {
+      "case": "cmp_128_1",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "add_128_127",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "sub_128_127",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "cmp_128_127",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "add_128_128",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "sub_128_128",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "cmp_128_128",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "add_128_255",
+      "passed": true,
+      "response": "4f23d5127f1f"
+    },
+    {
+      "case": "sub_128_255",
+      "passed": true,
+      "response": "4f23d51281e1"
+    },
+    {
+      "case": "cmp_128_255",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "add_255_0",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "sub_255_0",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "cmp_255_0",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "add_255_1",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "sub_255_1",
+      "passed": true,
+      "response": "4f23d512fe9e"
+    },
+    {
+      "case": "cmp_255_1",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "add_255_127",
+      "passed": true,
+      "response": "4f23d5127e1e"
+    },
+    {
+      "case": "sub_255_127",
+      "passed": true,
+      "response": "4f23d51280e0"
+    },
+    {
+      "case": "cmp_255_127",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "add_255_128",
+      "passed": true,
+      "response": "4f23d5127f1f"
+    },
+    {
+      "case": "sub_255_128",
+      "passed": true,
+      "response": "4f23d5127f1f"
+    },
+    {
+      "case": "cmp_255_128",
+      "passed": true,
+      "response": "4f23d5120161"
+    },
+    {
+      "case": "add_255_255",
+      "passed": true,
+      "response": "4f23d512fe9e"
+    },
+    {
+      "case": "sub_255_255",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "cmp_255_255",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "identity_130_0",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "identity_130_37",
+      "passed": true,
+      "response": "4f23d5122545"
+    },
+    {
+      "case": "identity_130_255",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "identity_134_0",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "identity_134_37",
+      "passed": true,
+      "response": "4f23d5122545"
+    },
+    {
+      "case": "identity_134_255",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "identity_135_0",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "identity_135_37",
+      "passed": true,
+      "response": "4f23d5122545"
+    },
+    {
+      "case": "identity_135_255",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "identity_136_0",
+      "passed": true,
+      "response": "4f23d5120060"
+    },
+    {
+      "case": "identity_136_37",
+      "passed": true,
+      "response": "4f23d5122545"
+    },
+    {
+      "case": "identity_136_255",
+      "passed": true,
+      "response": "4f23d512ff9f"
+    },
+    {
+      "case": "index15_134",
+      "passed": true,
+      "response": "4f23d5124d2d"
+    },
+    {
+      "case": "index16_134",
+      "passed": true,
+      "response": "4f23d7120062"
+    },
+    {
+      "case": "index15_135",
+      "passed": true,
+      "response": "4f23d5124d2d"
+    },
+    {
+      "case": "index16_135",
+      "passed": true,
+      "response": "4f23d7120062"
+    },
+    {
+      "case": "reserved_130",
+      "passed": true,
+      "response": "4f23d7120062"
+    },
+    {
+      "case": "reserved_136",
+      "passed": true,
+      "response": "4f23d7120062"
+    }
+  ],
+  "hardware_evidence": false,
+  "limitations": "ROM read/delay modeled; USB timing, W1C and full asynchronous interrupts not modeled"
+}

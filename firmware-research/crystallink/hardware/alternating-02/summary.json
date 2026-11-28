@@ -1,0 +1,33 @@
+{
+  "ordered_pairs": [
+    {
+      "pair": 1,
+      "stock_loss_percent": 36.833333333333336,
+      "patched_loss_percent": 56.166666666666664,
+      "patched_minus_stock_percentage_points": 19.33333333333333
+    },
+    {
+      "pair": 2,
+      "stock_loss_percent": 8.333333333333334,
+      "patched_loss_percent": 0.16666666666666666,
+      "patched_minus_stock_percentage_points": -8.166666666666668
+    },
+    {
+      "pair": 3,
+      "stock_loss_percent": 38.166666666666664,
+      "patched_loss_percent": 0.0,
+      "patched_minus_stock_percentage_points": -38.166666666666664
+    }
+  ],
+  "profiles": {
+    "stock": {
+      "sent": 1800,
+      "received": 1300
+    },
+    "patched": {
+      "sent": 1800,
+      "received": 1462
+    }
+  },
+  "causal_limit": "Sequential unblinded trials; RF/AP and USB/IP conditions can drift. Passive test does not reproduce prior active bytecode workload."
+}

@@ -1,0 +1,123 @@
+{
+  "offline_verification_passed": true,
+  "checks": [
+    {
+      "command": [
+        "/usr/sbin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/mnt/c/Lab/edimax-usb/firmware-research/unified-extension",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "stdout": "{\"valid\": true, \"actions\": 5, \"execution\": false, \"storage\": \"host RAM\", \"adapter_sram_bytes\": 0}\n",
+      "stderr": "test_example (test_edimax_program.ValidationTests.test_example) ... ok\ntest_execute_requires_expected_ping_and_closes (test_edimax_program.ValidationTests.test_execute_requires_expected_ping_and_closes) ... ok\ntest_execution_revalidates_before_directory_or_import (test_edimax_program.ValidationTests.test_execution_revalidates_before_directory_or_import) ... ok\ntest_existing_directory_refuses_opening_client (test_edimax_program.ValidationTests.test_existing_directory_refuses_opening_client) ... ok\ntest_invalid_actions (test_edimax_program.ValidationTests.test_invalid_actions) ... ok\ntest_size_and_duplicate_keys (test_edimax_program.ValidationTests.test_size_and_duplicate_keys) ... ok\ntest_validation_only_never_imports_client_or_opens_usb (test_edimax_program.ValidationTests.test_validation_only_never_imports_client_or_opens_usb) ... ok\ntest_final_log_failure_does_not_commit (test_programs.ProgramTests.test_final_log_failure_does_not_commit) ... ok\ntest_invalid_upload_preserves_previous_program (test_programs.ProgramTests.test_invalid_upload_preserves_previous_program) ... ok\ntest_malformed_rejected_before_usb (test_programs.ProgramTests.test_malformed_rejected_before_usb) ... ok\ntest_other_thread_rejected_before_usb (test_programs.ProgramTests.test_other_thread_rejected_before_usb) ... ok\ntest_partial_failure_does_not_commit_host_memory (test_programs.ProgramTests.test_partial_failure_does_not_commit_host_memory) ... ok\ntest_upload_replace_and_device_execution (test_programs.ProgramTests.test_upload_replace_and_device_execution) ... ok\ntest_v2_bounds_and_reserved_fields (test_programs.ProgramTests.test_v2_bounds_and_reserved_fields) ... ok\ntest_v2_state_survives_replacement (test_programs.ProgramTests.test_v2_state_survives_replacement) ... ok\ntest_constants_match (test_throughput_offline.ProbeTests.test_constants_match) ... ok\ntest_paced_transfer_binds_and_hashes (test_throughput_offline.ProbeTests.test_paced_transfer_binds_and_hashes) ... ok\ntest_reject_stock_callback_without_io (test_throughput_offline.ProbeTests.test_reject_stock_callback_without_io) ... ok\ntest_exhausted_retry_poison (test_unified_client.RetryTests.test_exhausted_retry_poison) ... ok\ntest_no_retry_unknown_and_bad_crc (test_unified_client.RetryTests.test_no_retry_unknown_and_bad_crc) ... ok\ntest_nonce_wrap_skips_quarantine_and_exhaustion (test_unified_client.RetryTests.test_nonce_wrap_skips_quarantine_and_exhaustion) ... ok\ntest_sequence_gap_poison_no_submission (test_unified_client.RetryTests.test_sequence_gap_poison_no_submission) ... ok\ntest_thread_guard (test_unified_client.RetryTests.test_thread_guard) ... ok\ntest_timeout_then_success_and_late_quarantine (test_unified_client.RetryTests.test_timeout_then_success_and_late_quarantine) ... ok\ntest_unexpected_nonce_fatal (test_unified_client.RetryTests.test_unexpected_nonce_fatal) ... ok\n\n----------------------------------------------------------------------\nRan 25 tests in 0.053s\n\nOK\n"
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/unified-extension/build.py",
+        "unified-v1",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "ASlink >> -i\nASlink >> unified_v1.rel\n{\n  \"profile\": \"unified-v1\",\n  \"original_sha256\": \"c083f2db36ef33d0ffffc979aba1d40f55fa9dc38dce50f26e0108a21c080286\",\n  \"image_sha256\": \"2ad92e3bf80cf586a63b3017853745254da443f8e56cdd7a29d69df401d452c3\",\n  \"image_bytes\": 16278,\n  \"patches\": [\n    {\n      \"code_address\": \"0x54dc\",\n      \"file_offset\": \"0x14fc\",\n      \"original\": \"5551\",\n      \"replacement\": \"7ede\"\n    },\n    {\n      \"code_address\": \"0x5137\",\n      \"file_offset\": \"0x1157\",\n      \"original\": \"c6\",\n      \"replacement\": \"96\"\n    }\n  ],\n  \"header_ramcodesize\": {\n    \"file_offset\": \"0xc\",\n    \"original\": \"de3e\",\n    \"replacement\": \"763f\"\n  },\n  \"append\": {\n    \"code_address\": \"0x7ede\",\n    \"file_offset\": \"0x3efe\",\n    \"code_bytes\": 150,\n    \"padding_bytes\": 0,\n    \"sha256\": \"db29ce76311615b44b51b6e77715ca78bd96dbff86811b1980c3553d6034c0ce\"\n  },\n  \"checksum\": {\n    \"file_offset\": \"0x3f94\",\n    \"little_endian\": \"7a59\",\n    \"xor16\": 0\n  },\n  \"hardware_approved\": false,\n  \"program_storage\": \"host RAM only; one synchronous instruction in device H2C scratch\",\n  \"application_sram_verified_bytes\": 0,\n  \"source_sha256\": \"890bee2211c388ef7968cbc2bc47c189dee09e3f5e15db703799cc40b9f12fcf\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "profile": "unified-v1",
+      "sha256": "2ad92e3bf80cf586a63b3017853745254da443f8e56cdd7a29d69df401d452c3",
+      "byte_identical_rebuild": true,
+      "preserved_model_cases": 10,
+      "simulation_is_hardware_evidence": false
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/unified-extension/build.py",
+        "unified-v2",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "ASlink >> -i\nASlink >> unified_v2.rel\n{\n  \"profile\": \"unified-v2\",\n  \"original_sha256\": \"c083f2db36ef33d0ffffc979aba1d40f55fa9dc38dce50f26e0108a21c080286\",\n  \"image_sha256\": \"edf34dfa20107fd48501f2cf7a937d85b7fef4e7ea6b325a5471f74851a75a42\",\n  \"image_bytes\": 16344,\n  \"patches\": [\n    {\n      \"code_address\": \"0x54dc\",\n      \"file_offset\": \"0x14fc\",\n      \"original\": \"5551\",\n      \"replacement\": \"7ede\"\n    },\n    {\n      \"code_address\": \"0x5137\",\n      \"file_offset\": \"0x1157\",\n      \"original\": \"c6\",\n      \"replacement\": \"96\"\n    }\n  ],\n  \"header_ramcodesize\": {\n    \"file_offset\": \"0xc\",\n    \"original\": \"de3e\",\n    \"replacement\": \"b83f\"\n  },\n  \"append\": {\n    \"code_address\": \"0x7ede\",\n    \"file_offset\": \"0x3efe\",\n    \"code_bytes\": 215,\n    \"padding_bytes\": 1,\n    \"sha256\": \"b36421297652db0f0d2041bdb4668f9713536b636d8afd01f8fc4b0ba9fe5b84\"\n  },\n  \"checksum\": {\n    \"file_offset\": \"0x3fd6\",\n    \"little_endian\": \"b8fc\",\n    \"xor16\": 0\n  },\n  \"hardware_approved\": false,\n  \"program_storage\": \"host RAM only; one synchronous instruction in device H2C scratch\",\n  \"application_sram_verified_bytes\": 0,\n  \"source_sha256\": \"ee401ba03e9de6893602903d971058284e2f13859747ff422f8e92d4414a66fd\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "profile": "unified-v2",
+      "sha256": "edf34dfa20107fd48501f2cf7a937d85b7fef4e7ea6b325a5471f74851a75a42",
+      "byte_identical_rebuild": true,
+      "preserved_model_cases": 103,
+      "simulation_is_hardware_evidence": false
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/unified-extension/verify_hardware.py",
+        "v1-01"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"custom_transactions\": 61,\n  \"native_events_stock\": 3,\n  \"native_events_patched\": 3,\n  \"sequence_gaps\": 0,\n  \"h2c_slots\": {\n    \"0\": 16,\n    \"1\": 15,\n    \"2\": 15,\n    \"3\": 15\n  },\n  \"double_read_frames_matched\": 67,\n  \"successful_acknowledgments_after_matching_reads\": 67,\n  \"host_c2h_payload_writes\": 0,\n  \"one_shot_tx_report_descriptors\": 6,\n  \"tx_descriptor_xor_valid\": true,\n  \"descriptor_bytes\": [\n    \"7e00208c2000c0000000080000001d000830000053ff010000a00000f1e30000\",\n    \"7e00208c2000c0000000080000003c000830000053ff010000a00000d0e30000\",\n    \"7e00208c2000c0000000080000005a000830000053ff010000a00000b6e30000\",\n    \"7e00208c2000c0000000080000001e000830000053ff010000a00000f2e30000\",\n    \"7e00208c2000c0000000080000003e000830000053ff010000a00000d2e30000\",\n    \"7e00208c2000c0000000080000005d000830000053ff010000a00000b1e30000\"\n  ],\n  \"native_frames\": [\n    \"830c00020013000001c4\",\n    \"8321010c0012000001c4\",\n    \"833601040010000001c4\"\n  ],\n  \"trace_records_lost\": 0,\n  \"stock_sender_unchanged\": true,\n  \"stock_restoration_verified\": true,\n  \"firmware_sha256\": \"2ad92e3bf80cf586a63b3017853745254da443f8e56cdd7a29d69df401d452c3\",\n  \"program_executions\": 60,\n  \"distinct_programs\": 5,\n  \"program_uploads\": 60,\n  \"incomplete_generations\": [],\n  \"adapter_application_sram_bytes\": 0,\n  \"firmware_window_writes_between_custom_commands\": 0,\n  \"whole_workload_passed\": true,\n  \"experimental_exit_code\": 0,\n  \"retry_evidence\": null,\n  \"scope\": \"Captured paired stock/unified workload; host-backed program storage\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/unified-extension/verify_hardware.py",
+        "v2-02",
+        "--partial"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"custom_transactions\": 754,\n  \"native_events_stock\": 4,\n  \"native_events_patched\": 4,\n  \"sequence_gaps\": 0,\n  \"h2c_slots\": {\n    \"0\": 190,\n    \"1\": 188,\n    \"2\": 188,\n    \"3\": 188\n  },\n  \"double_read_frames_matched\": 762,\n  \"successful_acknowledgments_after_matching_reads\": 762,\n  \"host_c2h_payload_writes\": 0,\n  \"one_shot_tx_report_descriptors\": 8,\n  \"tx_descriptor_xor_valid\": true,\n  \"descriptor_bytes\": [\n    \"7e00208c4000c0000000080000000b000000000053ff0100000000008f730000\",\n    \"7e00208c2000c00000000800000083000830000053ff010000a000006fe30000\",\n    \"7e00208c2000c000000008000000eb000830000053ff010000a0000007e30000\",\n    \"7e00208c2000c00000000800000056010830000053ff010000a00000bae20000\",\n    \"7e00208c2000c0000000080000000e000830000053ff010000a00000e2e30000\",\n    \"7e00208c2000c00000000800000085000830000053ff010000a0000069e30000\",\n    \"7e00208c2000c00000000800000053000830000053ff010000a00000bfe30000\",\n    \"7e00208c2000c000000008000000c5000830000053ff010000a0000029e30000\"\n  ],\n  \"native_frames\": [\n    \"832400080013000001c4\",\n    \"836c011d000f000001c4\",\n    \"835b010c000f000001c4\",\n    \"834a0306000d000001c4\"\n  ],\n  \"trace_records_lost\": 0,\n  \"stock_sender_unchanged\": true,\n  \"stock_restoration_verified\": true,\n  \"firmware_sha256\": \"edf34dfa20107fd48501f2cf7a937d85b7fef4e7ea6b325a5471f74851a75a42\",\n  \"program_executions\": 220,\n  \"distinct_programs\": 24,\n  \"program_uploads\": 220,\n  \"incomplete_generations\": [],\n  \"adapter_application_sram_bytes\": 0,\n  \"firmware_window_writes_between_custom_commands\": 0,\n  \"whole_workload_passed\": false,\n  \"experimental_exit_code\": 1,\n  \"retry_evidence\": null,\n  \"scope\": \"Captured paired stock/unified workload; host-backed program storage\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/unified-extension/verify_hardware.py",
+        "v2-04",
+        "--partial"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"custom_transactions\": 604,\n  \"native_events_stock\": 0,\n  \"native_events_patched\": 0,\n  \"sequence_gaps\": 0,\n  \"h2c_slots\": {\n    \"0\": 151,\n    \"1\": 151,\n    \"2\": 151,\n    \"3\": 151\n  },\n  \"double_read_frames_matched\": 604,\n  \"successful_acknowledgments_after_matching_reads\": 604,\n  \"host_c2h_payload_writes\": 0,\n  \"one_shot_tx_report_descriptors\": 0,\n  \"tx_descriptor_xor_valid\": true,\n  \"descriptor_bytes\": [],\n  \"native_frames\": [],\n  \"trace_records_lost\": 0,\n  \"stock_sender_unchanged\": true,\n  \"stock_restoration_verified\": true,\n  \"firmware_sha256\": \"edf34dfa20107fd48501f2cf7a937d85b7fef4e7ea6b325a5471f74851a75a42\",\n  \"program_executions\": 176,\n  \"distinct_programs\": 24,\n  \"program_uploads\": 177,\n  \"incomplete_generations\": [\n    177\n  ],\n  \"adapter_application_sram_bytes\": 0,\n  \"firmware_window_writes_between_custom_commands\": 0,\n  \"whole_workload_passed\": false,\n  \"experimental_exit_code\": 1,\n  \"retry_evidence\": null,\n  \"scope\": \"Captured paired stock/unified workload; host-backed program storage\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/unified-extension/verify_hardware.py",
+        "v2-05"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"custom_transactions\": 882,\n  \"native_events_stock\": 0,\n  \"native_events_patched\": 0,\n  \"sequence_gaps\": 0,\n  \"h2c_slots\": {\n    \"0\": 221,\n    \"1\": 220,\n    \"2\": 220,\n    \"3\": 221\n  },\n  \"double_read_frames_matched\": 882,\n  \"successful_acknowledgments_after_matching_reads\": 882,\n  \"host_c2h_payload_writes\": 0,\n  \"one_shot_tx_report_descriptors\": 0,\n  \"tx_descriptor_xor_valid\": true,\n  \"descriptor_bytes\": [],\n  \"native_frames\": [],\n  \"trace_records_lost\": 0,\n  \"stock_sender_unchanged\": true,\n  \"stock_restoration_verified\": true,\n  \"firmware_sha256\": \"edf34dfa20107fd48501f2cf7a937d85b7fef4e7ea6b325a5471f74851a75a42\",\n  \"program_executions\": 347,\n  \"distinct_programs\": 151,\n  \"program_uploads\": 347,\n  \"incomplete_generations\": [],\n  \"adapter_application_sram_bytes\": 0,\n  \"firmware_window_writes_between_custom_commands\": 0,\n  \"whole_workload_passed\": true,\n  \"experimental_exit_code\": 0,\n  \"retry_evidence\": {\n    \"host_omission_verified_in_usb_trace\": true,\n    \"omitted_request\": \"069f090730\",\n    \"hardware_retry_result\": 16,\n    \"quarantined_nonce_never_reused\": true,\n    \"intentional_timeouts\": 1,\n    \"natural_timeouts_in_this_run\": 0,\n    \"late_response_handling_hardware_tested\": false\n  },\n  \"scope\": \"Captured paired stock/unified workload; host-backed program storage\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/unified-extension/verify_network.py",
+        "v2-05",
+        "throughput-host-475ccc0285114b2ea2610cf6a3a36c9c"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"stock\": {\n    \"association_seconds\": 1.7672563769999954,\n    \"mixed_seconds\": 120.24847757699999,\n    \"mixed_ping\": {\n      \"sent\": 600,\n      \"received\": 600,\n      \"loss_percent\": 0.0,\n      \"rtt_mean_ms\": 12.321\n    },\n    \"reconnect_wpa_seconds\": 1.5761594639999998,\n    \"reconnect_ipv4_seconds\": 7.412716431999996,\n    \"reconnected_ping\": {\n      \"sent\": 20,\n      \"received\": 20,\n      \"loss_percent\": 0.0,\n      \"rtt_mean_ms\": 20.971\n    },\n    \"cpu_seconds\": 7.342296554,\n    \"elapsed_seconds\": 153.371933895,\n    \"tcp\": {\n      \"burst\": {\n        \"receiver_mbps\": 3.4122693595420164,\n        \"client_elapsed\": 5.194660607999992,\n        \"bytes\": 2097152,\n        \"sha256\": \"91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938\",\n        \"program_callbacks\": 0,\n        \"ping\": {\n          \"sent\": 26,\n          \"received\": 19,\n          \"loss_percent\": 26.9231,\n          \"rtt_mean_ms\": 92.988\n        },\n        \"station_before\": {\n          \"tx packets\": 37,\n          \"rx packets\": 192,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 3,\n          \"beacon loss\": 0,\n          \"signal_dbm\": -30\n        },\n        \"station_after\": {\n          \"tx packets\": 1535,\n          \"rx packets\": 568,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 37,\n          \"beacon loss\": 0,\n          \"signal_dbm\": -36\n        },\n        \"station_delta\": {\n          \"tx packets\": 1498,\n          \"rx packets\": 376,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 34,\n          \"beacon loss\": 0\n        }\n      },\n      \"paced\": {\n        \"receiver_mbps\": 1.979892098515231,\n        \"client_elapsed\": 8.562495070000011,\n        \"bytes\": 2097152,\n        \"sha256\": \"91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938\",\n        \"program_callbacks\": 0,\n        \"ping\": {\n          \"sent\": 43,\n          \"received\": 41,\n          \"loss_percent\": 4.65116,\n          \"rtt_mean_ms\": 60.379\n        },\n        \"station_before\": {\n          \"tx packets\": 1535,\n          \"rx packets\": 568,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 37,\n          \"beacon loss\": 0,\n          \"signal_dbm\": -36\n        },\n        \"station_after\": {\n          \"tx packets\": 3063,\n          \"rx packets\": 982,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 68,\n          \"beacon loss\": 0,\n          \"signal_dbm\": -29\n        },\n        \"station_delta\": {\n          \"tx packets\": 1528,\n          \"rx packets\": 414,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 31,\n          \"beacon loss\": 0\n        }\n      }\n    }\n  },\n  \"native\": {\n    \"association_seconds\": 4.045943302000012,\n    \"mixed_seconds\": 121.68620324400001,\n    \"mixed_ping\": {\n      \"sent\": 600,\n      \"received\": 550,\n      \"loss_percent\": 8.33333,\n      \"rtt_mean_ms\": 11.113\n    },\n    \"reconnect_wpa_seconds\": 1.5878065140000217,\n    \"reconnect_ipv4_seconds\": 7.67543394300003,\n    \"reconnected_ping\": {\n      \"sent\": 20,\n      \"received\": 20,\n      \"loss_percent\": 0.0,\n      \"rtt_mean_ms\": 21.141\n    },\n    \"cpu_seconds\": 8.728843427,\n    \"elapsed_seconds\": 158.900841272,\n    \"tcp\": {\n      \"burst\": {\n        \"receiver_mbps\": 3.813219516570896,\n        \"client_elapsed\": 4.741176983000003,\n        \"bytes\": 2097152,\n        \"sha256\": \"91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938\",\n        \"program_callbacks\": 44,\n        \"ping\": {\n          \"sent\": 25,\n          \"received\": 19,\n          \"loss_percent\": 24.0,\n          \"rtt_mean_ms\": 98.157\n        },\n        \"station_before\": {\n          \"tx packets\": 37,\n          \"rx packets\": 230,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 4,\n          \"beacon loss\": 0,\n          \"signal_dbm\": -31\n        },\n        \"station_after\": {\n          \"tx packets\": 1518,\n          \"rx packets\": 598,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 102,\n          \"beacon loss\": 0,\n          \"signal_dbm\": -29\n        },\n        \"station_delta\": {\n          \"tx packets\": 1481,\n          \"rx packets\": 368,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 98,\n          \"beacon loss\": 0\n        }\n      },\n      \"paced\": {\n        \"receiver_mbps\": 1.923762095901738,\n        \"client_elapsed\": 8.96617944999997,\n        \"bytes\": 2097152,\n        \"sha256\": \"91d3beb88a9b2f778a6c44a1c53b63d3c79931845a9aef84b3fb414610bd1938\",\n        \"program_callbacks\": 83,\n        \"ping\": {\n          \"sent\": 45,\n          \"received\": 34,\n          \"loss_percent\": 24.4444,\n          \"rtt_mean_ms\": 89.476\n        },\n        \"station_before\": {\n          \"tx packets\": 1518,\n          \"rx packets\": 598,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 102,\n          \"beacon loss\": 0,\n          \"signal_dbm\": -29\n        },\n        \"station_after\": {\n          \"tx packets\": 3043,\n          \"rx packets\": 1133,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 231,\n          \"beacon loss\": 0,\n          \"signal_dbm\": -29\n        },\n        \"station_delta\": {\n          \"tx packets\": 1525,\n          \"rx packets\": 535,\n          \"tx retries\": 0,\n          \"tx failed\": 0,\n          \"rx drop misc\": 129,\n          \"beacon loss\": 0\n        }\n      }\n    },\n    \"transactions\": 882,\n    \"program_replacements\": 347,\n    \"median_command_ms\": 7.56438899998102,\n    \"maximum_command_ms\": 11.201735000014423,\n    \"host_retention_idle_seconds\": 20,\n    \"host_memory_bytes\": 16,\n    \"adapter_sram_bytes\": 0\n  },\n  \"scope\": \"One paired two-minute mixed workload, reconnection and four 2MiB uploads; no causal or production-stability claim\",\n  \"tx_counter_limit\": \"This rtlwifi USB completion path sets ACK status; zero retries/failures do not prove RF cleanliness\",\n  \"server_directory\": \"throughput-host-475ccc0285114b2ea2610cf6a3a36c9c\",\n  \"supervisor_exit_observation\": \"Supervisor reported an unavailable/blank ExitCode; four receiver records, payload hashes, empty stderr and endpoint cleanup verified separately\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "prior_native_artifacts_unchanged": 378
+    },
+    {
+      "command": [
+        "/usr/sbin/python",
+        "/mnt/c/Lab/edimax-usb/firmware-research/native-extension/regression.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS: 536 historical transactions, complete USB trace, restoration checks, 5 interpreter results; evidence not rewritten\n",
+      "stderr": "test_bad_original (test_build.BuilderTests.test_bad_original) ... ok\ntest_bounds (test_build.BuilderTests.test_bounds) ... ok\ntest_ihex_invalid (test_build.BuilderTests.test_ihex_invalid) ... ok\ntest_legacy_regression (test_build.BuilderTests.test_legacy_regression) ... ok\ntest_native_descriptor_preserves_stock_sender (test_build.BuilderTests.test_native_descriptor_preserves_stock_sender) ... ok\ntest_overlap_rejected (test_build.BuilderTests.test_overlap_rejected) ... ok\ntest_wrong_original_bytes (test_build.BuilderTests.test_wrong_original_bytes) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.026s\n\nOK\n"
+    }
+  ],
+  "scope": "Builds, host tests and recorded evidence; not a claim that every hardware workload passed"
+}
